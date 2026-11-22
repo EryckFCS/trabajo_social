@@ -26,6 +26,11 @@ format:
     citecolor: black
     urlcolor: black
     keep-tex: true
+  docx:
+    reference-doc: ../../../../config/reference-apa7.docx
+    output-file: Seraquive_Sandra_Sesion2.docx
+    toc: false
+    number-sections: true
 ---
 
 # Problemática seleccionada y afirmación cotidiana
