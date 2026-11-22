@@ -1,10 +1,10 @@
 ---
 title: "De la opinión cotidiana a una pregunta de investigación científica"
 course: "Metodología de la Investigación"
-semester: 'Segundo Semestre "[POR DEFINIR PARALELO]"'
+semester: 'Segundo Semestre "C"'
 period: "PII 2026"
-session: "Sesión 2 — Actividad de Aprendizaje Autónomo"
-task-date: "[POR DEFINIR FECHA]"
+session: "Sesión 2"
+task-date: "25 de noviembre de 2026"
 author: "Sandra Lorena Seraquive Cuenca"
 professor: "Ec. Geanella Manrique Merchán, Mgtr."
 logo: ../../../../config/assets/logo_unesum.png
