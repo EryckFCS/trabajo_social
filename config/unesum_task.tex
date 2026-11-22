@@ -1,135 +1,35 @@
-% --- TEMPLATE TRABAJO SOCIAL (UNESUM) ---
-% Estándar de Reporteo Académico Limpio y Desacoplado
-\documentclass[$if(fontsize)$$fontsize$$else$12pt$endif$,spanish]{$if(documentclass)$$documentclass$$else$article$endif$}
-
-\usepackage{graphicx}
-\usepackage{xcolor}
-\usepackage{tikz}
-\definecolor{unesumgreen}{RGB}{0,143,0}
-\definecolor{unesumred}{RGB}{230,25,25}
-\definecolor{unesumtopgreen}{RGB}{110,165,110}
-\definecolor{unesumtopred}{RGB}{235,120,115}
-\usepackage{geometry}
-\usepackage{indentfirst} 
-\usepackage{caption}
-\usepackage{floatrow} 
-
-% Forzar estilos de caption antes de cualquier carga
-\floatsetup[figure]{capposition=top}
-\floatsetup[table]{capposition=top}
-
-\usepackage{booktabs}
-\usepackage{float}
-\usepackage{longtable}
-\usepackage{threeparttable}
-\usepackage{array}
-\usepackage{calc}
-\usepackage{fontspec}
-\setmainfont{Times New Roman}
-\usepackage{amsmath, amssymb}
-\usepackage{fancyhdr}
-\usepackage{setspace} 
-\usepackage{ragged2e} 
-\usepackage[none]{hyphenat}
-\hyphenpenalty=10000
-\exhyphenpenalty=10000
-\sloppy
-\usepackage{titlesec}
-\usepackage{url}
-\def\UrlBreaks{\do\/\do-\do\.\do\_\do\?\do\=\do\&\do\%}
-\usepackage[colorlinks=true,linkcolor=black,urlcolor=black,citecolor=black,breaklinks]{hyperref}
-
-% --- Pandoc Compatibility Block ---
-\providecommand{\citeproc}[2]{\hyperlink{#1}{#2}}
-\providecommand{\tightlist}{%
-  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
-
-% --- Pandoc Citeproc (CSL) compatibility ---
-\newlength{\cslhangindent}
-\setlength{\cslhangindent}{1.27cm} 
-\newlength{\csllabelwidth}
-\setlength{\csllabelwidth}{3em}
-\newcommand{\citeproctext}{} 
-\newcommand{\citeprocitem}[2]{\item} 
-\newenvironment{CSLReferences}[2] 
- {\begin{list}{}{
-  \setlength{\leftmargin}{\cslhangindent}
-  \setlength{\parsep}{0pt}
-  \setlength{\itemsep}{6pt}
-  \ifodd #1
-   \setlength{\leftmargin}{\leftmargin + \csllabelwidth}
-   \setlength{\itemindent}{-\csllabelwidth}
-  \fi
-  }
-  \renewcommand{\bibitem}[2][]{\item}
- }
- {\end{list}}
-\newcommand{\CSLBlock}[1]{#1\hfill\break}
-\newcommand{\CSLLeftMargin}[1]{\parbox[t]{\csllabelwidth}{#1}}
-\newcommand{\CSLRightInline}[1]{\parbox[t]{\linewidth - \csllabelwidth}{#1}\break}
-\newcommand{\CSLIndent}[1]{\hspace{\cslhangindent}#1}
-
+% --- TEMPLATE QUARTO/PANDOC BRIDGE: TRABAJO SOCIAL (UNESUM) ---
+% Carga la clase modular config/unesumtask.cls desde cualquier nivel de profundidad.
 \makeatletter
-\@ifundefined{paragraph}{\newcounter{paragraph}}{}
-\@ifundefined{subparagraph}{\newcounter{subparagraph}}{}
+\def\input@path{{../../../../config/}{../../../config/}{../../config/}{config/}}
 \makeatother
+\documentclass[$if(fontsize)$$fontsize$$else$12pt$endif$,spanish]{unesumtask}
 
-% Solución al error 'No counter none defined' en longtable
-\makeatletter
-\newcounter{none}
-\@ifpackageloaded{caption}{
-  \DeclareCaptionType{none}
-  \captionsetup[none]{name=Tabla}
-}{}
-\makeatother
-
-\AtBeginDocument{
-  \renewcommand{\tablename}{Tabla}
-  \renewcommand{\figurename}{Figura}
-  \renewcommand{\refname}{Referencias}
-  \justifying
-  \setlength{\parindent}{1.27cm}
-  \setlength{\parskip}{0pt}
-}
-
-% Márgenes APA 7
 $if(geometry)$
 \geometry{$for(geometry)$$geometry$$sep$,$endfor$}
-$else$
-\geometry{
-  a4paper,
-  margin=25.4mm,
-  headheight=15mm
-}
 $endif$
 
-% --- Encabezados ---
-\pagestyle{fancy}
-\fancyhf{} 
-\renewcommand{\headrulewidth}{0pt}
-\fancyfoot[R]{\thepage}
+$if(highlighting-macros)$
+$highlighting-macros$
+$endif$
 
-\fancypagestyle{plain}{
-  \fancyhf{}
-  \fancyfoot[R]{\thepage}
-  \renewcommand{\headrulewidth}{0pt}
+$if(colorlinks)$
+\hypersetup{
+  colorlinks=true,
+  linkcolor=$if(linkcolor)$$linkcolor$$else$black$endif$,
+  filecolor=$if(filecolor)$$filecolor$$else$black$endif$,
+  citecolor=$if(citecolor)$$citecolor$$else$black$endif$,
+  urlcolor=$if(urlcolor)$$urlcolor$$else$black$endif$,
+  breaklinks=true,
+  pdfborder={0 0 0}
 }
-
-% --- Títulos ---
-\titleformat{\section}{\normalfont\normalsize\bfseries\centering}{\thesection}{1em}{}
-\titleformat{\subsection}{\normalfont\normalsize\bfseries}{\thesubsection}{1em}{}
-\titleformat{\subsubsection}{\normalfont\normalsize\bfseries\itshape}{\thesubsubsection}{1em}{}
-\titleformat{\paragraph}{\normalfont\normalsize\bfseries}{\theparagraph}{1em}{}
-\titlespacing*{\section}{0pt}{12pt}{6pt}
-\titlespacing*{\subsection}{0pt}{12pt}{6pt}
-\titlespacing*{\subsubsection}{0pt}{12pt}{6pt}
-\titlespacing*{\paragraph}{0pt}{12pt}{6pt}
+$endif$
 
 $header-includes$
 
 \begin{document}
 
-% --- CARÁTULA UNESUM ---
+% --- CARÁTULA INSTITUCIONAL UNESUM ---
 \begin{titlepage}
 \thispagestyle{empty}
 \begin{tikzpicture}[remember picture, overlay]
@@ -208,6 +108,7 @@ $else$
 \doublespacing
 $endif$
 \setlength{\parindent}{1.27cm}
+\urlstyle{same}
 
 $body$
 
