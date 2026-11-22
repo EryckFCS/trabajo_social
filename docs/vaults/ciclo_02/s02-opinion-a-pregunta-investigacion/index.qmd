@@ -22,40 +22,43 @@ format:
     toc: false
     number-sections: false
     colorlinks: true
+    linkcolor: black
+    citecolor: black
+    urlcolor: black
     keep-tex: true
 ---
 
 # Problemática seleccionada y afirmación cotidiana
 
-La problemática social seleccionada es la baja asistencia a los controles médicos preventivos y a la atención primaria de salud entre las familias rurales y las personas adultas mayores de la parroquia El Cisne, perteneciente al cantón Loja, provincia de Loja, Ecuador. Esta situación reviste especial relevancia para el Trabajo Social porque la salud constituye un derecho garantizado por el Estado ecuatoriano, cuya realización efectiva depende de condiciones territoriales, socioeconómicas e institucionales [@constitucion2008ecuador].
+La problemática elegida es la poca asistencia a los controles médicos preventivos en las familias rurales y adultos mayores de la parroquia El Cisne, cantón Loja, provincia de Loja. Este tema es importante para el Trabajo Social porque la salud es un derecho garantizado por el Estado ecuatoriano y depende de las condiciones reales en las que vive la comunidad [@constitucion2008ecuador].
 
-Frente a esta realidad suele circular la siguiente afirmación cotidiana, presentada aquí como una opinión no comprobada y no como un hecho demostrado: «La gente de la parroquia El Cisne no acude al centro de salud porque no le importa cuidarse y prefiere quedarse con remedios caseros».
+Sobre esta situación suele escucharse la siguiente afirmación cotidiana, que es una opinión no comprobada y no un hecho demostrado: «La gente de El Cisne no va al centro de salud porque no le interesa cuidarse y prefiere quedarse con remedios caseros».
 
 # Análisis crítico de la afirmación
 
-Esta frase presupone que la inasistencia sanitaria responde solo a desinterés individual y reduce las prácticas culturales de cuidado a un obstáculo personal. Resulta incompleta porque omite determinantes sociales como la distancia desde los barrios rurales, el costo del transporte, la disponibilidad de turnos y los horarios agrícolas [@oms2009determinantes]. Aceptar esta opinión sin investigar conlleva el riesgo de culpabilizar a la comunidad, reforzar estereotipos rurales y diseñar intervenciones ineficaces [@hernandez2014metodologia].
+Esta frase da por hecho que las personas faltan al centro de salud solo por descuido propio y menosprecia sus costumbres de cuidado. Es incompleta porque deja de lado factores cotidianos como la distancia desde los barrios rurales, el costo del pasaje, los horarios del trabajo agrícola y la falta de turnos o medicinas [@oms2009determinantes]. Aceptar esta idea sin investigar implica el riesgo de culpar a las familias, reforzar prejuicios hacia el sector rural y proponer ayudas que no resuelven el problema real [@hernandez2014metodologia].
 
 # Evidencias y fuentes necesarias
 
-Para trascender la opinión cotidiana y construir conocimiento verificable sin inventar datos, se requerirían al menos tres tipos de fuentes pertinentes [@naupas2023metodologia]:
+Para ir más allá de la opinión común y respaldar el análisis sin inventar datos, se necesitarían al menos tres fuentes de información [@naupas2023metodologia]:
 
-1. **Registros administrativos del establecimiento de salud del Ministerio de Salud Pública en la parroquia El Cisne.** Servirían para conocer de manera agregada y anónima la frecuencia de atenciones preventivas, los horarios de mayor demanda, las brechas de seguimiento en grupos prioritarios y la disponibilidad real de insumos o citas médicas.
-2. **Estadísticas oficiales territoriales y demográficas del Instituto Nacional de Estadística y Censos y del Plan de Desarrollo y Ordenamiento Territorial de la parroquia El Cisne.** Permitirían contextualizar la dispersión poblacional, la estructura etaria, las condiciones de conectividad vial, el transporte rural y los indicadores de pobreza por necesidades básicas insatisfechas que inciden en el traslado hacia el centro de salud.
-3. **Literatura científica sobre determinantes sociales de la salud y acceso a atención primaria en zonas rurales andinas del Ecuador.** Aportaría marcos conceptuales y hallazgos empíricos previos para contrastar si las barreras económicas, institucionales e interculturales explican la baja utilización de controles preventivos con mayor solidez que la atribución al desinterés individual [@oms2009determinantes].
+1. **Registros del centro de salud de El Cisne del Ministerio de Salud Pública.** Servirían para conocer, de forma anónima y general, cuántas personas asisten a controles preventivos, en qué horarios acuden más y si existen demoras en citas o falta de medicamentos.
+2. **Datos oficiales del Instituto Nacional de Estadística y Censos y del Plan de Desarrollo y Ordenamiento Territorial de El Cisne.** Ayudarían a entender cómo se distribuye la población en los barrios, cuántos adultos mayores viven en la parroquia y qué dificultades existen en vías, transporte e ingresos familiares.
+3. **Estudios previos sobre acceso a la salud en zonas rurales del Ecuador.** Permitirían comparar esta situación con otras comunidades rurales y revisar qué factores económicos, de atención médica o culturales influyen más en la asistencia a controles preventivos [@oms2009determinantes].
 
 # Pregunta preliminar de investigación
 
-¿Qué factores socioeconómicos, territoriales, institucionales y culturales inciden en la asistencia a los controles preventivos de atención primaria de salud de las familias rurales y las personas adultas mayores de la parroquia El Cisne, cantón Loja, provincia de Loja?
+¿Qué factores económicos, de transporte, de atención en el servicio y culturales influyen en la asistencia a los controles médicos preventivos de las familias rurales y los adultos mayores de la parroquia El Cisne, cantón Loja?
 
 # Reflexión ética y compromiso académico
 
-Si este estudio se realizara en territorio, el enfoque ético del Trabajo Social exigiría tratar a las familias de El Cisne como sujetos de derechos y no como culpables de sus carencias. Se aplicaría consentimiento informado comprensible, se aseguraría la confidencialidad y el anonimato absoluto sin recopilar datos identificables, y se respetaría el derecho a no participar sin afectar su atención sanitaria, valorando además la medicina tradicional con respeto intercultural.
+Si esta investigación llegara a realizarse, se debería tratar a los habitantes de El Cisne con pleno respeto, sin culparlos ni juzgarlos por sus dificultades. Para proteger sus derechos, se pediría consentimiento informado con palabras claras, se mantendría la confidencialidad sin usar nombres ni datos personales y se respetaría su decisión de participar o no sin afectar su atención médica, valorando también sus prácticas tradicionales de cuidado.
 
-Transformar la opinión inicial en una pregunta científica permitió pasar de un juicio reduccionista a una interrogante abierta, delimitada y orientada por evidencia verificable [@hernandez2014metodologia]. Como compromiso académico concreto, asumo verificar cada fuente consultada, citar rigurosamente en formato APA 7, no fabricar datos y cuestionar mis propios supuestos antes de formular conclusiones.
+Al transformar la opinión inicial en una pregunta de investigación aprendí a dejar de lado los prejuicios y a buscar explicaciones basadas en hechos verificables [@hernandez2014metodologia]. Como compromiso académico, me propongo revisar siempre fuentes confiables, citar correctamente en normas APA 7, no inventar información y cuestionar mis propias ideas antes de sacar conclusiones.
 
 # Declaración de uso de inteligencia artificial
 
-Utilicé herramientas de inteligencia artificial como apoyo para organizar la estructura del documento, aclarar dudas metodológicas sobre el paso de la opinión cotidiana a la pregunta de investigación y revisar la claridad de la redacción y el formato APA 7. Revisé críticamente cada sugerencia y elaboré personalmente la selección de la problemática en la parroquia El Cisne, el enfoque ético y la reflexión final con ideas propias.
+Utilicé herramientas de inteligencia artificial para organizar las secciones del trabajo, aclarar dudas sobre cómo redactar una pregunta de investigación y revisar la ortografía y el formato APA 7. Revisé cada sugerencia y elaboré personalmente la elección del problema en la parroquia El Cisne, el enfoque ético y la reflexión final con mis propias palabras.
 
 \newpage
 

@@ -30,10 +30,14 @@
 \usepackage{fancyhdr}
 \usepackage{setspace} 
 \usepackage{ragged2e} 
+\usepackage[none]{hyphenat}
+\hyphenpenalty=10000
+\exhyphenpenalty=10000
+\sloppy
 \usepackage{titlesec}
 \usepackage{url}
 \def\UrlBreaks{\do\/\do-\do\.\do\_\do\?\do\=\do\&\do\%}
-\usepackage[colorlinks,linkcolor=blue,urlcolor=blue,citecolor=blue,breaklinks]{hyperref}
+\usepackage[colorlinks=true,linkcolor=black,urlcolor=black,citecolor=black,breaklinks]{hyperref}
 
 % --- Pandoc Compatibility Block ---
 \providecommand{\citeproc}[2]{\hyperlink{#1}{#2}}
