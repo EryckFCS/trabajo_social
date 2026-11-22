@@ -4,13 +4,15 @@ course: "Metodología de la Investigación"
 semester: 'Segundo Semestre "[POR DEFINIR PARALELO]"'
 period: "PII 2026"
 session: "Sesión 2 — Actividad de Aprendizaje Autónomo"
-date: "[POR DEFINIR FECHA]"
+task-date: "[POR DEFINIR FECHA]"
 author: "Sandra Lorena Seraquive Cuenca"
 professor: "Ec. Geanella Manrique Merchán, Mgtr."
+logo: ../../../../config/assets/logo_unesum.png
 lang: es
 fontsize: 11pt
 linestretch: 1.5
 bibliography: references.bib
+csl: ../../../../config/apa.csl
 link-citations: true
 format:
   pdf:
@@ -25,29 +27,39 @@ format:
 
 # Problemática seleccionada y afirmación cotidiana
 
-[POR REDACTAR: definir la problemática social concreta y contextualizada en Ecuador, junto con la afirmación cotidiana identificada como opinión no comprobada.]
+La problemática social seleccionada es la baja asistencia a los controles médicos preventivos y a la atención primaria de salud entre las familias rurales y las personas adultas mayores de la parroquia El Cisne, perteneciente al cantón Loja, provincia de Loja, Ecuador. Esta situación reviste especial relevancia para el Trabajo Social porque la salud constituye un derecho garantizado por el Estado ecuatoriano, cuya realización efectiva depende de condiciones territoriales, socioeconómicas e institucionales [@constitucion2008ecuador].
+
+Frente a esta realidad suele circular la siguiente afirmación cotidiana, presentada aquí como una opinión no comprobada y no como un hecho demostrado: «La gente de la parroquia El Cisne no acude al centro de salud porque no le importa cuidarse y prefiere quedarse con remedios caseros».
 
 # Análisis crítico de la afirmación
 
-[POR REDACTAR: 4 a 6 líneas explicando qué presupone la afirmación, por qué podría ser incompleta y qué riesgos implica aceptarla sin investigación previa.]
+Esta frase presupone que la inasistencia sanitaria responde solo a desinterés individual y reduce las prácticas culturales de cuidado a un obstáculo personal. Resulta incompleta porque omite determinantes sociales como la distancia desde los barrios rurales, el costo del transporte, la disponibilidad de turnos y los horarios agrícolas [@oms2009determinantes]. Aceptar esta opinión sin investigar conlleva el riesgo de culpabilizar a la comunidad, reforzar estereotipos rurales y diseñar intervenciones ineficaces [@hernandez2014metodologia].
 
 # Evidencias y fuentes necesarias
 
-[POR REDACTAR: proponer al menos tres tipos de fuentes o evidencias pertinentes y justificar brevemente para qué serviría cada una sin inventar datos.]
+Para trascender la opinión cotidiana y construir conocimiento verificable sin inventar datos, se requerirían al menos tres tipos de fuentes pertinentes [@naupas2023metodologia]:
+
+1. **Registros administrativos del establecimiento de salud del Ministerio de Salud Pública en la parroquia El Cisne.** Servirían para conocer de manera agregada y anónima la frecuencia de atenciones preventivas, los horarios de mayor demanda, las brechas de seguimiento en grupos prioritarios y la disponibilidad real de insumos o citas médicas.
+2. **Estadísticas oficiales territoriales y demográficas del Instituto Nacional de Estadística y Censos y del Plan de Desarrollo y Ordenamiento Territorial de la parroquia El Cisne.** Permitirían contextualizar la dispersión poblacional, la estructura etaria, las condiciones de conectividad vial, el transporte rural y los indicadores de pobreza por necesidades básicas insatisfechas que inciden en el traslado hacia el centro de salud.
+3. **Literatura científica sobre determinantes sociales de la salud y acceso a atención primaria en zonas rurales andinas del Ecuador.** Aportaría marcos conceptuales y hallazgos empíricos previos para contrastar si las barreras económicas, institucionales e interculturales explican la baja utilización de controles preventivos con mayor solidez que la atribución al desinterés individual [@oms2009determinantes].
 
 # Pregunta preliminar de investigación
 
-[POR REDACTAR: pregunta clara, abierta, viable y no estigmatizante que incluya población, fenómeno y contexto.]
+¿Qué factores socioeconómicos, territoriales, institucionales y culturales inciden en la asistencia a los controles preventivos de atención primaria de salud de las familias rurales y las personas adultas mayores de la parroquia El Cisne, cantón Loja, provincia de Loja?
 
 # Reflexión ética y compromiso académico
 
-[POR REDACTAR: 4 a 6 líneas sobre el enfoque ético, respeto a la dignidad, confidencialidad y derechos de las personas, seguidas de 3 a 4 líneas sobre el aprendizaje obtenido entre la opinión inicial y la pregunta científica y el compromiso concreto con la honestidad académica.]
+Si este estudio se realizara en territorio, el enfoque ético del Trabajo Social exigiría tratar a las familias de El Cisne como sujetos de derechos y no como culpables de sus carencias. Se aplicaría consentimiento informado comprensible, se aseguraría la confidencialidad y el anonimato absoluto sin recopilar datos identificables, y se respetaría el derecho a no participar sin afectar su atención sanitaria, valorando además la medicina tradicional con respeto intercultural.
+
+Transformar la opinión inicial en una pregunta científica permitió pasar de un juicio reduccionista a una interrogante abierta, delimitada y orientada por evidencia verificable [@hernandez2014metodologia]. Como compromiso académico concreto, asumo verificar cada fuente consultada, citar rigurosamente en formato APA 7, no fabricar datos y cuestionar mis propios supuestos antes de formular conclusiones.
 
 # Declaración de uso de inteligencia artificial
 
-[POR COMPLETAR: elegir Opción A o Opción B conforme a la directriz de la Sesión 2.]
+Utilicé herramientas de inteligencia artificial como apoyo para organizar la estructura del documento, aclarar dudas metodológicas sobre el paso de la opinión cotidiana a la pregunta de investigación y revisar la claridad de la redacción y el formato APA 7. Revisé críticamente cada sugerencia y elaboré personalmente la selección de la problemática en la parroquia El Cisne, el enfoque ético y la reflexión final con ideas propias.
 
-# Referencias
+\newpage
+
+# Referencias {.unnumbered}
 
 ::: {#refs}
 :::

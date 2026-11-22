@@ -3,6 +3,12 @@
 \documentclass[$if(fontsize)$$fontsize$$else$12pt$endif$,spanish]{$if(documentclass)$$documentclass$$else$article$endif$}
 
 \usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{tikz}
+\definecolor{unesumgreen}{RGB}{0,143,0}
+\definecolor{unesumred}{RGB}{230,25,25}
+\definecolor{unesumtopgreen}{RGB}{110,165,110}
+\definecolor{unesumtopred}{RGB}{235,120,115}
 \usepackage{geometry}
 \usepackage{indentfirst} 
 \usepackage{caption}
@@ -120,38 +126,77 @@ $header-includes$
 \begin{document}
 
 % --- CARÁTULA UNESUM ---
-\begin{center}
-    \vspace*{1.5cm}
-    \normalsize\textbf{UNIVERSIDAD ESTATAL DEL SUR DE MANABÍ} \\[0.2cm]
-    \normalsize Creada mediante la Ley Pública Registro Oficial 261 del 7 de febrero del 2001 \\[0.4cm]
-    \normalsize\textbf{FACULTAD DE CIENCIAS SOCIALES, HUMANÍSTICAS Y DE LA EDUCACIÓN} \\[0.3cm]
-    \textbf{CARRERA TRABAJO SOCIAL} \\[1.2cm]
-    
-    \textbf{NOMBRE DE LA MATERIA:} $if(course)$$course$$else$Fundamentos del Trabajo Social$endif$ \\[0.3cm]
-    \textbf{SEMESTRE Y PARALELO:} $if(semester)$$semester$$else$Primer Semestre$endif$ \\[0.3cm]
-    \textbf{PERIODO ACADÉMICO:} $if(period)$$period$$else$PI 2026$endif$ \\[0.3cm]
-$if(session)$
-    \textbf{SESIÓN / ACTIVIDAD:} $session$ \\[0.3cm]
-$endif$
-$if(date)$
-    \textbf{FECHA:} $date$ \\[0.3cm]
-$endif$
-    \vspace{0.6cm}
-    
-    \textbf{TEMA:} \\[0.2cm]
-    $if(title)$$title$$else$Tema del Informe$endif$ \\[1.2cm]
-    
-    \textbf{INTEGRANTE:} \\[0.2cm]
-    $if(author)$$author$$else$Sandra Lorena Seraquive Cuenca$endif$ \\[1.2cm]
-    
-    \textbf{DOCENTE FACILITADOR:} \\[0.2cm]
-    $if(professor)$$professor$$else$Lcda. Ligia Geomara Párraga Vélez, Mgs.$endif$ \\[1.5cm]
-    
-    \textbf{JIPIJAPA, MANABÍ, ECUADOR}
-\end{center}
-
+\begin{titlepage}
 \thispagestyle{empty}
-\newpage
+\begin{tikzpicture}[remember picture, overlay]
+  % Línea horizontal superior bicolor
+  \fill[unesumtopgreen] ([xshift=0.8cm, yshift=-0.7cm]current page.north west) rectangle ([xshift=-5.6cm, yshift=-0.88cm]current page.north east);
+  \fill[unesumtopred] ([xshift=-5.3cm, yshift=-0.7cm]current page.north east) rectangle ([xshift=-0.8cm, yshift=-0.88cm]current page.north east);
+
+  % Logo superior izquierdo
+$if(logo)$
+  \node[anchor=north west, inner sep=0pt] at ([xshift=1.15cm, yshift=-1.45cm]current page.north west) {\includegraphics[width=2.3cm]{$logo$}};
+$endif$
+
+  % Franja vertical tricolor izquierda (verde - rojo - verde)
+  \fill[unesumgreen] ([xshift=1.35cm, yshift=-4.55cm]current page.north west) rectangle ([xshift=2.0cm, yshift=3.45cm]current page.south west);
+  \fill[unesumred]   ([xshift=2.0cm,  yshift=-4.55cm]current page.north west) rectangle ([xshift=2.65cm, yshift=3.45cm]current page.south west);
+  \fill[unesumgreen] ([xshift=2.65cm, yshift=-4.55cm]current page.north west) rectangle ([xshift=3.3cm, yshift=3.45cm]current page.south west);
+
+  % Logo inferior izquierdo atenuado
+$if(logo)$
+  \node[anchor=south west, inner sep=0pt, opacity=0.45] at ([xshift=1.25cm, yshift=0.65cm]current page.south west) {\includegraphics[width=2.1cm]{$logo$}};
+$endif$
+\end{tikzpicture}
+
+\noindent\hspace*{2.2cm}\begin{minipage}[t]{0.82\textwidth}
+\begin{center}
+    \vspace*{0.9cm}
+    {\Large\textbf{UNIVERSIDAD ESTATAL DEL}\\[0.15cm]
+    \textbf{SUR DE MANABÍ}}\\[0.7cm]
+
+    {\large\textbf{$if(faculty)$$faculty$$else$FACULTAD DE CIENCIAS SOCIALES, HUMANÍSTICAS Y DE LA EDUCACIÓN$endif$}}\\[0.45cm]
+
+    {\normalsize\textbf{CARRERA DE TRABAJO SOCIAL}}\\[1.1cm]
+
+    \textbf{ASIGNATURA:}\\[0.2cm]
+    $if(course)$$course$$else$Fundamentos del Trabajo Social$endif$\\[0.65cm]
+
+$if(session)$
+    \textbf{SESIÓN:}\\[0.2cm]
+    $session$\\[0.65cm]
+$endif$
+
+    \textbf{TRABAJO DE:}\\[0.2cm]
+    $if(title)$$title$$else$Tema del Informe$endif$\\[0.65cm]
+
+    \textbf{NOMBRE DEL ESTUDIANTE:}\\[0.2cm]
+    $if(author)$$author$$else$Sandra Lorena Seraquive Cuenca$endif$\\[0.65cm]
+
+    \textbf{SEMESTRE Y PARALELO:}\\[0.2cm]
+    $if(semester)$$semester$$else$Primer Semestre$endif$\\[0.65cm]
+
+    \textbf{DOCENTE:}\\[0.2cm]
+    $if(professor)$$professor$$else$Lcda. Ligia Geomara Párraga Vélez, Mgs.$endif$\\[0.65cm]
+
+$if(task-date)$
+    \textbf{FECHA:}\\[0.2cm]
+    $task-date$\\[0.75cm]
+$else$
+$if(date)$
+    \textbf{FECHA:}\\[0.2cm]
+    $date$\\[0.75cm]
+$else$
+    \vspace{0.3cm}
+$endif$
+$endif$
+
+    \textbf{JIPIJAPA – MANABÍ – ECUADOR}\\[0.35cm]
+    \textbf{$if(period)$$period$$else$PII 2026$endif$}
+\end{center}
+\end{minipage}
+\end{titlepage}
+
 \pagenumbering{arabic}
 $if(linestretch)$
 \setstretch{$linestretch$}
