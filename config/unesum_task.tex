@@ -55,6 +55,55 @@ $endif$
 
 \noindent\hspace*{2.2cm}\begin{minipage}[t]{0.82\textwidth}
 \begin{center}
+$if(members)$
+    \vspace*{0.4cm}
+    {\Large\textbf{UNIVERSIDAD ESTATAL DEL}\\[0.12cm]
+    \textbf{SUR DE MANABÍ}}\\[0.45cm]
+
+    {\large\textbf{$if(faculty)$$faculty$$else$FACULTAD DE CIENCIAS SOCIALES, HUMANÍSTICAS Y DE LA EDUCACIÓN$endif$}}\\[0.3cm]
+
+    {\normalsize\textbf{CARRERA DE TRABAJO SOCIAL}}\\[0.65cm]
+
+    \textbf{ASIGNATURA:}\\[0.15cm]
+    $if(course)$$course$$else$Fundamentos del Trabajo Social$endif$\\[0.42cm]
+
+$if(session)$
+    \textbf{SESIÓN:}\\[0.15cm]
+    $session$\\[0.42cm]
+$endif$
+
+    \textbf{TRABAJO DE:}\\[0.15cm]
+    $if(title)$$title$$else$Tema del Informe$endif$\\[0.42cm]
+
+$if(group)$
+    \textbf{$group$}\\[0.22cm]
+$endif$
+    \textbf{$if(author-label)$$author-label$$else$INTEGRANTES:$endif$}\\[0.15cm]
+    {\setstretch{1.05}\small
+$for(members)$
+    $members$$sep$\\
+$endfor$
+    }\par\vspace{0.42cm}
+
+    \textbf{SEMESTRE Y PARALELO:}\\[0.15cm]
+    $if(semester)$$semester$$else$Primer Semestre$endif$\\[0.42cm]
+
+    \textbf{DOCENTE:}\\[0.15cm]
+    $if(professor)$$professor$$else$Lcda. Ligia Geomara Párraga Vélez, Mgs.$endif$\\[0.45cm]
+
+$if(task-date)$
+    \textbf{FECHA:}\\[0.15cm]
+    $task-date$\\[0.45cm]
+$else$
+$if(date)$
+    \textbf{FECHA:}\\[0.15cm]
+    $date$\\[0.45cm]
+$endif$
+$endif$
+
+    \textbf{JIPIJAPA – MANABÍ – ECUADOR}\\[0.2cm]
+    \textbf{$if(period)$$period$$else$PII 2026$endif$}
+$else$
     \vspace*{0.9cm}
     {\Large\textbf{UNIVERSIDAD ESTATAL DEL}\\[0.15cm]
     \textbf{SUR DE MANABÍ}}\\[0.7cm]
@@ -74,7 +123,10 @@ $endif$
     \textbf{TRABAJO DE:}\\[0.2cm]
     $if(title)$$title$$else$Tema del Informe$endif$\\[0.65cm]
 
-    \textbf{NOMBRE DEL ESTUDIANTE:}\\[0.2cm]
+$if(group)$
+    \textbf{$group$}\\[0.25cm]
+$endif$
+    \textbf{$if(author-label)$$author-label$$else$NOMBRE DEL ESTUDIANTE:$endif$}\\[0.2cm]
     $if(author)$$author$$else$Sandra Lorena Seraquive Cuenca$endif$\\[0.65cm]
 
     \textbf{SEMESTRE Y PARALELO:}\\[0.2cm]
@@ -97,6 +149,7 @@ $endif$
 
     \textbf{JIPIJAPA – MANABÍ – ECUADOR}\\[0.35cm]
     \textbf{$if(period)$$period$$else$PII 2026$endif$}
+$endif$
 \end{center}
 \end{minipage}
 \end{titlepage}

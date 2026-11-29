@@ -1,0 +1,7 @@
+# Brechas digitales y su impacto en la educación
+
+La brecha digital es la diferencia en la posibilidad de acceder, usar y aprovechar la tecnología. Abarca la ausencia de conectividad o dispositivos, las desigualdades en habilidades digitales y las dificultades para transformar el acceso en aprendizaje efectivo. Además, suele relacionarse con factores territoriales y socioeconómicos [@unesco2023gem].
+
+El Instituto Nacional de Estadística y Censos reportó para Ecuador un 66,0 % de hogares con acceso a internet, un 77,2 % de personas que utilizaron internet, un 57,7 % de personas con teléfono inteligente y un 5,4 % de analfabetismo digital [@inec2024tic]. Estos indicadores cuentan con definiciones y denominadores distintos, por lo que no deben interpretarse como medidas equivalentes entre sí.
+
+La falta de conexión o de habilidades digitales dificulta la asistencia a clases virtuales, la entrega de tareas y la búsqueda de información confiable. Las instituciones educativas pueden reducir estos obstáculos mediante materiales descargables, alternativas impresas, espacios comunitarios de conexión y capacitación continua. El propósito no se limita a distribuir dispositivos, sino a garantizar su aprovechamiento para aprender de forma segura y efectiva [@unesco2023gem].

@@ -1,0 +1,18 @@
+# Evolución de la Educación 1.0 a la 4.0
+
+Los avances técnicos han transformado el aprendizaje mediante plataformas virtuales y herramientas digitales cuyo aporte depende de la planificación pedagógica, la capacitación docente y las condiciones reales de acceso [@unesco2023gem]. En este marco histórico, la Educación 1.0 se vincula con la pedagogía tradicional enfocada en el docente, los libros y la memorización. La Educación 2.0 integra recursos electrónicos como computadoras y proyectores. La Educación 3.0 prioriza el internet, la conectividad y la formación colaborativa. Finalmente, la Educación 4.0 combina tecnologías digitales y metodologías activas para desarrollar creatividad, pensamiento crítico, colaboración y resolución de problemas [@bonfield2020transformation; @mukul2023digital]. Estas denominaciones representan una clasificación conceptual y no etapas universales ni estrictamente secuenciales.
+
+| Modelo | Enfoque | Recursos |
+| :--- | :--- | :--- |
+| Educación 1.0 | Transmisión de conocimientos | Libros, pizarra, cuadernos |
+| Educación 2.0 | Apoyo tecnológico | Computadoras, proyectores |
+| Educación 3.0 | Conectividad y colaboración | Internet, foros, aulas virtuales |
+| Educación 4.0 | Competencias e innovación | Plataformas, simuladores, herramientas inteligentes |
+
+: Evolución de los modelos educativos de la Educación 1.0 a la 4.0 {#tbl-evolucion-educacion}
+
+::: {.tablenote}
+Elaboración propia a partir de @bonfield2020transformation y @mukul2023digital.
+:::
+
+La transformación de la Educación 1.0 a la 4.0 refleja también un desplazamiento en los roles formativos: el estudiante deja de ser un receptor pasivo de contenidos para asumir un papel autónomo y crítico, mientras el docente pasa de expositor único a diseñador de experiencias y mediador del aprendizaje [@bonfield2020transformation]. En este sentido, la tecnología debe elegirse por su utilidad pedagógica y no solo por ser novedosa, articulando recursos tradicionales y digitales según los objetivos y necesidades de cada grupo [@mukul2023digital].

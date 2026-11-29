@@ -1,0 +1,62 @@
+---
+title: "Tecnología Educativa, Medios Didácticos, Brechas Digitales y Generaciones en el Aprendizaje"
+course: "Tecnología de la Información y Comunicación"
+semester: 'Segundo Semestre "C" — Modalidad en Línea'
+period: "PII 2026"
+group: "GRUPO 2"
+author-label: "INTEGRANTES:"
+members:
+  - "DELGADO BASURTO MELANY MAYERLY"
+  - "LOOR VASQUEZ PAOLA DAYANARA"
+  - "POMBOSA CAMANA CRISTHIAN FABRICIO"
+  - "SERAQUIVE CUENCA SANDRA LORENA"
+  - "SIMBA PILLAJO ANDREA ESTEFANIA"
+  - "VALENCIA AGUIRRE LUCIA ALEXANDRA"
+  - "ZAMBRANO CENTENO NELSON EDUARDO"
+professor: "Ing. Dandy Jamileth Palma Chavez"
+logo: ../../../../config/assets/logo_unesum.png
+lang: es
+fontsize: 11pt
+linestretch: 1.5
+bibliography: references.bib
+csl: ../../../../config/apa.csl
+link-citations: true
+filters:
+  - ../../../../config/apa_tablenote.lua
+format:
+  pdf:
+    pdf-engine: lualatex
+    template: ../../../../config/unesum_task.tex
+    output-file: "Grupo 2 -Taller1.pdf"
+    toc: false
+    number-sections: true
+    colorlinks: true
+    linkcolor: black
+    citecolor: black
+    urlcolor: black
+    keep-tex: true
+  docx:
+    reference-doc: ../../../../config/reference-apa7.docx
+    output-file: "Grupo 2 -Taller1.docx"
+    toc: false
+    number-sections: true
+---
+
+{{< include chapters/01_evolucion_educacion.qmd >}}
+
+{{< include chapters/02_enfoques_tecnologia.qmd >}}
+
+{{< include chapters/03_medios_didacticos.qmd >}}
+
+{{< include chapters/04_brechas_digitales.qmd >}}
+
+{{< include chapters/05_generaciones_tecnologia.qmd >}}
+
+{{< include chapters/06_conclusiones.qmd >}}
+
+{{< pagebreak >}}
+
+# Referencias
+
+::: {#refs}
+:::

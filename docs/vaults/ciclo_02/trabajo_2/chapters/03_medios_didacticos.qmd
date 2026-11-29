@@ -1,0 +1,20 @@
+# Tipos de medios didácticos
+
+Los medios didácticos son recursos diseñados o adaptados para facilitar la mediación pedagógica, la explicación de conceptos y la participación activa del estudiantado. @abdulrahaman2020multimedia revisaron herramientas multimedia empleadas en la enseñanza y destacaron que la combinación adecuada de textos, imágenes, audio, video y animaciones mejora la comprensión y la retención cuando se alinea con los objetivos de aprendizaje.
+
+Dentro de esta clasificación, los medios impresos conservan vigencia porque permiten estudiar sin conexión eléctrica ni acceso a internet, aunque su actualización resulta más lenta. Los medios visuales sintetizan relaciones complejas mediante mapas, esquemas e infografías que orientan la atención, siempre que mantengan un diseño limpio. Por su parte, los medios audiovisuales integran imagen en movimiento y sonido para contextualizar realidades sociales concretas, mientras que los medios digitales ofrecen interactividad, retroalimentación y comunicación sincrónica o asincrónica en plataformas virtuales, aunque dependen de la conectividad y de las competencias tecnológicas de quienes los utilizan [@abdulrahaman2020multimedia].
+
+| Tipo | Ejemplos | Ventajas y limitaciones |
+| :--- | :--- | :--- |
+| Impresos | Libros, guías, folletos | Permiten estudiar sin internet; su actualización es más lenta. |
+| Visuales | Mapas, gráficos, infografías | Organizan ideas con claridad; un diseño confuso dificulta la comprensión. |
+| Audiovisuales | Videos, documentales, grabaciones | Combinan imagen y sonido; pueden requerir equipos o conexión. |
+| Digitales | Aulas virtuales, aplicaciones, libros electrónicos | Facilitan el acceso y la interacción; dependen de conectividad y habilidades digitales. |
+
+: Clasificación de medios didácticos, ejemplos y alcance pedagógico {#tbl-medios-didacticos}
+
+::: {.tablenote}
+Elaboración propia a partir de @abdulrahaman2020multimedia.
+:::
+
+Ningún medio sustituye por sí solo la planificación docente, por lo que su elección debe responder al propósito formativo y al contexto del grupo. En una misma secuencia didáctica, resulta efectivo leer una guía impresa descargable, analizar un documental breve, sintetizar hallazgos en un mapa conceptual y resolver una actividad colaborativa en el aula virtual.

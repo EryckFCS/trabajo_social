@@ -54,6 +54,7 @@
 \RequirePackage{eso-pic}
 \RequirePackage{transparent}
 \RequirePackage{etoolbox}
+\RequirePackage{needspace}
 \RequirePackage{pdflscape}
 \RequirePackage{rotating}
 \RequirePackage{picture}
@@ -153,34 +154,63 @@
   skip=10pt
 }
 
+\BeforeBeginEnvironment{longtable}{%
+  \begingroup
+  \renewcommand{\normalsize}{\fontsize{9}{10.5}\selectfont}%
+  \fontsize{9}{10.5}\selectfont
+}
+\AfterEndEnvironment{longtable}{\endgroup}
+
 \AtBeginEnvironment{longtable}{%
+  \renewcommand{\normalsize}{\fontsize{9}{10.5}\selectfont}%
+  \fontsize{9}{10.5}\selectfont
   \setstretch{1.0}%
+  \tolerance=2000%
   \setlength{\parskip}{0pt}%
   \setlength{\parindent}{0pt}%
+  \setlength{\JustifyingParindent}{0pt}%
+  \setlength{\LTpre}{6pt}%
+  \setlength{\LTpost}{2pt}%
   \setlength{\LTcapwidth}{\linewidth}%
   \setlength{\LTleft}{0pt}%
   \setlength{\LTright}{\fill}%
-  \RaggedRight
+  \let\raggedright\justifying
+  \justifying
 }
+
+\BeforeBeginEnvironment{tabular}{%
+  \begingroup
+  \renewcommand{\normalsize}{\fontsize{9}{10.5}\selectfont}%
+  \fontsize{9}{10.5}\selectfont
+}
+\AfterEndEnvironment{tabular}{\endgroup}
+
 \AtBeginEnvironment{tabular}{%
+  \renewcommand{\normalsize}{\fontsize{9}{10.5}\selectfont}%
+  \fontsize{9}{10.5}\selectfont
+  \setstretch{1.0}%
   \setlength{\parindent}{0pt}%
-  \RaggedRight
+  \setlength{\JustifyingParindent}{0pt}%
+  \let\raggedright\justifying
+  \justifying
 }
 
 \appto\TPTnoteSettings{\footnotesize\justifying}
 
-% --- Macros para notas de tablas y figuras (APA 7) ---
-\newcommand{\tablenote}[1]{%
-  \par
-  \vspace{4pt}%
+% --- Entorno y macros para notas de tablas y figuras (APA 7) ---
+\newenvironment{tablenoteenv}{%
+  \par\vspace{-2pt}%
   \noindent
   \begin{minipage}{\linewidth}%
-    \noindent
-    \justifying
-    \small
-    \textit{Nota.} #1%
+    \setlength{\parindent}{0pt}%
+    \noindent\justifying\setstretch{1.0}\fontsize{9.5}{11.5}\selectfont
+    \textit{Nota.} \ignorespaces
+}{%
   \end{minipage}%
-  \vspace{6pt}%
+  \par\vspace{10pt}%
+}
+\newcommand{\tablenote}[1]{%
+  \begin{tablenoteenv}#1\end{tablenoteenv}%
 }
 \newcommand{\fuente}[1]{\tablenote{#1}}
 
@@ -263,6 +293,28 @@
   \renewcommand{\listfigurename}{Índice de Figuras}%
   \renewcommand{\abstractname}{Resumen}%
   \renewcommand{\refname}{Referencias}%
+  \BeforeBeginEnvironment{longtable}{%
+    \begingroup
+    \renewcommand{\normalsize}{\fontsize{9}{10.5}\selectfont}%
+    \fontsize{9}{10.5}\selectfont
+  }%
+  \AfterEndEnvironment{longtable}{\endgroup}%
+  \AtBeginEnvironment{longtable}{%
+    \renewcommand{\normalsize}{\fontsize{9}{10.5}\selectfont}%
+    \fontsize{9}{10.5}\selectfont
+    \setstretch{1.0}%
+    \tolerance=2000%
+    \setlength{\parskip}{0pt}%
+    \setlength{\parindent}{0pt}%
+    \setlength{\JustifyingParindent}{0pt}%
+    \setlength{\LTpre}{6pt}%
+    \setlength{\LTpost}{2pt}%
+    \setlength{\LTcapwidth}{\linewidth}%
+    \setlength{\LTleft}{0pt}%
+    \setlength{\LTright}{\fill}%
+    \let\raggedright\justifying
+    \justifying
+  }%
   \justifying
   \setlength{\parindent}{1.27cm}%
   \setlength{\parskip}{0pt}%

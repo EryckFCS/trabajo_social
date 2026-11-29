@@ -1,0 +1,7 @@
+# Introducción {.unnumbered}
+
+Los avances técnicos han modificado el aprendizaje a través de plataformas virtuales, contenidos audiovisuales y herramientas digitales. Estos recursos pueden agilizar el acceso a la información, pero sus aportes están sujetos a la planificación pedagógica, a la capacitación docente y a las condiciones reales de acceso de los estudiantes. @unesco2023gem señala que la tecnología no beneficia a todos por igual; por lo tanto, es fundamental estudiar sus oportunidades y retos.
+
+# Objetivo general {.unnumbered}
+
+Analizar la evolución de la educación, los enfoques de tecnología educativa, los medios didácticos, las brechas digitales y la influencia generacional en los procesos de aprendizaje y adaptación a las aulas actuales.

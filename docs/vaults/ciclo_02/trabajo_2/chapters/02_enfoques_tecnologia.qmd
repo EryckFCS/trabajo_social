@@ -1,0 +1,32 @@
+# Enfoques de tecnología educativa
+
+## Conductismo
+
+Concibe el aprendizaje como un cambio en la conducta observable producido por estímulos ambientales, práctica repetida y refuerzo [@ertmer2013behaviorism]. El docente organiza contenidos secuenciales y define respuestas esperadas, mientras el estudiante ejercita habilidades básicas hasta automatizarlas. En entornos digitales se implementa mediante cuestionarios autocalificados, ejercicios de repetición, simuladores procedimentales y sistemas de retroalimentación inmediata que consolidan conceptos fundamentales.
+
+## Cognitivismo
+
+Analiza los procesos mentales internos mediante los cuales el estudiante recibe, organiza, almacena y recupera la información en su memoria [@ertmer2013behaviorism]. A diferencia del conductismo, enfatiza la comprensión significativa, la atención y la relación con esquemas cognitivos previos. En tecnología educativa se apoya en mapas conceptuales, organizadores gráficos, resúmenes estructurados e infografías interactivas que facilitan el razonamiento y la resolución de problemas.
+
+## Constructivismo
+
+Sostiene que el conocimiento no se transfiere de forma pasiva, sino que cada persona lo construye activamente a partir de sus experiencias, saberes previos e interacción con el entorno social [@ertmer2013behaviorism]. El docente actúa como mediador y propone situaciones auténticas de análisis. En aulas virtuales se concreta mediante aprendizaje basado en proyectos, estudios de caso, simulaciones e investigaciones colaborativas sobre problemáticas comunitarias reales.
+
+## Conectivismo
+
+Propone que en la era digital el aprendizaje ocurre mediante la creación y el mantenimiento de conexiones entre personas, redes, bases de datos y fuentes especializadas de información [@siemens2005connectivism]. Como el conocimiento se actualiza con rapidez, resulta más importante saber localizar, evaluar y articular recursos que memorizar datos estáticos. Se aplica en foros académicos, bibliotecas digitales, comunidades virtuales de práctica y entornos colaborativos en línea.
+
+| Enfoque | Aplicación tecnológica |
+| :--- | :--- |
+| Conductismo | Cuestionarios y ejercicios con retroalimentación |
+| Cognitivismo | Mapas conceptuales e infografías |
+| Constructivismo | Proyectos y simulaciones |
+| Conectivismo | Foros, bibliotecas digitales y redes de aprendizaje |
+
+: Enfoques de tecnología educativa y su aplicación práctica {#tbl-enfoques-tecnologia}
+
+::: {.tablenote}
+Elaboración propia a partir de @ertmer2013behaviorism y @siemens2005connectivism.
+:::
+
+Estos enfoques pueden combinarse en una misma experiencia formativa: explicar un tema, practicarlo y después resolver un problema de manera colaborativa. La selección depende de los objetivos y de las características de los estudiantes.

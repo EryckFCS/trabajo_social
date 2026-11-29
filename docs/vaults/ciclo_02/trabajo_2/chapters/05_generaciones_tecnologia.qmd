@@ -1,0 +1,21 @@
+# Generaciones y adaptación tecnológica
+
+Las generaciones se clasifican según periodos aproximados de nacimiento y vivencias sociales compartidas. Estas trayectorias influyen en la relación con la tecnología, pero la edad no condiciona por sí sola las capacidades digitales: también inciden la experiencia, la educación, la motivación y el acceso disponible [@staddon2020bringing; @haase2025it].
+
+| Generación | Periodo aproximado | Contexto tecnológico general |
+| :--- | :--- | :--- |
+| Baby boomers | 1946–1964 | Crecieron con radio, televisión y medios impresos; muchas personas han incorporado herramientas digitales. |
+| Generación X | 1965–1980 | Vivió la expansión de las computadoras personales y los inicios del internet. |
+| Millennials o Y | 1981–1996 | Experimentó la expansión de internet, el correo electrónico y las redes sociales. |
+| Generación Z | 1997–2012 | Creció con teléfonos inteligentes y contenidos en línea; usar redes no garantiza habilidades de investigación académica. |
+| Generación Alfa | Desde 2013 | Se desarrolla rodeada de pantallas y aplicaciones; requiere orientación y contenidos adecuados a su edad. |
+
+: Generaciones y contexto tecnológico general {#tbl-generaciones-tecnologia}
+
+::: {.tablenote}
+Elaboración propia a partir de @staddon2020bringing, @hofrova2024generation y @haase2025it.
+:::
+
+Los intervalos varían según la clasificación y las características no son universales. En los procesos educativos actuales, estas trayectorias generan estilos de aprendizaje y ritmos de adaptación distintos: las cohortes más jóvenes suelen navegar con rapidez en dispositivos móviles, pero el uso cotidiano de redes sociales no garantiza por sí solo habilidades de búsqueda académica, verificación de fuentes ni redacción formal [@staddon2020bringing]. A su vez, el estudiantado adulto aporta experiencia laboral, constancia y autorregulación, logrando un desempeño sólido en entornos virtuales cuando recibe instrucciones claras y acompañamiento oportuno [@haase2025it].
+
+Para incluir a todo el estudiantado conviene combinar lecturas estructuradas, explicaciones guiadas, videos, proyectos colaborativos y plataformas accesibles, evitando estereotipos basados en la edad. Asimismo, @hofrova2024generation revisan específicamente los retos educativos vinculados con la Generación Alfa y subrayan la necesidad de fomentar el pensamiento crítico y el uso seguro de las tecnologías desde edades tempranas.
