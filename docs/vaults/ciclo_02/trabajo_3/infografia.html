@@ -1,0 +1,836 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Infografía · Historia de la investigación y metodología del Trabajo Social</title>
+  <style>
+    :root {
+      --unesum-green: #008f00;
+      --unesum-green-deep: #005714;
+      --unesum-green-dark: #00340c;
+      --unesum-green-soft: #eaf7ea;
+      --unesum-red: #e61919;
+      --unesum-red-deep: #b81414;
+      --unesum-red-soft: #fdeeee;
+      --unesum-gold: #c68b18;
+      --unesum-gold-soft: #fdf6e6;
+      --bg: #f1f5f1;
+      --card: #ffffff;
+      --text: #1b241d;
+      --muted: #4b5a4e;
+      --border: #d5e0d6;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: "Segoe UI", "Calibri", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      width: 1120px;
+      margin: 0 auto;
+      padding: 24px;
+      line-height: 1.44;
+    }
+
+    .canvas {
+      background: var(--card);
+      border-radius: 18px;
+      overflow: hidden;
+      box-shadow: 0 10px 30px rgba(0, 52, 12, 0.11);
+      border: 1px solid var(--border);
+    }
+
+    /* TRICOLOR TOP BAR UNESUM */
+    .tricolor-bar {
+      display: grid;
+      grid-template-columns: 1fr 0.65fr 1fr;
+      height: 10px;
+    }
+    .tricolor-bar .g { background: var(--unesum-green); }
+    .tricolor-bar .r { background: var(--unesum-red); }
+
+    /* HEADER */
+    .header {
+      background: linear-gradient(135deg, var(--unesum-green-dark) 0%, var(--unesum-green-deep) 58%, var(--unesum-green) 100%);
+      color: #ffffff;
+      padding: 26px 38px 24px;
+      position: relative;
+    }
+
+    .header-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      font-size: 12px;
+      letter-spacing: 0.6px;
+      text-transform: uppercase;
+      color: #dcf2dd;
+      margin-bottom: 16px;
+      font-weight: 700;
+    }
+
+    .badge-session {
+      background: rgba(255, 255, 255, 0.15);
+      border: 1px solid rgba(255, 255, 255, 0.32);
+      padding: 5px 14px;
+      border-radius: 999px;
+      font-size: 11.5px;
+      color: #ffffff;
+      white-space: nowrap;
+    }
+
+    .header-hero {
+      display: grid;
+      grid-template-columns: 108px 1fr;
+      gap: 22px;
+      align-items: center;
+      margin-bottom: 16px;
+    }
+
+    .logo-frame {
+      width: 108px;
+      height: 108px;
+      border-radius: 20px;
+      background: #ffffff;
+      padding: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.24);
+      border: 3px solid rgba(255, 255, 255, 0.9);
+    }
+
+    .logo-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+    }
+
+    .header h1 {
+      font-size: 29px;
+      line-height: 1.18;
+      font-weight: 800;
+      margin-bottom: 8px;
+      letter-spacing: -0.3px;
+    }
+
+    .header .subtitle {
+      font-size: 15px;
+      color: #e4f5e5;
+      max-width: 850px;
+    }
+
+    .legend {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .legend-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 12.5px;
+      font-weight: 700;
+      background: #ffffff;
+      color: var(--unesum-green-dark);
+    }
+
+    /* TIMELINE SECTION */
+    .content {
+      padding: 26px 36px 26px;
+    }
+
+    .top-bar-content {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 18px;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .section-kicker {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 12.5px;
+      text-transform: uppercase;
+      letter-spacing: 0.9px;
+      font-weight: 800;
+      color: var(--unesum-green-deep);
+      background: var(--unesum-green-soft);
+      padding: 6px 14px;
+      border-radius: 8px;
+      border: 1px solid #c6e5c7;
+    }
+
+    .motto-pill {
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--unesum-red-deep);
+      background: var(--unesum-red-soft);
+      border: 1px solid #f2c2c2;
+      padding: 6px 14px;
+      border-radius: 8px;
+    }
+
+    .timeline {
+      position: relative;
+      padding-left: 56px;
+    }
+
+    .timeline::before {
+      content: "";
+      position: absolute;
+      left: 21px;
+      top: 18px;
+      bottom: 18px;
+      width: 5px;
+      border-radius: 5px;
+      background: linear-gradient(180deg, var(--unesum-green) 0%, var(--unesum-gold) 50%, var(--unesum-red) 100%);
+    }
+
+    .milestone {
+      position: relative;
+      margin-bottom: 16px;
+      border-radius: 16px;
+      padding: 16px 20px;
+      border: 1px solid var(--border);
+      background: #ffffff;
+      display: grid;
+      grid-template-columns: 116px 1fr;
+      gap: 18px;
+      align-items: center;
+    }
+
+    .milestone:last-child {
+      margin-bottom: 0;
+    }
+
+    .milestone.inv {
+      border-left: 6px solid var(--unesum-green);
+      background: linear-gradient(90deg, var(--unesum-green-soft) 0%, #ffffff 28%);
+    }
+
+    .milestone.ts {
+      border-left: 6px solid var(--unesum-red-deep);
+      background: linear-gradient(90deg, var(--unesum-red-soft) 0%, #ffffff 28%);
+    }
+
+    .spine-num {
+      position: absolute;
+      left: -53px;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 16px;
+      font-weight: 800;
+      color: #ffffff;
+      border: 3px solid #ffffff;
+      box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+    }
+
+    .inv .spine-num {
+      background: var(--unesum-green-deep);
+    }
+
+    .ts .spine-num {
+      background: var(--unesum-red-deep);
+    }
+
+    .illus-box {
+      width: 116px;
+      height: 116px;
+      border-radius: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: #ffffff;
+      border: 1.5px solid var(--border);
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+      padding: 8px;
+    }
+
+    .inv .illus-box {
+      border-color: #bfe0c0;
+      background: linear-gradient(145deg, #ffffff 0%, #f1faf1 100%);
+    }
+
+    .ts .illus-box {
+      border-color: #f0c2c2;
+      background: linear-gradient(145deg, #ffffff 0%, #fff4f4 100%);
+    }
+
+    .card-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 5px;
+      flex-wrap: wrap;
+    }
+
+    .date-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 12.5px;
+      font-weight: 800;
+      letter-spacing: 0.4px;
+      padding: 3px 11px;
+      border-radius: 6px;
+    }
+
+    .inv .date-tag {
+      background: var(--unesum-green-deep);
+      color: #ffffff;
+    }
+
+    .ts .date-tag {
+      background: var(--unesum-red-deep);
+      color: #ffffff;
+    }
+
+    .track-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      font-size: 11.5px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    .inv .track-label { color: var(--unesum-green-deep); }
+    .ts .track-label { color: var(--unesum-red-deep); }
+
+    .milestone h2 {
+      font-size: 18.5px;
+      font-weight: 800;
+      color: #102014;
+      margin-bottom: 5px;
+      line-height: 1.24;
+    }
+
+    .milestone p {
+      font-size: 14px;
+      color: var(--text);
+      margin-bottom: 7px;
+    }
+
+    .importance {
+      display: flex;
+      align-items: flex-start;
+      gap: 7px;
+      font-size: 13.5px;
+      padding: 7px 11px;
+      border-radius: 8px;
+      margin-bottom: 0 !important;
+    }
+
+    .inv .importance {
+      background: rgba(0, 143, 0, 0.085);
+      color: #0b3312;
+    }
+
+    .ts .importance {
+      background: rgba(230, 25, 25, 0.08);
+      color: #4b0d0d;
+    }
+
+    .imp-icon {
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+
+    /* MANABI FULL-WIDTH CALLOUT WITH SCENE ILLUSTRATION */
+    .callout-manabi {
+      margin-top: 22px;
+      background: var(--unesum-gold-soft);
+      border: 1.5px solid #e6c57a;
+      border-left: 6px solid var(--unesum-gold);
+      border-radius: 16px;
+      padding: 18px 22px;
+      display: grid;
+      grid-template-columns: 1fr 225px;
+      gap: 20px;
+      align-items: center;
+    }
+
+    .callout-manabi h3 {
+      font-size: 18px;
+      font-weight: 800;
+      color: #7c520a;
+      margin-bottom: 7px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .callout-manabi .topic-line {
+      font-size: 14px;
+      font-weight: 700;
+      color: #242117;
+      margin-bottom: 7px;
+    }
+
+    .callout-manabi p {
+      font-size: 14px;
+      color: var(--text);
+    }
+
+    .manabi-scene {
+      background: #ffffff;
+      border: 1.5px solid #ead29c;
+      border-radius: 14px;
+      padding: 10px 12px;
+      text-align: center;
+    }
+
+    .manabi-scene .scene-caption {
+      font-size: 12px;
+      font-weight: 800;
+      color: var(--unesum-green-deep);
+      margin-top: 4px;
+      line-height: 1.25;
+    }
+
+    /* CONCLUSION BOX */
+    .conclusion-box {
+      margin-top: 16px;
+      background: var(--unesum-green-soft);
+      border: 1.5px solid #b8dfba;
+      border-left: 6px solid var(--unesum-green-deep);
+      border-radius: 16px;
+      padding: 18px 22px;
+      display: grid;
+      grid-template-columns: 76px 1fr;
+      gap: 18px;
+      align-items: center;
+    }
+
+    .conclusion-icon-wrap {
+      width: 76px;
+      height: 76px;
+      border-radius: 16px;
+      background: #ffffff;
+      border: 1.5px solid #bfe0c0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .conclusion-box h3 {
+      font-size: 17.5px;
+      font-weight: 800;
+      color: var(--unesum-green-dark);
+      margin-bottom: 4px;
+    }
+
+    .conclusion-box .question-prompt {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--unesum-red-deep);
+      margin-bottom: 6px;
+    }
+
+    .conclusion-box p {
+      font-size: 14px;
+      color: var(--text);
+    }
+
+    /* FOOTER */
+    .footer {
+      background: var(--unesum-green-dark);
+      color: #e9f3ea;
+      padding: 20px 36px 22px;
+      font-size: 12.5px;
+      border-top: 4px solid var(--unesum-red-deep);
+    }
+
+    .footer h4 {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      font-size: 12.5px;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      color: #ffd36e;
+      margin-bottom: 8px;
+    }
+
+    .refs li {
+      list-style: none;
+      margin-bottom: 5px;
+      padding-left: 14px;
+      text-indent: -14px;
+      line-height: 1.4;
+      color: #e2efe3;
+    }
+
+    .ai-note {
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+      margin-top: 10px;
+      padding-top: 9px;
+      border-top: 1px solid rgba(255, 255, 255, 0.18);
+      color: #cfe4d1;
+      font-size: 12px;
+    }
+  </style>
+</head>
+<body>
+  <div class="canvas">
+    <div class="tricolor-bar">
+      <div class="g"></div>
+      <div class="r"></div>
+      <div class="g"></div>
+    </div>
+
+    <header class="header">
+      <div class="header-top">
+        <span>Universidad Estatal del Sur de Manabí · Carrera de Trabajo Social</span>
+        <span class="badge-session">Metodología de la Investigación · Sesión 3 · Paralelo «C» · PII 2026</span>
+      </div>
+
+      <div class="header-hero">
+        <div class="logo-frame">
+          <img src="../../../../config/assets/logo_unesum.png" alt="Escudo oficial de la Universidad Estatal del Sur de Manabí" />
+        </div>
+        <div>
+          <h1>De la observación al compromiso social en la historia de la investigación y del Trabajo Social</h1>
+          <p class="subtitle">
+            Recorrido desde el razonamiento clásico hasta la investigación social rigurosa y su aporte al Trabajo Social.
+          </p>
+        </div>
+      </div>
+
+      <div class="legend">
+        <span class="legend-pill">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#008f00" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+          Historia de la investigación
+        </span>
+        <span class="legend-pill">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#b81414" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          Metodología del Trabajo Social
+        </span>
+        <span class="legend-pill">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#c68b18" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          Aplicación a Ecuador y Manabí
+        </span>
+      </div>
+    </header>
+
+    <main class="content">
+      <div class="top-bar-content">
+        <div class="section-kicker">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/>
+          </svg>
+          Línea de tiempo
+        </div>
+      </div>
+
+      <section class="timeline">
+        <!-- Hito 1: Columna griega + pergamino -->
+        <article class="milestone inv">
+          <div class="spine-num">1</div>
+          <div class="illus-box" aria-hidden="true">
+            <svg width="92" height="92" viewBox="0 0 100 100">
+              <rect x="14" y="80" width="72" height="8" rx="2" fill="#005714"/>
+              <rect x="20" y="73" width="60" height="7" rx="1.5" fill="#77b879"/>
+              <rect x="27" y="32" width="46" height="41" fill="#e2efe3" stroke="#005714" stroke-width="2"/>
+              <line x1="36" y1="34" x2="36" y2="71" stroke="#539856" stroke-width="2.5"/>
+              <line x1="45" y1="34" x2="45" y2="71" stroke="#539856" stroke-width="2.5"/>
+              <line x1="55" y1="34" x2="55" y2="71" stroke="#539856" stroke-width="2.5"/>
+              <line x1="64" y1="34" x2="64" y2="71" stroke="#539856" stroke-width="2.5"/>
+              <rect x="20" y="25" width="60" height="7" rx="2" fill="#008f00"/>
+              <circle cx="22" cy="24" r="7" fill="#c6e5c7" stroke="#005714" stroke-width="2"/>
+              <circle cx="78" cy="24" r="7" fill="#c6e5c7" stroke="#005714" stroke-width="2"/>
+              <circle cx="22" cy="24" r="2.5" fill="#005714"/>
+              <circle cx="78" cy="24" r="2.5" fill="#005714"/>
+              <polygon points="14,19 50,8 86,19" fill="#c68b18" stroke="#005714" stroke-width="2"/>
+            </svg>
+          </div>
+          <div>
+            <div class="card-meta">
+              <span class="date-tag">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+                Siglo IV a. C.
+              </span>
+              <span class="track-label">Historia de la investigación</span>
+            </div>
+            <h2>Aristóteles y el método lógico-empírico</h2>
+            <p>
+              Aristóteles sistematizó la observación de la realidad y propuso reglas formales de razonamiento mediante la inducción y la deducción en su conjunto de tratados lógicos conocido como el Órganon. Con ello diferenció el conocimiento fundamentado de la simple opinión cotidiana.
+            </p>
+            <p class="importance">
+              <svg class="imp-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <span><strong>Importancia:</strong> Sentó las bases del pensamiento ordenado al exigir coherencia lógica y observación directa antes de aceptar una afirmación como verdadera.</span>
+            </p>
+          </div>
+        </article>
+
+        <!-- Hito 2: Matraz + microscopio/átomo -->
+        <article class="milestone inv">
+          <div class="spine-num">2</div>
+          <div class="illus-box" aria-hidden="true">
+            <svg width="92" height="92" viewBox="0 0 100 100">
+              <rect x="38" y="14" width="24" height="6" rx="2" fill="#005714"/>
+              <path d="M42 20 L42 40 L20 78 C18 82 21 86 26 86 L74 86 C79 86 82 82 80 78 L58 40 L58 20 Z" fill="#eaf7ea" stroke="#005714" stroke-width="2.5"/>
+              <path d="M29 63 L71 63 L78 78 C79 81 77 83 74 83 L26 83 C23 83 21 81 22 78 Z" fill="#008f00" opacity="0.88"/>
+              <circle cx="42" cy="72" r="3.5" fill="#ffffff"/>
+              <circle cx="56" cy="75" r="2.5" fill="#ffffff"/>
+              <circle cx="50" cy="54" r="3" fill="#c68b18"/>
+              <circle cx="46" cy="44" r="2" fill="#c68b18"/>
+              <circle cx="76" cy="28" r="11" fill="#fdf6e6" stroke="#c68b18" stroke-width="2"/>
+              <path d="M76 21 L76 35 M69 28 L83 28" stroke="#c68b18" stroke-width="2.2" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <div>
+            <div class="card-meta">
+              <span class="date-tag">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+                Siglos XVI – XVII
+              </span>
+              <span class="track-label">Historia de la investigación</span>
+            </div>
+            <h2>Galileo Galilei, Francis Bacon y la revolución científica</h2>
+            <p>
+              Galileo combinó la experimentación controlada con la medición matemática de los fenómenos, mientras Francis Bacon defendió la inducción empírica en su obra Novum Organum publicada en 1620. Ambos impulsaron el abandono del argumento de autoridad como criterio suficiente de verdad (Hernández-Sampieri &amp; Mendoza, 2018).
+            </p>
+            <p class="importance">
+              <svg class="imp-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <span><strong>Importancia:</strong> Consolidó el método científico moderno basado en hipótesis, pruebas observables y verificación abierta ante cualquier investigador.</span>
+            </p>
+          </div>
+        </article>
+
+        <!-- Hito 3: Casa comunitaria Hull House + comunidad -->
+        <article class="milestone ts">
+          <div class="spine-num">3</div>
+          <div class="illus-box" aria-hidden="true">
+            <svg width="92" height="92" viewBox="0 0 100 100">
+              <polygon points="18,46 50,18 82,46" fill="#b81414" stroke="#6d0a0a" stroke-width="2"/>
+              <rect x="25" y="46" width="50" height="36" rx="2" fill="#fdeeee" stroke="#6d0a0a" stroke-width="2"/>
+              <rect x="44" y="60" width="12" height="22" rx="1.5" fill="#c68b18"/>
+              <rect x="31" y="53" width="9" height="9" rx="1" fill="#ffffff" stroke="#b81414" stroke-width="1.5"/>
+              <rect x="60" y="53" width="9" height="9" rx="1" fill="#ffffff" stroke="#b81414" stroke-width="1.5"/>
+              <circle cx="24" cy="74" r="6" fill="#008f00"/>
+              <path d="M15 88 C15 82 33 82 33 88" fill="#005714"/>
+              <circle cx="76" cy="74" r="6" fill="#008f00"/>
+              <path d="M67 88 C67 82 85 82 85 88" fill="#005714"/>
+            </svg>
+          </div>
+          <div>
+            <div class="card-meta">
+              <span class="date-tag">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+                1889
+              </span>
+              <span class="track-label">Metodología del Trabajo Social</span>
+            </div>
+            <h2>Jane Addams y la experiencia de Hull House</h2>
+            <p>
+              Jane Addams y Ellen Gates Starr fundaron en Chicago el centro comunitario Hull House, donde articularon la acción barrial con el levantamiento de mapas sociales sobre salarios, vivienda y salud. Esta experiencia dio origen en 1895 a la obra colectiva Hull-House Maps and Papers.
+            </p>
+            <p class="importance">
+              <svg class="imp-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <span><strong>Importancia:</strong> Demostró que la investigación territorial y participativa permite visibilizar las condiciones del entorno antes de diseñar políticas sociales.</span>
+            </p>
+          </div>
+        </article>
+
+        <!-- Hito 4: Gráfica estadística + lupa social -->
+        <article class="milestone inv">
+          <div class="spine-num">4</div>
+          <div class="illus-box" aria-hidden="true">
+            <svg width="92" height="92" viewBox="0 0 100 100">
+              <rect x="16" y="18" width="68" height="62" rx="8" fill="#ffffff" stroke="#005714" stroke-width="2.2"/>
+              <rect x="25" y="54" width="10" height="18" rx="2" fill="#77b879"/>
+              <rect x="40" y="42" width="10" height="30" rx="2" fill="#008f00"/>
+              <rect x="55" y="30" width="10" height="42" rx="2" fill="#005714"/>
+              <polyline points="28,46 44,34 60,24 72,28" fill="none" stroke="#c68b18" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+              <circle cx="71" cy="64" r="13" fill="#eaf7ea" stroke="#005714" stroke-width="2.5"/>
+              <line x1="80" y1="73" x2="90" y2="83" stroke="#005714" stroke-width="4" stroke-linecap="round"/>
+              <circle cx="71" cy="64" r="5" fill="#008f00"/>
+            </svg>
+          </div>
+          <div>
+            <div class="card-meta">
+              <span class="date-tag">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+                1895
+              </span>
+              <span class="track-label">Historia de la investigación</span>
+            </div>
+            <h2>Émile Durkheim y las ciencias sociales</h2>
+            <p>
+              En Las reglas del método sociológico, publicado en 1895, Émile Durkheim propuso estudiar los hechos sociales con rigor empírico, comparación sistemática y análisis de datos colectivos. Así mostró que la vida social posee regularidades susceptibles de investigación científica (Hernández-Sampieri &amp; Mendoza, 2018).
+            </p>
+            <p class="importance">
+              <svg class="imp-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <span><strong>Importancia:</strong> Legitimó la investigación sobre problemas humanos y comunitarios sin reducirlos a impresiones subjetivas o prejuicios morales.</span>
+            </p>
+          </div>
+        </article>
+
+        <!-- Hito 5: Carpeta de Diagnóstico Social + lupa -->
+        <article class="milestone ts">
+          <div class="spine-num">5</div>
+          <div class="illus-box" aria-hidden="true">
+            <svg width="92" height="92" viewBox="0 0 100 100">
+              <rect x="22" y="20" width="52" height="66" rx="6" fill="#ffffff" stroke="#b81414" stroke-width="2.4"/>
+              <rect x="37" y="13" width="22" height="11" rx="3" fill="#c68b18" stroke="#6d0a0a" stroke-width="1.8"/>
+              <line x1="32" y1="36" x2="64" y2="36" stroke="#b81414" stroke-width="2.6" stroke-linecap="round"/>
+              <line x1="32" y1="47" x2="58" y2="47" stroke="#7d8a80" stroke-width="2.2" stroke-linecap="round"/>
+              <line x1="32" y1="57" x2="54" y2="57" stroke="#7d8a80" stroke-width="2.2" stroke-linecap="round"/>
+              <polyline points="32,70 37,75 46,65" fill="none" stroke="#008f00" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+              <circle cx="69" cy="68" r="12" fill="#fdeeee" stroke="#b81414" stroke-width="2.5"/>
+              <line x1="78" y1="77" x2="88" y2="87" stroke="#b81414" stroke-width="4" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <div>
+            <div class="card-meta">
+              <span class="date-tag">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+                1917
+              </span>
+              <span class="track-label">Metodología del Trabajo Social</span>
+            </div>
+            <h2>Mary Richmond y el diagnóstico social</h2>
+            <p>
+              Con la publicación de Social Diagnosis, Richmond (1917) organizó procedimientos claros para entrevistar, contrastar fuentes familiares e institucionales y formular un diagnóstico social fundado en evidencias. Su propuesta superó la asistencia improvisada de la caridad tradicional.
+            </p>
+            <p class="importance">
+              <svg class="imp-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <span><strong>Importancia:</strong> Profesionalizó el Trabajo Social al establecer que toda decisión de intervención requiere un estudio previo verificado.</span>
+            </p>
+          </div>
+        </article>
+
+        <!-- Hito 6: Mapa de América Latina + manos solidarias -->
+        <article class="milestone ts">
+          <div class="spine-num">6</div>
+          <div class="illus-box" aria-hidden="true">
+            <svg width="92" height="92" viewBox="0 0 100 100">
+              <circle cx="50" cy="50" r="36" fill="#eaf7ea" stroke="#008f00" stroke-width="2"/>
+              <path d="M40 20 L54 22 L66 32 L72 44 L64 58 L56 72 L49 82 L44 74 L43 58 L35 45 L33 32 Z" fill="#008f00" stroke="#005714" stroke-width="1.8" stroke-linejoin="round"/>
+              <circle cx="38" cy="36" r="4.5" fill="#e61919" stroke="#ffffff" stroke-width="1.5"/>
+              <path d="M18 68 C25 78 36 84 48 84" fill="none" stroke="#b81414" stroke-width="4" stroke-linecap="round"/>
+              <path d="M82 68 C75 78 64 84 52 84" fill="none" stroke="#b81414" stroke-width="4" stroke-linecap="round"/>
+              <circle cx="24" cy="30" r="4" fill="#c68b18"/>
+              <circle cx="76" cy="30" r="4" fill="#c68b18"/>
+            </svg>
+          </div>
+          <div>
+            <div class="card-meta">
+              <span class="date-tag">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+                1965 – 1975
+              </span>
+              <span class="track-label">Metodología del Trabajo Social</span>
+            </div>
+            <h2>Reconceptualización latinoamericana y métodos integrados</h2>
+            <p>
+              El movimiento de Reconceptualización en América Latina cuestionó el asistencialismo acrítico y articuló los métodos clásicos de caso, grupo y comunidad con enfoques críticos e investigación participativa. Este giro situó los problemas sociales dentro de estructuras históricas de desigualdad.
+            </p>
+            <p class="importance">
+              <svg class="imp-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <span><strong>Importancia:</strong> Impulsó una práctica latinoamericana comprometida con los derechos humanos, el diálogo comunitario y la transformación social.</span>
+            </p>
+          </div>
+        </article>
+      </section>
+
+      <!-- MANABI CALLOUT WITH FULL SCENE -->
+      <section class="callout-manabi">
+        <div>
+          <h3>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/>
+            </svg>
+            ¿Para qué nos sirve hoy?
+          </h3>
+          <div class="topic-line">Barreras de acceso a servicios de salud preventiva en zonas rurales de Manabí</div>
+          <p>
+            En lugar de asumir prejuicios como que las familias no acuden por descuido, los aportes de Jane Addams, Richmond (1917) y la investigación social rigurosa nos orientan a levantar evidencias reales sobre distancias de traslado, costos de transporte, horarios de trabajo agrícola y disponibilidad de turnos, reconocidos como determinantes sociales de la salud (Organización Mundial de la Salud, 2009), antes de diseñar cualquier acompañamiento profesional.
+          </p>
+        </div>
+        <div class="manabi-scene" aria-hidden="true">
+          <svg width="185" height="98" viewBox="0 0 200 105">
+            <!-- Silueta territorial + centro de salud + comunidad -->
+            <path d="M18 28 L44 16 L60 28 L52 58 L30 72 L16 54 Z" fill="#a8dba9" stroke="#005714" stroke-width="1.8"/>
+            <circle cx="38" cy="40" r="5" fill="#e61919"/>
+            <rect x="86" y="16" width="66" height="46" rx="4" fill="#ffffff" stroke="#005714" stroke-width="2"/>
+            <rect x="108" y="8" width="22" height="10" rx="2" fill="#e61919"/>
+            <path d="M119 10 L119 16 M116 13 L122 13" stroke="#ffffff" stroke-width="2"/>
+            <rect x="94" y="25" width="12" height="10" rx="1.5" fill="#eaf7ea" stroke="#008f00" stroke-width="1.2"/>
+            <rect x="132" y="25" width="12" height="10" rx="1.5" fill="#eaf7ea" stroke="#008f00" stroke-width="1.2"/>
+            <rect x="112" y="42" width="14" height="20" rx="1.5" fill="#c68b18"/>
+            <!-- Personas comunidad -->
+            <circle cx="96" cy="77" r="6" fill="#005714"/>
+            <path d="M86 96 C86 87 106 87 106 96" fill="#005714"/>
+            <circle cx="119" cy="75" r="7" fill="#b81414"/>
+            <path d="M107 96 C107 86 131 86 131 96" fill="#b81414"/>
+            <circle cx="142" cy="77" r="6" fill="#008f00"/>
+            <path d="M132 96 C132 87 152 87 152 96" fill="#008f00"/>
+          </svg>
+          <div class="scene-caption">Observar, escuchar y diagnosticar sin prejuicios</div>
+        </div>
+      </section>
+
+      <!-- CONCLUSION -->
+      <section class="conclusion-box">
+        <div class="conclusion-icon-wrap" aria-hidden="true">
+          <svg width="46" height="46" viewBox="0 0 24 24" fill="none" stroke="#005714" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7c.7.5 1 1.3 1 2.1V17h6v-.2c0-.8.3-1.6 1-2.1A7 7 0 0 0 12 2z" fill="#fdf6e6"/>
+          </svg>
+        </div>
+        <div>
+          <h3>Conclusión</h3>
+          <p>
+            La historia de la investigación nos enseña que comprender la realidad social exige superar las opiniones cotidianas mediante observación sistemática, evidencia verificable y análisis crítico del contexto. Para ejercer un Trabajo Social riguroso y ético en nuestras aulas y comunidades, debemos investigar antes de juzgar, escuchar las voces del territorio con respeto y fundamentar cada intervención en datos reales que promuevan dignidad, equidad y justicia social.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <h4>
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>
+        </svg>
+        Referencias
+      </h4>
+      <ul class="refs">
+        <li>Hernández-Sampieri, R., &amp; Mendoza, C. P. (2018). <em>Metodología de la investigación: las rutas cuantitativa, cualitativa y mixta</em>. McGraw-Hill Interamericana Editores.</li>
+        <li>Organización Mundial de la Salud. (2009). <em>Subsanar las desigualdades en una generación: alcanzar la equidad sanitaria actuando sobre los determinantes sociales de la salud</em>. Organización Mundial de la Salud.</li>
+        <li>Richmond, M. E. (1917). <em>Social diagnosis</em>. Russell Sage Foundation.</li>
+      </ul>
+      <div class="ai-note">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ffd36e" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0; margin-top:1px;">
+          <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+        </svg>
+        <span><strong>Uso ético de inteligencia artificial:</strong> Utilizamos una herramienta de inteligencia artificial para sugerir la organización visual de la infografía. Contrastamos todas las fechas y redactamos las explicaciones con nuestras propias palabras.</span>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>

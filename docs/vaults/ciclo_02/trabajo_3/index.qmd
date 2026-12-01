@@ -1,0 +1,39 @@
+---
+title: "De la observación al compromiso social en la historia de la investigación y del Trabajo Social"
+course: "Metodología de la Investigación"
+semester: 'Segundo Semestre "C" — Modalidad en Línea'
+period: "PII 2026"
+session: "Sesión 3"
+group: "GRUPO 2"
+author-label: "INTEGRANTES:"
+members:
+  - "DELGADO BASURTO MELANY MAYERLY"
+  - "LOOR VASQUEZ PAOLA DAYANARA"
+  - "POMBOSA CAMANA CRISTHIAN FABRICIO"
+  - "SERAQUIVE CUENCA SANDRA LORENA"
+  - "SIMBA PILLAJO ANDREA ESTEFANIA"
+  - "VALENCIA AGUIRRE LUCIA ALEXANDRA"
+  - "ZAMBRANO CENTENO NELSON EDUARDO"
+professor: "Ec. Geanella Manrique Merchán, Mgtr."
+logo: ../../../../config/assets/logo_unesum.png
+lang: es
+fontsize: 11pt
+format:
+  pdf:
+    pdf-engine: lualatex
+    template: ../../../../config/unesum_task.tex
+    output-file: "Grupo 2 - Sesion 3 - Infografia.pdf"
+    toc: false
+    number-sections: false
+---
+
+```{=latex}
+\newgeometry{margin=0.45cm}
+\thispagestyle{empty}
+\vspace*{\fill}
+\begin{center}
+\includegraphics[width=\textwidth,height=0.96\textheight,keepaspectratio]{Grupo 2 - Infografia Sesion 3.png}
+\end{center}
+\vspace*{\fill}
+\restoregeometry
+```
