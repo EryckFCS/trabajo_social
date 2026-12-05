@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Cuadro Sinóptico — Sesión 4</title>
+<style>
+  @page {
+    size: A4 landscape;
+    margin: 0;
+  }
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+  body {
+    width: 297mm;
+    height: 208mm;
+    font-family: "Segoe UI", "Calibri", "Arial", sans-serif;
+    background: #F6F8F6;
+    color: #1F2D27;
+    overflow: hidden;
+    position: relative;
+  }
+
+  /* Fondo sutil estilo Canva con formas orgánicas pasteles */
+  .bg-blob-1 {
+    position: absolute;
+    top: -45mm;
+    right: -35mm;
+    width: 130mm;
+    height: 130mm;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(169, 214, 189, 0.35) 0%, rgba(169, 214, 189, 0) 70%);
+    z-index: 0;
+  }
+  .bg-blob-2 {
+    position: absolute;
+    bottom: -50mm;
+    left: -30mm;
+    width: 140mm;
+    height: 140mm;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(244, 198, 173, 0.32) 0%, rgba(244, 198, 173, 0) 70%);
+    z-index: 0;
+  }
+
+  .canvas {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    height: 100%;
+    padding: 9mm 11mm 8mm 11mm;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+
+  /* Encabezado superior institucional + título estilo Canva */
+  .header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #FFFFFF;
+    border-radius: 12px;
+    padding: 3.5mm 6mm;
+    box-shadow: 0 3px 12px rgba(28, 63, 47, 0.07);
+    border-left: 6px solid #2D6A4F;
+    border-right: 6px solid #D97757;
+  }
+  .header-left {
+    display: flex;
+    align-items: center;
+    gap: 4mm;
+  }
+  .header-logo {
+    height: 13mm;
+    width: auto;
+  }
+  .header-title-block h1 {
+    font-size: 13.8pt;
+    font-weight: 800;
+    color: #1B4332;
+    letter-spacing: -0.2px;
+    line-height: 1.15;
+  }
+  .header-title-block p {
+    font-size: 8.6pt;
+    color: #4A6357;
+    margin-top: 1mm;
+    font-weight: 600;
+  }
+  .header-meta {
+    text-align: right;
+    font-size: 8.2pt;
+    line-height: 1.38;
+    color: #354F44;
+    background: #F1F6F3;
+    padding: 2.2mm 4mm;
+    border-radius: 8px;
+    border: 1px solid #D8E6DE;
+    white-space: nowrap;
+  }
+  .header-meta strong {
+    color: #1B4332;
+  }
+
+  /* Cuerpo del cuadro sinóptico */
+  .synoptic-grid {
+    display: flex;
+    align-items: stretch;
+    gap: 0;
+    flex: 1;
+    margin-top: 4mm;
+    margin-bottom: 3mm;
+  }
+
+  /* Columna raíz izquierda */
+  .root-col {
+    width: 44mm;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .root-card {
+    background: linear-gradient(155deg, #1B4332 0%, #2D6A4F 100%);
+    color: #FFFFFF;
+    border-radius: 14px;
+    padding: 5.5mm 4.2mm;
+    text-align: center;
+    box-shadow: 0 6px 18px rgba(27, 67, 50, 0.22);
+    border: 2px solid #A9D6BD;
+  }
+  .root-icon {
+    width: 13mm;
+    height: 13mm;
+    margin: 0 auto 2.5mm auto;
+    background: rgba(255, 255, 255, 0.16);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .root-card h2 {
+    font-size: 11.2pt;
+    font-weight: 800;
+    line-height: 1.25;
+    margin-bottom: 2.5mm;
+  }
+  .root-card p {
+    font-size: 7.9pt;
+    line-height: 1.32;
+    color: #E3F2E9;
+  }
+
+  /* Llave principal SVG */
+  .main-brace {
+    width: 9mm;
+    display: flex;
+    align-items: stretch;
+  }
+  .main-brace svg {
+    width: 100%;
+    height: 100%;
+  }
+
+  /* Columna derecha: 4 ramas principales */
+  .branches-col {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 2.8mm;
+  }
+
+  .branch-row {
+    display: flex;
+    align-items: stretch;
+    flex: 1;
+  }
+
+  /* Tarjeta de idea principal */
+  .topic-card {
+    width: 48mm;
+    border-radius: 11px;
+    padding: 3mm 3.5mm;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+    border: 1.5px solid;
+  }
+  .topic-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 1.8mm;
+    font-size: 7.2pt;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.4px;
+    padding: 0.8mm 2.2mm;
+    border-radius: 99px;
+    margin-bottom: 1.5mm;
+  }
+  .topic-card h3 {
+    font-size: 9.7pt;
+    font-weight: 800;
+    line-height: 1.2;
+  }
+  .topic-sub {
+    font-size: 7.5pt;
+    line-height: 1.28;
+    margin-top: 1.2mm;
+    opacity: 0.9;
+  }
+
+  /* Paleta pastel diferenciada por eje */
+  .theme-1 .topic-card { background: #E3F2EA; border-color: #84C7A5; color: #153E2C; }
+  .theme-1 .topic-badge { background: #2D6A4F; color: #FFFFFF; }
+  .theme-1 .sub-brace path { stroke: #2D6A4F; }
+  .theme-1 .detail-item { background: #FFFFFF; border-left: 3.5px solid #2D6A4F; }
+  .theme-1 .detail-item strong { color: #1B4332; }
+
+  .theme-2 .topic-card { background: #E5EFF8; border-color: #8FB8DE; color: #193A5A; }
+  .theme-2 .topic-badge { background: #2B5B84; color: #FFFFFF; }
+  .theme-2 .sub-brace path { stroke: #2B5B84; }
+  .theme-2 .detail-item { background: #FFFFFF; border-left: 3.5px solid #2B5B84; }
+  .theme-2 .detail-item strong { color: #193A5A; }
+
+  .theme-3 .topic-card { background: #FCECE5; border-color: #E7A98F; color: #5E2B19; }
+  .theme-3 .topic-badge { background: #C85A32; color: #FFFFFF; }
+  .theme-3 .sub-brace path { stroke: #C85A32; }
+  .theme-3 .detail-item { background: #FFFFFF; border-left: 3.5px solid #C85A32; }
+  .theme-3 .detail-item strong { color: #8A391B; }
+
+  .theme-4 .topic-card { background: #F1EAF7; border-color: #BEA3D6; color: #3D2356; }
+  .theme-4 .topic-badge { background: #6A418F; color: #FFFFFF; }
+  .theme-4 .sub-brace path { stroke: #6A418F; }
+  .theme-4 .detail-item { background: #FFFFFF; border-left: 3.5px solid #6A418F; }
+  .theme-4 .detail-item strong { color: #4A286B; }
+
+  /* Sub-llave SVG */
+  .sub-brace {
+    width: 7mm;
+    display: flex;
+    align-items: stretch;
+  }
+  .sub-brace svg {
+    width: 100%;
+    height: 100%;
+  }
+
+  /* Contenedor de detalles / subtemas */
+  .details-list {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 1.6mm;
+  }
+  .details-grid-2x2 {
+    flex: 1;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.8mm;
+  }
+  .detail-item {
+    border-radius: 7px;
+    padding: 1.8mm 3mm;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.04);
+    border-top: 1px solid #E8ECEA;
+    border-right: 1px solid #E8ECEA;
+    border-bottom: 1px solid #E8ECEA;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+  .detail-item p {
+    font-size: 8.1pt;
+    line-height: 1.28;
+    color: #2B3A33;
+  }
+  .detail-item strong {
+    font-weight: 700;
+  }
+
+  /* Pie de lámina */
+  .footer {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    font-size: 7.3pt;
+    color: #536B5F;
+    padding: 0 1mm;
+  }
+  .footer-source {
+    white-space: nowrap;
+  }
+  .footer span strong {
+    color: #1B4332;
+  }
+</style>
+</head>
+<body>
+  <div class="bg-blob-1"></div>
+  <div class="bg-blob-2"></div>
+
+  <div class="canvas">
+    <!-- ENCABEZADO -->
+    <header class="header">
+      <div class="header-left">
+        <img class="header-logo" src="../../../../config/assets/logo_unesum.png" alt="Logo UNESUM">
+        <div class="header-title-block">
+          <h1>Habilidades sociales y pensamiento crítico en contextos humanistas</h1>
+          <p>Cuadro Sinóptico &bull; Universidad Estatal del Sur de Manabí &bull; Carrera de Trabajo Social</p>
+        </div>
+      </div>
+      <div class="header-meta">
+        <div><strong>Estudiante:</strong> Sandra Lorena Seraquive Cuenca</div>
+        <div><strong>Docente:</strong> Lcda. Yesenia Palacios, Mg. &bull; <strong>Sesión #4</strong></div>
+      </div>
+    </header>
+
+    <!-- CUADRO SINÓPTICO -->
+    <main class="synoptic-grid">
+      <!-- NODO RAÍZ -->
+      <section class="root-col">
+        <div class="root-card">
+          <div class="root-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 2a7 7 0 0 1 7 7c0 2.6-1.4 4.8-3.5 6v2a1 1 0 0 1-1 1h-5a1 1 0 0 1-1-1v-2C6.4 13.8 5 11.6 5 9a7 7 0 0 1 7-7z"/>
+              <path d="M9 21h6"/>
+              <path d="M10 11l2 2 2-2"/>
+            </svg>
+          </div>
+          <h2>Habilidades sociales y pensamiento crítico en contextos humanistas</h2>
+          <p>Integración ética, reflexiva y relacional en Trabajo Social orientada a la dignidad y transformación humana.</p>
+        </div>
+      </section>
+
+      <!-- LLAVE PRINCIPAL -->
+      <div class="main-brace">
+        <svg viewBox="0 0 36 400" preserveAspectRatio="none">
+          <path d="M 34 10 C 16 10, 20 192, 4 200 C 20 208, 16 390, 34 390" fill="none" stroke="#2D6A4F" stroke-width="3.2" stroke-linecap="round"/>
+        </svg>
+      </div>
+
+      <!-- 4 EJES TEMÁTICOS -->
+      <section class="branches-col">
+
+        <!-- EJE 1 -->
+        <div class="branch-row theme-1">
+          <div class="topic-card">
+            <span class="topic-badge">Eje 1</span>
+            <h3>Habilidades Sociales</h3>
+            <p class="topic-sub">Concepto, alcance profesional y finalidad</p>
+          </div>
+          <div class="sub-brace">
+            <svg viewBox="0 0 28 100" preserveAspectRatio="none">
+              <path d="M 26 8 C 12 8, 16 47, 2 50 C 16 53, 12 92, 26 92" fill="none" stroke-width="2.6" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <div class="details-list">
+            <div class="detail-item">
+              <p><strong>Definición general:</strong> Comportamientos aprendidos, multidimensionales y situacionales para interactuar de forma eficaz, respetuosa y positiva, modificables mediante aprendizaje según Del Prette y Del Prette, 2008.</p>
+            </div>
+            <div class="detail-item">
+              <p><strong>En Trabajo Social:</strong> Capacidades comunicativas, relacionales y emocionales para establecer vínculos constructivos con individuos, grupos y comunidades en procesos de cambio social.</p>
+            </div>
+            <div class="detail-item">
+              <p><strong>Finalidad:</strong> Incrementar la competencia social, facilitar la adaptación, elevar la calidad de vida y actuar como factor protector y promotor de la salud psicológica.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- EJE 2 -->
+        <div class="branch-row theme-2">
+          <div class="topic-card">
+            <span class="topic-badge">Eje 2</span>
+            <h3>Pensamiento Crítico</h3>
+            <p class="topic-sub">Dimensión cognitiva y vínculo relacional</p>
+          </div>
+          <div class="sub-brace">
+            <svg viewBox="0 0 28 100" preserveAspectRatio="none">
+              <path d="M 26 8 C 12 8, 16 47, 2 50 C 16 53, 12 92, 26 92" fill="none" stroke-width="2.6" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <div class="details-list">
+            <div class="detail-item">
+              <p><strong>Naturaleza cognitiva:</strong> Habilidad blanda y transversal para analizar información con objetividad, cuestionar creencias aceptadas, autorregular la conducta y decidir con argumento y ética.</p>
+            </div>
+            <div class="detail-item">
+              <p><strong>Relación con habilidades sociales:</strong> Permite interpretar puntos de vista ajenos, argumentar sin agredir, detectar prejuicios o estereotipos y comunicar con respeto y lógica.</p>
+            </div>
+            <div class="detail-item">
+              <p><strong>Aplicación profesional:</strong> Ante situaciones de violencia, posibilita cuestionar las estructuras que la sostienen, evaluar opciones con criterio ético y acompañar con empatía sin juzgar.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- EJE 3 -->
+        <div class="branch-row theme-3">
+          <div class="topic-card">
+            <span class="topic-badge">Eje 3</span>
+            <h3>Contextos Humanistas</h3>
+            <p class="topic-sub">Dignidad, modificabilidad y enfoque salugénico</p>
+          </div>
+          <div class="sub-brace">
+            <svg viewBox="0 0 28 100" preserveAspectRatio="none">
+              <path d="M 26 8 C 12 8, 16 47, 2 50 C 16 53, 12 92, 26 92" fill="none" stroke-width="2.6" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <div class="details-list">
+            <div class="detail-item">
+              <p><strong>Concepto y rasgos:</strong> Espacios centrados en la persona como sujeto activo de derechos; promueven desarrollo integral, diálogo, justicia, solidaridad y rechazo a toda discriminación o dominación.</p>
+            </div>
+            <div class="detail-item">
+              <p><strong>Modificabilidad y salugénesis:</strong> Prioriza las potencialidades sobre el déficit según Feuerstein et al., 1979, y entiende la salud como continuo hacia el bienestar impulsado por asertividad según Antonovsky, 1979.</p>
+            </div>
+            <div class="detail-item">
+              <p><strong>Práctica humanista:</strong> Acompañar desde la empatía y la participación en escuelas, programas inclusivos e instituciones para defender la equidad y fomentar la autonomía comunitaria.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- EJE 4 -->
+        <div class="branch-row theme-4">
+          <div class="topic-card">
+            <span class="topic-badge">Eje 4</span>
+            <h3>Intervenciones y Técnicas</h3>
+            <p class="topic-sub">Formación ética y ciudadana mediante IHS</p>
+          </div>
+          <div class="sub-brace">
+            <svg viewBox="0 0 28 100" preserveAspectRatio="none">
+              <path d="M 26 8 C 12 8, 16 47, 2 50 C 16 53, 12 92, 26 92" fill="none" stroke-width="2.6" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <div class="details-grid-2x2">
+            <div class="detail-item">
+              <p><strong>Modelado:</strong> Observar a un modelo ejecutar una conducta social adecuada para aprender a reproducirla, como demostrar un saludo respetuoso o pedir ayuda.</p>
+            </div>
+            <div class="detail-item">
+              <p><strong>Ensayo conductual:</strong> Practicar conductas específicas en un entorno simulado antes de la vida real, como ejercitar respuestas asertivas en grupo.</p>
+            </div>
+            <div class="detail-item">
+              <p><strong>Refuerzo positivo:</strong> Brindar elogios o reconocimiento inmediato tras una conducta adecuada para aumentar su repetición, como felicitar acuerdos sin gritos.</p>
+            </div>
+            <div class="detail-item">
+              <p><strong>Resolución de problemas:</strong> Identificar y analizar situaciones difíciles para construir soluciones efectivas en lugar de respuestas impulsivas o evitativas.</p>
+            </div>
+          </div>
+        </div>
+
+      </section>
+    </main>
+
+    <!-- PIE DE LÁMINA -->
+    <footer class="footer">
+      <span class="footer-source">Fuente: Material de clase Sesión #4 &bull; Lcda. Yesenia Palacios, Mg.</span>
+    </footer>
+  </div>
+</body>
+</html>
