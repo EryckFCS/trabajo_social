@@ -1,20 +1,21 @@
 ---
 title: "Resumen sobre las ideas de investigación y el planteamiento del problema"
 course: "Metodología de la Investigación"
-semester: 'Segundo Semestre "C" — Modalidad en Línea'
+semester: 'Segundo “C”'
 period: "PII 2026"
-session: "Sesión 4 — Actividad asincrónica"
-author-label: "ESTUDIANTE:"
+session: "Actividad Asincrónica – Sesión #4"
+author-label: "Estudiante:"
 author: "Sandra Lorena Seraquive Cuenca"
-professor: "Ec. Geanella Manrique Merchán, Mgtr."
-task-date: "4 de diciembre de 2026"
+professor: "Ec. Geanella Leonor Manrique Merchán, Mgtr."
 logo: ../../../../../config/assets/logo_unesum.png
+logo-career: ../../../../../config/assets/logo_trabajo_social.png
 lang: es
 fontsize: 11pt
+linestretch: 1.15
 format:
   pdf:
     pdf-engine: lualatex
-    template: ../../../../../config/unesum_task.tex
+    template: ../../../../../config/unesum_pii_2026.tex
     output-file: "Actividad Asincronica Sesion 4 - Seraquive Cuenca, Sandra Lorena.pdf"
     toc: false
     number-sections: false

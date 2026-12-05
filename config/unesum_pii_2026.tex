@@ -1,0 +1,105 @@
+% --- TEMPLATE QUARTO/PANDOC BRIDGE: CARATULA PII 2026 (UNESUM - TRABAJO SOCIAL) ---
+% Basado en la plantilla institucional "caratula tareas PII 2026.docx".
+% Carga la clase modular config/unesumtask.cls desde cualquier nivel de profundidad.
+\makeatletter
+\def\input@path{{../../../../../../config/}{../../../../../config/}{../../../../config/}{../../../config/}{../../config/}{config/}}
+\makeatother
+\documentclass[$if(fontsize)$$fontsize$$else$11pt$endif$,spanish]{unesumtask}
+
+$if(geometry)$
+\geometry{$for(geometry)$$geometry$$sep$,$endfor$}
+$endif$
+
+$if(highlighting-macros)$
+$highlighting-macros$
+$endif$
+
+$if(colorlinks)$
+\hypersetup{
+  colorlinks=true,
+  linkcolor=$if(linkcolor)$$linkcolor$$else$black$endif$,
+  filecolor=$if(filecolor)$$filecolor$$else$black$endif$,
+  citecolor=$if(citecolor)$$citecolor$$else$black$endif$,
+  urlcolor=$if(urlcolor)$$urlcolor$$else$black$endif$,
+  breaklinks=true,
+  pdfborder={0 0 0}
+}
+$endif$
+
+\definecolor{unesumbarGreen}{RGB}{22,106,37}
+\definecolor{unesumbarRed}{RGB}{184,29,36}
+
+$header-includes$
+
+\begin{document}
+
+% --- CARÁTULA INSTITUCIONAL PII 2026 ---
+\begin{titlepage}
+\thispagestyle{empty}
+\begin{tikzpicture}[remember picture, overlay]
+  % Barra superior bicolor de borde a borde
+  \fill[unesumbarGreen] ([xshift=0cm, yshift=-0.35cm]current page.north west) rectangle ([xshift=-4.55cm, yshift=-0.56cm]current page.north east);
+  \fill[unesumbarRed]   ([xshift=-4.38cm, yshift=-0.35cm]current page.north east) rectangle ([xshift=0cm, yshift=-0.56cm]current page.north east);
+
+  % Logo UNESUM superior izquierdo
+$if(logo)$
+  \node[anchor=north west, inner sep=0pt] at ([xshift=0.85cm, yshift=-0.82cm]current page.north west) {\includegraphics[width=1.85cm]{$logo$}};
+$endif$
+
+  % Logo Carrera de Trabajo Social superior derecho
+$if(logo-career)$
+  \node[anchor=north east, inner sep=0pt] at ([xshift=-0.85cm, yshift=-0.95cm]current page.north east) {\includegraphics[width=3.85cm]{$logo-career$}};
+$endif$
+
+  % Barra inferior bicolor de borde a borde
+  \fill[unesumbarGreen] ([xshift=0cm, yshift=0.35cm]current page.south west) rectangle ([xshift=-4.55cm, yshift=0.56cm]current page.south east);
+  \fill[unesumbarRed]   ([xshift=-4.38cm, yshift=0.35cm]current page.south east) rectangle ([xshift=0cm, yshift=0.56cm]current page.south east);
+\end{tikzpicture}
+
+\begin{center}
+    \vspace*{1.65cm}
+    {\Large\textbf{UNIVERSIDAD ESTATAL DEL SUR DE MANABÍ}}\\[0.75cm]
+
+    {\large\textbf{$if(faculty)$$faculty$$else$FACULTAD CIENCIAS HUMANÍSTICAS, SOCIALES Y DE LA EDUCACIÓN$endif$}}\\[1.35cm]
+
+    {\normalsize\textbf{Carrera de Trabajo Social}}\\[0.65cm]
+
+$if(session)$
+    {\normalsize\textbf{$session$}}\\[1.15cm]
+$endif$
+
+    \textbf{Tema:} $if(title)$$title$$else$Tema del Informe$endif$\\[1.15cm]
+
+    \textbf{$if(author-label)$$author-label$$else$Estudiante:$endif$} $if(author)$$author$$else$Sandra Lorena Seraquive Cuenca$endif$\\[1.35cm]
+
+    \textbf{Asignatura:}\\[0.12cm]
+    $if(course)$$course$$else$Metodología de la Investigación$endif$\\[0.75cm]
+
+    \textbf{Nivel y Paralelo:}\\[0.12cm]
+    $if(semester)$$semester$$else$Segundo “C”$endif$\\[1.35cm]
+
+    \textbf{Docente:}\\[0.12cm]
+    $if(professor)$$professor$$else$Ec. Geanella Manrique Merchán, Mgtr.$endif$\\[1.55cm]
+
+$if(task-date)$
+    \textbf{Fecha:} $task-date$\\[0.75cm]
+$endif$
+
+    \textbf{Periodo Académico – $if(period)$$period$$else$PII 2026$endif$}\\[1.35cm]
+
+    \textbf{Jipijapa - Manabí – Ecuador}
+\end{center}
+\end{titlepage}
+
+\pagenumbering{arabic}
+$if(linestretch)$
+\setstretch{$linestretch$}
+$else$
+\doublespacing
+$endif$
+\setlength{\parindent}{1.27cm}
+\urlstyle{same}
+
+$body$
+
+\end{document}
