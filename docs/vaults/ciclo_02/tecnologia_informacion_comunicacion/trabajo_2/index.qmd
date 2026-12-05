@@ -14,19 +14,19 @@ members:
   - "VALENCIA AGUIRRE LUCIA ALEXANDRA"
   - "ZAMBRANO CENTENO NELSON EDUARDO"
 professor: "Ing. Dandy Jamileth Palma Chavez"
-logo: ../../../../config/assets/logo_unesum.png
+logo: ../../../../../config/assets/logo_unesum.png
 lang: es
 fontsize: 11pt
 linestretch: 1.5
 bibliography: references.bib
-csl: ../../../../config/apa.csl
+csl: ../../../../../config/apa.csl
 link-citations: true
 filters:
-  - ../../../../config/apa_tablenote.lua
+  - ../../../../../config/apa_tablenote.lua
 format:
   pdf:
     pdf-engine: lualatex
-    template: ../../../../config/unesum_task.tex
+    template: ../../../../../config/unesum_task.tex
     output-file: "Grupo 2 -Taller1.pdf"
     toc: false
     number-sections: true
@@ -36,7 +36,7 @@ format:
     urlcolor: black
     keep-tex: true
   docx:
-    reference-doc: ../../../../config/reference-apa7.docx
+    reference-doc: ../../../../../config/reference-apa7.docx
     output-file: "Grupo 2 -Taller1.docx"
     toc: false
     number-sections: true

@@ -7,17 +7,17 @@ session: "Sesión 2"
 task-date: "25 de noviembre de 2026"
 author: "Sandra Lorena Seraquive Cuenca"
 professor: "Ec. Geanella Manrique Merchán, Mgtr."
-logo: ../../../../config/assets/logo_unesum.png
+logo: ../../../../../config/assets/logo_unesum.png
 lang: es
 fontsize: 11pt
 linestretch: 1.5
 bibliography: references.bib
-csl: ../../../../config/apa.csl
+csl: ../../../../../config/apa.csl
 link-citations: true
 format:
   pdf:
     pdf-engine: lualatex
-    template: ../../../../config/unesum_task.tex
+    template: ../../../../../config/unesum_task.tex
     output-file: Seraquive_Sandra_Sesion2.pdf
     toc: false
     number-sections: false
@@ -27,7 +27,7 @@ format:
     urlcolor: black
     keep-tex: true
   docx:
-    reference-doc: ../../../../config/reference-apa7.docx
+    reference-doc: ../../../../../config/reference-apa7.docx
     output-file: Seraquive_Sandra_Sesion2.docx
     toc: false
     number-sections: true

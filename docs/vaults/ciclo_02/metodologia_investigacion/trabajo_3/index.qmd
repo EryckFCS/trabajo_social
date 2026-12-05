@@ -15,13 +15,13 @@ members:
   - "VALENCIA AGUIRRE LUCIA ALEXANDRA"
   - "ZAMBRANO CENTENO NELSON EDUARDO"
 professor: "Ec. Geanella Manrique Merchán, Mgtr."
-logo: ../../../../config/assets/logo_unesum.png
+logo: ../../../../../config/assets/logo_unesum.png
 lang: es
 fontsize: 11pt
 format:
   pdf:
     pdf-engine: lualatex
-    template: ../../../../config/unesum_task.tex
+    template: ../../../../../config/unesum_task.tex
     output-file: "Grupo 2 - Sesion 3 - Infografia.pdf"
     toc: false
     number-sections: false
