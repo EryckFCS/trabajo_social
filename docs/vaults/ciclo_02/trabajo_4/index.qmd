@@ -1,0 +1,69 @@
+---
+title: "Grupos de atención prioritaria en el Ecuador"
+course: "Derechos Humanos y Ciudadanos"
+semester: 'Segundo Semestre "C" — Modalidad en Línea'
+period: "PII 2026"
+session: "Tarea 1 — Actividad de aprendizaje autónomo"
+author-label: "ESTUDIANTE:"
+author: "Seraquive Cuenca, Sandra Lorena"
+professor: "Ec. Mary Janeth García Merino, Mgtr."
+task-date: "1 de diciembre de 2026"
+logo: ../../../../config/assets/logo_unesum.png
+lang: es
+fontsize: 11pt
+format:
+  pdf:
+    pdf-engine: lualatex
+    template: ../../../../config/unesum_task.tex
+    output-file: "Tarea _1_ Seraquive Cuenca, Sandra Lorena.pdf"
+    toc: false
+    number-sections: false
+---
+
+```{=latex}
+\newgeometry{margin=0.45cm}
+\thispagestyle{empty}
+\vspace*{\fill}
+\begin{center}
+\includegraphics[width=\textwidth,height=0.96\textheight,keepaspectratio]{Infografia_Grupos_Atencion_Prioritaria.png}
+\end{center}
+\vspace*{\fill}
+\restoregeometry
+\clearpage
+```
+
+# Conclusiones
+
+Toda persona tiene derechos exigibles desde que nace, más allá de cualquier favor o ayuda pasajera. En el Trabajo Social, las necesidades básicas se atienden como obligaciones del Estado dentro de contextos políticos y culturales concretos. Cambiar la caridad por la defensa de derechos exige enfrentar las desigualdades que frenan una vida digna. Ese cambio empieza en la práctica diaria.
+
+Cada grupo de atención prioritaria enfrenta barreras distintas según su edad, salud, género o pertenencia cultural. Niños, adultos mayores, mujeres embarazadas, personas con discapacidad, privadas de libertad, migrantes, pueblos, nacionalidades y diversidades necesitan respuestas adaptadas a su realidad. La inclusión se construye con trato respetuoso y acceso real a la escuela, la salud y el trabajo.
+
+Las leyes y los acuerdos sobre desarrollo sostenible pierden fuerza cuando faltan políticas de población justas y presupuesto público suficiente. El Trabajo Social cumple una tarea directa en el territorio al escuchar a las familias y activar rutas reales de protección. Así la igualdad escrita en el papel llega a la vida de la gente.
+
+# Aporte del tema
+
+Al estudiar este tema me doy cuenta de que los grupos de atención prioritaria viven situaciones reales muy cercanas a mi entorno, como nuestros adultos mayores, las mujeres embarazadas, los niños y quienes tienen alguna discapacidad. En mi formación en Trabajo Social, conocer estos derechos me da herramientas concretas para orientar a las familias, acompañar procesos de inclusión y exigir que las instituciones respondan a tiempo. Aprender esto me compromete a trabajar con empatía y respeto por la dignidad de cada persona.
+
+# Referencias
+
+```{=latex}
+\begingroup
+\raggedright
+\setlength{\parindent}{-0.5in}
+\setlength{\leftskip}{0.5in}
+\setlength{\parskip}{6pt}
+```
+
+Caro Benítez, M. (2022). Constitucionalización del Derecho Internacional de los Derechos Humanos: Una mirada desde el enfoque Basado en Derechos Humanos y Goce Efectivo de Derechos. *Revista Jurídica Mario Alario D’Filippo*, 14(27), 155–179.
+
+Constitución de la República del Ecuador. (2008). *Registro Oficial Suplemento N.° 449*, 20 de octubre de 2008.
+
+Díaz Tolosa, R. I., Pérez Ceballos, A., & Díaz Fuenzalida, J. P. (2022). *Introducción a los derechos humanos*. Academia Judicial de Chile.
+
+Miró, C. (2022). Los derechos humanos y las políticas de población. *Notas de Población*, (115), 13–22.
+
+Naciones Unidas. (2018). *La Agenda 2030 y los Objetivos de Desarrollo Sostenible: una oportunidad para América Latina y el Caribe* (LC/G.2681-P/Rev.3). Comisión Económica para América Latina y el Caribe.
+
+```{=latex}
+\endgroup
+```

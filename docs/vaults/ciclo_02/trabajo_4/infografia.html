@@ -1,0 +1,630 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Infografía · Grupos de atención prioritaria</title>
+  <style>
+    :root {
+      --p-green-bg: #e6f4e7;
+      --p-green-mid: #c1e4c4;
+      --p-green-accent: #1d7a2f;
+      --p-green-dark: #103d19;
+
+      --p-red-bg: #fdeaea;
+      --p-red-mid: #f7c7c7;
+      --p-red-accent: #c93030;
+
+      --p-gold-bg: #fdf5df;
+      --p-gold-mid: #f5dfae;
+      --p-gold-accent: #9c6d12;
+
+      --cream: #fbfcf9;
+      --text: #1e2b20;
+      --muted: #4b5d4e;
+      --border: #d9e7da;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: "Segoe UI", "Calibri", Arial, sans-serif;
+      background: #eef4ee;
+      color: var(--text);
+      width: 1120px;
+      margin: 0 auto;
+      padding: 22px;
+      line-height: 1.35;
+    }
+
+    .canvas {
+      background: var(--cream);
+      border-radius: 24px;
+      overflow: hidden;
+      border: 2px solid #d4e4d5;
+      box-shadow: 0 12px 32px rgba(16, 61, 25, 0.08);
+    }
+
+    .ribbon {
+      display: grid;
+      grid-template-columns: 1fr 0.55fr 1fr;
+      height: 10px;
+    }
+    .ribbon .g { background: #74c47d; }
+    .ribbon .r { background: #ee7d7d; }
+
+    .header {
+      background: linear-gradient(135deg, #e9f6ea 0%, #f8fbf6 55%, #fdf4e3 100%);
+      padding: 22px 36px 18px;
+      border-bottom: 2px dashed #c8dfc9;
+      display: grid;
+      grid-template-columns: 92px 1fr;
+      gap: 20px;
+      align-items: center;
+    }
+
+    .logo-badge {
+      width: 92px;
+      height: 92px;
+      border-radius: 22px;
+      background: #ffffff;
+      padding: 8px;
+      border: 2px solid #cbe3cd;
+      box-shadow: 0 6px 16px rgba(29, 122, 47, 0.1);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .logo-badge img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+    }
+
+    .header-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 5px;
+    }
+
+    .uni-tag {
+      font-size: 11.5px;
+      font-weight: 800;
+      letter-spacing: 0.7px;
+      text-transform: uppercase;
+      color: var(--p-green-accent);
+    }
+
+    .art-chip {
+      background: var(--p-red-bg);
+      color: var(--p-red-accent);
+      border: 1px solid var(--p-red-mid);
+      padding: 4px 13px;
+      border-radius: 999px;
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.4px;
+      text-transform: uppercase;
+    }
+
+    .header h1 {
+      font-size: 29px;
+      font-weight: 800;
+      color: var(--p-green-dark);
+      line-height: 1.15;
+      margin-bottom: 5px;
+      letter-spacing: -0.3px;
+    }
+
+    .header p {
+      font-size: 13.8px;
+      color: var(--muted);
+      font-weight: 500;
+    }
+
+    .content {
+      padding: 20px 32px 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+
+    /* HERO BANNER */
+    .hero-panel {
+      background: linear-gradient(120deg, var(--p-green-bg) 0%, #ffffff 52%, var(--p-gold-bg) 100%);
+      border: 1.5px solid var(--p-green-mid);
+      border-radius: 20px;
+      padding: 16px 24px;
+      display: grid;
+      grid-template-columns: 205px 1fr 225px;
+      gap: 20px;
+      align-items: center;
+    }
+
+    .hero-center h2 {
+      font-size: 16.5px;
+      font-weight: 800;
+      color: var(--p-green-dark);
+      margin-bottom: 5px;
+    }
+
+    .hero-center p {
+      font-size: 13px;
+      color: #293a2c;
+    }
+
+    .hero-pill-box {
+      background: #ffffff;
+      border: 1.5px solid var(--p-red-mid);
+      border-radius: 14px;
+      padding: 11px 14px;
+      text-align: center;
+    }
+
+    .hero-pill-box strong {
+      display: block;
+      font-size: 12.8px;
+      color: var(--p-red-accent);
+      margin-bottom: 3px;
+    }
+
+    .hero-pill-box span {
+      font-size: 11.5px;
+      color: var(--muted);
+    }
+
+    .mosaic-title {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 4px;
+    }
+
+    .mosaic-title h2 {
+      font-size: 17.5px;
+      font-weight: 800;
+      color: var(--p-green-dark);
+    }
+
+    .mosaic-title span {
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--p-green-accent);
+      background: var(--p-green-bg);
+      padding: 4px 12px;
+      border-radius: 999px;
+      border: 1px solid var(--p-green-mid);
+    }
+
+    .mosaic-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 13px;
+    }
+
+    .tile {
+      border-radius: 18px;
+      padding: 13px 12px 14px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      border: 1.5px solid transparent;
+      box-shadow: 0 4px 12px rgba(16, 61, 25, 0.04);
+    }
+
+    .tile.green {
+      background: var(--p-green-bg);
+      border-color: var(--p-green-mid);
+    }
+
+    .tile.red {
+      background: var(--p-red-bg);
+      border-color: var(--p-red-mid);
+    }
+
+    .tile.gold {
+      background: var(--p-gold-bg);
+      border-color: var(--p-gold-mid);
+    }
+
+    .tile-art {
+      width: 140px;
+      height: 102px;
+      background: #ffffff;
+      border-radius: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 9px;
+      box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+      overflow: hidden;
+    }
+
+    .tile-badge {
+      font-size: 10.2px;
+      font-weight: 800;
+      padding: 2px 10px;
+      border-radius: 999px;
+      background: #ffffff;
+      margin-bottom: 5px;
+      text-transform: uppercase;
+      letter-spacing: 0.4px;
+    }
+
+    .tile.green .tile-badge { color: var(--p-green-accent); }
+    .tile.red .tile-badge { color: var(--p-red-accent); }
+    .tile.gold .tile-badge { color: var(--p-gold-accent); }
+
+    .tile h3 {
+      font-size: 14.2px;
+      font-weight: 800;
+      color: var(--p-green-dark);
+      margin-bottom: 4px;
+      line-height: 1.2;
+    }
+
+    .tile p {
+      font-size: 11.6px;
+      color: #2f3e32;
+      line-height: 1.34;
+    }
+
+    .bottom-trio {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 13px;
+    }
+
+    .trio-card {
+      background: #ffffff;
+      border: 1.5px solid var(--border);
+      border-radius: 16px;
+      padding: 12px 15px;
+      display: grid;
+      grid-template-columns: 62px 1fr;
+      gap: 12px;
+      align-items: center;
+    }
+
+    .trio-icon {
+      width: 62px;
+      height: 62px;
+      border-radius: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .trio-icon.g { background: var(--p-green-bg); }
+    .trio-icon.r { background: var(--p-red-bg); }
+    .trio-icon.y { background: var(--p-gold-bg); }
+
+    .trio-card h4 {
+      font-size: 13.4px;
+      font-weight: 800;
+      color: var(--p-green-dark);
+      margin-bottom: 2px;
+    }
+
+    .trio-card p {
+      font-size: 11.5px;
+      color: var(--muted);
+      line-height: 1.33;
+    }
+
+    .footer {
+      background: var(--p-green-bg);
+      border-top: 1.5px solid var(--p-green-mid);
+      padding: 11px 32px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 11px;
+      color: var(--p-green-dark);
+      font-weight: 600;
+    }
+  </style>
+</head>
+<body>
+  <div class="canvas">
+    <div class="ribbon">
+      <div class="g"></div>
+      <div class="r"></div>
+      <div class="g"></div>
+    </div>
+
+    <header class="header">
+      <div class="logo-badge">
+        <img src="../../../../config/assets/logo_unesum.png" alt="Escudo UNESUM" />
+      </div>
+      <div>
+        <div class="header-meta">
+          <span class="uni-tag">Universidad Estatal del Sur de Manabí · Trabajo Social</span>
+          <span class="art-chip">Derechos Humanos y Ciudadanos</span>
+        </div>
+        <h1>Grupos de atención prioritaria en el Ecuador</h1>
+        <p>Síntesis constitucional, enfoque basado en derechos humanos, políticas de población y Agenda 2030.</p>
+      </div>
+    </header>
+
+    <main class="content">
+      <!-- HERO VISUAL -->
+      <section class="hero-panel">
+        <svg width="200" height="106" viewBox="0 0 210 110" fill="none">
+          <!-- Fondo suave -->
+          <ellipse cx="105" cy="96" rx="88" ry="8" fill="#d8eed9"/>
+          <!-- Paraguas / Cúpula protectora -->
+          <path d="M20 50C20 22 56 6 105 6C154 6 190 22 190 50H20Z" fill="#b4e3b9" stroke="#1d7a2f" stroke-width="2.4"/>
+          <path d="M62 50C62 24 80 8 105 6C130 8 148 24 148 50H62Z" fill="#f9c2c2" stroke="#c93030" stroke-width="2"/>
+          <path d="M88 50C88 26 95 9 105 6C115 9 122 26 122 50H88Z" fill="#fbe8b6" stroke="#9c6d12" stroke-width="1.6"/>
+          <path d="M105 50V92C105 97 98 99 94 95" stroke="#9c6d12" stroke-width="3.6" stroke-linecap="round"/>
+          <!-- Personas diversas debajo -->
+          <circle cx="44" cy="67" r="7.5" fill="#f3cfa8" stroke="#103d19" stroke-width="1.6"/>
+          <path d="M31 94V80C31 75 37 73 44 73C51 73 57 75 57 80V94" fill="#74c47d" stroke="#1d7a2f" stroke-width="1.4"/>
+          <circle cx="72" cy="70" r="6.2" fill="#e0ac82" stroke="#103d19" stroke-width="1.6"/>
+          <path d="M62 94V82C62 78 66 76 72 76C78 76 82 78 82 82V94" fill="#f5cc75" stroke="#9c6d12" stroke-width="1.4"/>
+          <circle cx="136" cy="67" r="7.5" fill="#f6d5b4" stroke="#103d19" stroke-width="1.6"/>
+          <path d="M123 94V80C123 75 129 73 136 73C143 73 149 75 149 80V94" fill="#ee8e8e" stroke="#c93030" stroke-width="1.4"/>
+          <circle cx="166" cy="70" r="6.5" fill="#d99f72" stroke="#103d19" stroke-width="1.6"/>
+          <path d="M155 94V82C155 78 160 76 166 76C172 76 177 78 177 82V94" fill="#82c98a" stroke="#1d7a2f" stroke-width="1.4"/>
+          <!-- Sol / estrella -->
+          <circle cx="182" cy="18" r="8" fill="#fbe8b6" stroke="#c98e1b" stroke-width="1.4"/>
+        </svg>
+
+        <div class="hero-center">
+          <h2>Titularidad de derechos y goce efectivo</h2>
+          <p>
+            El artículo 35 garantiza atención especializada en los ámbitos público y privado, superando la caridad para transformar relaciones desiguales de poder mediante el enfoque basado en derechos humanos (Constitución de la República del Ecuador, 2008; Caro Benítez, 2022).
+          </p>
+        </div>
+
+        <div class="hero-pill-box">
+          <strong>Doble vulnerabilidad</strong>
+          <span>Protección reforzada estatal cuando concurren dos o más riesgos sociales (Constitución de la República del Ecuador, 2008, art. 35; Miró, 2022).</span>
+        </div>
+      </section>
+
+      <div class="mosaic-title">
+        <h2>Colectivos de atención prioritaria</h2>
+        <span>Integración normativa y académica</span>
+      </div>
+
+      <!-- MOSAICO ILUSTRADO 4x2 -->
+      <section class="mosaic-grid">
+        <!-- 1. Adultos mayores -->
+        <article class="tile green">
+          <div class="tile-art">
+            <svg width="128" height="92" viewBox="0 0 140 100" fill="none">
+              <rect x="10" y="10" width="120" height="80" rx="14" fill="#f3faf3"/>
+              <ellipse cx="70" cy="84" rx="44" ry="5" fill="#d4ebd5"/>
+              <!-- Abuelita -->
+              <circle cx="48" cy="31" r="10" fill="#f6d5b4" stroke="#1d7a2f" stroke-width="1.8"/>
+              <path d="M36 27C39 18 57 18 60 27" fill="#dce3dd" stroke="#7d8f80" stroke-width="2"/>
+              <circle cx="48" cy="17" r="4.5" fill="#dce3dd" stroke="#7d8f80" stroke-width="1.5"/>
+              <path d="M34 81V51C34 44 40 41 48 41C56 41 62 44 62 51V81H34Z" fill="#a8ddb0" stroke="#1d7a2f" stroke-width="1.8"/>
+              <!-- Abuelito con bastón -->
+              <circle cx="88" cy="29" r="10.5" fill="#f3cfa8" stroke="#103d19" stroke-width="1.8"/>
+              <path d="M77 25C80 18 96 18 99 25" stroke="#b8c4ba" stroke-width="3.5" stroke-linecap="round"/>
+              <path d="M74 81V49C74 42 80 39 88 39C96 39 102 42 102 49V81H74Z" fill="#f5cc75" stroke="#9c6d12" stroke-width="1.8"/>
+              <path d="M111 45V82M111 45C111 40 117 40 117 45" stroke="#9c6d12" stroke-width="3.2" stroke-linecap="round"/>
+              <path d="M100 58H111" stroke="#103d19" stroke-width="2.2" stroke-linecap="round"/>
+              <!-- Corazón -->
+              <path d="M68 18C70 15 74 16 74 19C74 22 68 26 68 26C68 26 62 22 62 19C62 16 66 15 68 18Z" fill="#f49797"/>
+            </svg>
+          </div>
+          <span class="tile-badge">Arts. 36–38</span>
+          <h3>Adultos mayores</h3>
+          <p>Desde 65 años: salud gratuita, jubilación y políticas de envejecimiento digno (Constitución de la República del Ecuador, 2008; Miró, 2022).</p>
+        </article>
+
+        <!-- 2. Niñez y adolescencia -->
+        <article class="tile red">
+          <div class="tile-art">
+            <svg width="128" height="92" viewBox="0 0 140 100" fill="none">
+              <rect x="10" y="10" width="120" height="80" rx="14" fill="#fff5f5"/>
+              <ellipse cx="70" cy="84" rx="44" ry="5" fill="#f7d7d7"/>
+              <!-- Niña -->
+              <circle cx="48" cy="34" r="10" fill="#f6d5b4" stroke="#c93030" stroke-width="1.8"/>
+              <circle cx="37" cy="30" r="4" fill="#704a32"/>
+              <circle cx="59" cy="30" r="4" fill="#704a32"/>
+              <path d="M35 81V53C35 46 41 43 48 43C55 43 61 46 61 53V81H35Z" fill="#f7b2b2" stroke="#c93030" stroke-width="1.8"/>
+              <!-- Niño -->
+              <circle cx="90" cy="37" r="9.5" fill="#e8ba92" stroke="#1d7a2f" stroke-width="1.8"/>
+              <path d="M80 33C82 26 98 26 100 33" fill="#5c3d28"/>
+              <path d="M77 81V55C77 49 83 46 90 46C97 46 103 49 103 55V81H77Z" fill="#a8ddb0" stroke="#1d7a2f" stroke-width="1.8"/>
+              <!-- Libro y estrella -->
+              <rect x="57" y="64" width="24" height="15" rx="3" fill="#ffffff" stroke="#9c6d12" stroke-width="1.6"/>
+              <path d="M69 64V79" stroke="#9c6d12" stroke-width="1.5"/>
+              <path d="M69 13L71.5 18L77 18.8L73 22.6L74 28L69 25.4L64 28L65 22.6L61 18.8L66.5 18L69 13Z" fill="#f5cc75" stroke="#9c6d12" stroke-width="1.3"/>
+            </svg>
+          </div>
+          <span class="tile-badge">Arts. 44–46</span>
+          <h3>Niñez y adolescencia</h3>
+          <p>Interés superior y protección integral internacional frente a toda violencia (Constitución de la República del Ecuador, 2008; Díaz Tolosa et al., 2022).</p>
+        </article>
+
+        <!-- 3. Mujeres embarazadas -->
+        <article class="tile gold">
+          <div class="tile-art">
+            <svg width="128" height="92" viewBox="0 0 140 100" fill="none">
+              <rect x="10" y="10" width="120" height="80" rx="14" fill="#fffaf0"/>
+              <ellipse cx="68" cy="84" rx="40" ry="5" fill="#f2e1b8"/>
+              <!-- Madre gestante -->
+              <circle cx="62" cy="27" r="10.5" fill="#f6d5b4" stroke="#9c6d12" stroke-width="1.8"/>
+              <path d="M50 26C51 16 72 15 74 27C74 27 71 21 62 21C55 21 50 26 50 26Z" fill="#6b442b"/>
+              <path d="M48 82V47C48 39 54 36 62 36C71 36 80 43 80 54C80 61 75 66 75 71V82H48Z" fill="#f7e3b5" stroke="#9c6d12" stroke-width="1.8"/>
+              <path d="M66 52C74 54 75 63 66 66" stroke="#c93030" stroke-width="2.4" stroke-linecap="round"/>
+              <!-- Cruz de salud materna -->
+              <rect x="93" y="23" width="22" height="22" rx="6" fill="#fdeaea" stroke="#c93030" stroke-width="1.6"/>
+              <path d="M104 28V40M98 34H110" stroke="#c93030" stroke-width="2.8" stroke-linecap="round"/>
+              <!-- Corazón -->
+              <path d="M35 32C37 28 43 29 43 34C43 39 35 44 35 44C35 44 27 39 27 34C27 29 33 28 35 32Z" fill="#f49797"/>
+            </svg>
+          </div>
+          <span class="tile-badge">Art. 43</span>
+          <h3>Mujeres embarazadas</h3>
+          <p>Gratuidad materna, derechos reproductivos y tutela laboral en gestación (Constitución de la República del Ecuador, 2008; Miró, 2022).</p>
+        </article>
+
+        <!-- 4. Personas con discapacidad -->
+        <article class="tile green">
+          <div class="tile-art">
+            <svg width="128" height="92" viewBox="0 0 140 100" fill="none">
+              <rect x="10" y="10" width="120" height="80" rx="14" fill="#f3faf3"/>
+              <ellipse cx="70" cy="84" rx="42" ry="5" fill="#d4ebd5"/>
+              <!-- Persona en silla de ruedas -->
+              <circle cx="64" cy="27" r="9.5" fill="#f6d5b4" stroke="#1d7a2f" stroke-width="1.8"/>
+              <path d="M55 24C57 17 71 17 73 24" fill="#5c3d28"/>
+              <path d="M58 38V58H79L86 76" stroke="#1d7a2f" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M58 46H74" stroke="#74c47d" stroke-width="4" stroke-linecap="round"/>
+              <circle cx="58" cy="66" r="16" fill="#ffffff" stroke="#1d7a2f" stroke-width="3"/>
+              <circle cx="58" cy="66" r="10" stroke="#a8ddb0" stroke-width="2" stroke-dasharray="4 3"/>
+              <circle cx="58" cy="66" r="3.5" fill="#103d19"/>
+              <circle cx="88" cy="78" r="5" fill="#a8ddb0" stroke="#1d7a2f" stroke-width="2"/>
+              <!-- Rampa / accesibilidad -->
+              <path d="M98 79H118" stroke="#9c6d12" stroke-width="2.5" stroke-linecap="round"/>
+              <path d="M104 30L106 34L110 34.5L107 37.5L108 41.5L104 39.5L100 41.5L101 37.5L98 34.5L102 34L104 30Z" fill="#f5cc75"/>
+            </svg>
+          </div>
+          <span class="tile-badge">Arts. 47–49</span>
+          <h3>Discapacidad</h3>
+          <p>Accesibilidad universal, rehabilitación e inclusión laboral y educativa (Constitución de la República del Ecuador, 2008; Díaz Tolosa et al., 2022).</p>
+        </article>
+
+        <!-- 5. Privadas de libertad -->
+        <article class="tile red">
+          <div class="tile-art">
+            <svg width="128" height="92" viewBox="0 0 140 100" fill="none">
+              <rect x="10" y="10" width="120" height="80" rx="14" fill="#fff5f5"/>
+              <!-- Ventana de rehabilitación + libro -->
+              <rect x="34" y="18" width="72" height="62" rx="10" fill="#fdeaea" stroke="#c93030" stroke-width="2"/>
+              <path d="M52 18V80M70 18V80M88 18V80" stroke="#f0a8a8" stroke-width="2.4"/>
+              <circle cx="70" cy="40" r="9.5" fill="#f6d5b4" stroke="#103d19" stroke-width="1.8"/>
+              <path d="M53 74C56 60 84 60 87 74" fill="#a8ddb0" stroke="#1d7a2f" stroke-width="1.8"/>
+              <!-- Balanza / libro de derechos -->
+              <rect x="24" y="54" width="22" height="24" rx="4" fill="#ffffff" stroke="#9c6d12" stroke-width="1.6"/>
+              <path d="M29 61H41M29 67H41" stroke="#9c6d12" stroke-width="1.6" stroke-linecap="round"/>
+              <circle cx="105" cy="30" r="8" fill="#fbe8b6" stroke="#9c6d12" stroke-width="1.5"/>
+              <path d="M102 30L104.5 32.5L109 28" stroke="#1d7a2f" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <span class="tile-badge">Art. 51</span>
+          <h3>Privadas de libertad</h3>
+          <p>Rehabilitación social, salud, educación, vínculo familiar y cero aislamiento (Constitución de la República del Ecuador, 2008).</p>
+        </article>
+
+        <!-- 6. Enfermedades catastróficas -->
+        <article class="tile gold">
+          <div class="tile-art">
+            <svg width="128" height="92" viewBox="0 0 140 100" fill="none">
+              <rect x="10" y="10" width="120" height="80" rx="14" fill="#fffaf0"/>
+              <!-- Maletín médico + monitor -->
+              <rect x="36" y="29" width="68" height="48" rx="10" fill="#ffffff" stroke="#9c6d12" stroke-width="2"/>
+              <path d="M56 29V21C56 18.5 58 17 60.5 17H79.5C82 17 84 18.5 84 21V29" stroke="#9c6d12" stroke-width="2"/>
+              <circle cx="70" cy="48" r="13" fill="#fdeaea"/>
+              <path d="M70 40V56M62 48H78" stroke="#c93030" stroke-width="4.2" stroke-linecap="round"/>
+              <path d="M42 68H57L62 61L68 72L73 65H98" stroke="#1d7a2f" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <span class="tile-badge">Art. 50</span>
+          <h3>Alta complejidad</h3>
+          <p>Atención sanitaria gratuita y oportuna alineada a la cobertura universal (Constitución de la República del Ecuador, 2008; Naciones Unidas, 2018).</p>
+        </article>
+
+        <!-- 7. Riesgo y víctimas -->
+        <article class="tile green">
+          <div class="tile-art">
+            <svg width="128" height="92" viewBox="0 0 140 100" fill="none">
+              <rect x="10" y="10" width="120" height="80" rx="14" fill="#f3faf3"/>
+              <!-- Escudo de protección + alerta -->
+              <path d="M70 16L104 30V52C104 69 89 80 70 86C51 80 36 69 36 52V30L70 16Z" fill="#dff2e0" stroke="#1d7a2f" stroke-width="2.2"/>
+              <path d="M70 31L87 62H53L70 31Z" fill="#ffffff" stroke="#c93030" stroke-width="2" stroke-linejoin="round"/>
+              <path d="M70 42V51" stroke="#c93030" stroke-width="3" stroke-linecap="round"/>
+              <circle cx="70" cy="56" r="2" fill="#c93030"/>
+            </svg>
+          </div>
+          <span class="tile-badge">Art. 35</span>
+          <h3>Riesgo y víctimas</h3>
+          <p>Tutela ante violencia, maltrato y desastres para garantizar goce efectivo (Constitución de la República del Ecuador, 2008; Caro Benítez, 2022).</p>
+        </article>
+
+        <!-- 8. Jóvenes y movilidad -->
+        <article class="tile red">
+          <div class="tile-art">
+            <svg width="128" height="92" viewBox="0 0 140 100" fill="none">
+              <rect x="10" y="10" width="120" height="80" rx="14" fill="#fff5f5"/>
+              <!-- Globo terráqueo + ruta migratoria + personas -->
+              <circle cx="70" cy="45" r="24" fill="#e6f4e7" stroke="#1d7a2f" stroke-width="2"/>
+              <ellipse cx="70" cy="45" rx="11" ry="24" stroke="#1d7a2f" stroke-width="1.6"/>
+              <path d="M46 45H94" stroke="#1d7a2f" stroke-width="1.6"/>
+              <path d="M35 69C52 58 88 58 105 69" stroke="#c93030" stroke-width="2.4" stroke-dasharray="4 3"/>
+              <circle cx="42" cy="34" r="6" fill="#f6d5b4" stroke="#9c6d12" stroke-width="1.5"/>
+              <circle cx="98" cy="34" r="6" fill="#e0ac82" stroke="#1d7a2f" stroke-width="1.5"/>
+              <path d="M65 28L70 21L75 28H65Z" fill="#f5cc75" stroke="#9c6d12" stroke-width="1.3"/>
+            </svg>
+          </div>
+          <span class="tile-badge">Arts. 39–42</span>
+          <h3>Jóvenes y migración</h3>
+          <p>Juventud como actor estratégico y políticas de población sin criminalizar al migrante (Constitución de la República del Ecuador, 2008; Miró, 2022).</p>
+        </article>
+      </section>
+
+      <!-- FRANJA INFERIOR -->
+      <section class="bottom-trio">
+        <div class="trio-card">
+          <div class="trio-icon g">
+            <svg width="38" height="38" viewBox="0 0 40 40" fill="none">
+              <circle cx="14" cy="15" r="5" fill="#74c47d" stroke="#1d7a2f" stroke-width="1.6"/>
+              <circle cx="26" cy="15" r="5" fill="#ee8e8e" stroke="#c93030" stroke-width="1.6"/>
+              <circle cx="20" cy="25" r="5" fill="#f5cc75" stroke="#9c6d12" stroke-width="1.6"/>
+            </svg>
+          </div>
+          <div>
+            <h4>Diversidad e interculturalidad</h4>
+            <p>Reconocimiento a pueblos, nacionalidades y diversidad de género en igualdad (Constitución de la República del Ecuador, 2008).</p>
+          </div>
+        </div>
+
+        <div class="trio-card">
+          <div class="trio-icon y">
+            <svg width="38" height="38" viewBox="0 0 40 40" fill="none">
+              <rect x="7" y="20" width="7" height="12" rx="2" fill="#74c47d"/>
+              <rect x="16.5" y="13" width="7" height="19" rx="2" fill="#f5cc75"/>
+              <rect x="26" y="8" width="7" height="24" rx="2" fill="#ee8e8e"/>
+            </svg>
+          </div>
+          <div>
+            <h4>Agenda 2030 y ODS</h4>
+            <p>Marcos normativos e inversión pública para sectores vulnerables (Naciones Unidas, 2018).</p>
+          </div>
+        </div>
+
+        <div class="trio-card">
+          <div class="trio-icon r">
+            <svg width="38" height="38" viewBox="0 0 40 40" fill="none">
+              <path d="M20 7L32 12.5V20C32 27 26.8 31.8 20 34C13.2 31.8 8 27 8 20V12.5L20 7Z" fill="#fdeaea" stroke="#c93030" stroke-width="1.8"/>
+              <path d="M14.5 20L18.5 24L26 16" stroke="#1d7a2f" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <div>
+            <h4>Rol del Trabajo Social</h4>
+            <p>Diagnóstico social, mediación y defensa de derechos humanos (Díaz Tolosa et al., 2022).</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <span>Fuentes: Constitución de la República del Ecuador (2008), Caro Benítez (2022), Díaz Tolosa et al. (2022), Miró (2022) y Naciones Unidas (2018).</span>
+      <span>Autora: Sandra Lorena Seraquive Cuenca</span>
+    </footer>
+  </div>
+</body>
+</html>
