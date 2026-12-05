@@ -1,0 +1,51 @@
+---
+title: "Resumen sobre las ideas de investigación y el planteamiento del problema"
+course: "Metodología de la Investigación"
+semester: 'Segundo Semestre "C" — Modalidad en Línea'
+period: "PII 2026"
+session: "Sesión 4 — Actividad asincrónica"
+author-label: "ESTUDIANTE:"
+author: "Sandra Lorena Seraquive Cuenca"
+professor: "Ec. Geanella Manrique Merchán, Mgtr."
+task-date: "4 de diciembre de 2026"
+logo: ../../../../config/assets/logo_unesum.png
+lang: es
+fontsize: 11pt
+format:
+  pdf:
+    pdf-engine: lualatex
+    template: ../../../../config/unesum_task.tex
+    output-file: "Actividad Asincronica Sesion 4 - Seraquive Cuenca, Sandra Lorena.pdf"
+    toc: false
+    number-sections: false
+---
+
+```{=latex}
+\setstretch{1.15}
+\setlength{\parindent}{1.27cm}
+\setlength{\parskip}{0.25em}
+```
+
+# ¿Cómo nacen las ideas de investigación?
+
+Toda investigación comienza con una idea que despierta curiosidad frente a un hecho de la realidad y nos lleva a hacernos preguntas sobre por qué ocurre. Cuando una persona observa su entorno con atención, nota situaciones que llaman su interés y siente la necesidad de comprenderlas con mayor profundidad. En Trabajo Social, esta inquietud suele aparecer al mirar de cerca las dinámicas familiares, comunitarias o institucionales donde se manifiestan carencias o conflictos cotidianos.
+
+Las ideas para investigar provienen de fuentes diversas que se conectan entre sí. Una primera fuente es la experiencia personal o profesional, es decir, lo que vivimos en nuestra vida diaria y en los espacios de práctica de nuestra carrera. A esto se suma la observación directa de los problemas sociales que afectan a distintos grupos de la población. Otra fuente habitual es la revisión bibliográfica: al leer libros, artículos científicos o informes previos sobre un tema, descubrimos vacíos o preguntas que todavía esperan respuesta. Asimismo, las ideas surgen del intercambio académico al dialogar con docentes y compañeros en clase, así como de la participación en proyectos institucionales que requieren respuestas prácticas y fundamentadas.
+
+# Características de una buena idea de investigación
+
+Aunque cualquier inquietud inicial sirve como punto de partida, una idea necesita reunir cinco condiciones para transformarse en un proyecto viable y útil. En primer lugar, debe ser clara, lo que implica formularla con precisión para saber qué fenómeno se busca estudiar y evitar planteamientos vagos o confusos. En segundo lugar, tiene que ser relevante, es decir, responder a una necesidad real de las personas, de una comunidad o de una institución, de manera que el esfuerzo investigativo aporte soluciones o comprensión útil.
+
+En tercer lugar, una buena idea debe ser novedosa. Esto significa que conviene evitar la repetición mecánica de estudios ya conocidos y buscar un enfoque distinto, un contexto poco explorado o una mirada más profunda sobre el tema. En cuarto lugar, la idea necesita ser factible: antes de avanzar, el investigador evalúa si cuenta con el tiempo, los recursos económicos, el acceso a la información y las condiciones materiales necesarias para llevarla a cabo. Por último, toda idea debe respetar principios éticos, protegiendo la dignidad, la privacidad y los derechos de quienes participen en el estudio o se vean involucrados en el fenómeno analizado.
+
+# Del pensamiento inicial al planteamiento del problema
+
+Una idea inicial tarda en convertirse en investigación porque requiere un trabajo previo de análisis y delimitación. Tener una inquietud general sobre un tema resulta insuficiente si no se acota el alcance del estudio. Para pasar del pensamiento inicial al planteamiento formal del problema, el investigador recorre una secuencia ordenada de pasos.
+
+El recorrido empieza por identificar el fenómeno que se desea comprender y ubicarlo en un contexto concreto. Luego se revisa la literatura existente para conocer qué han descubierto otros autores, qué metodologías emplearon y qué aspectos siguen abiertos. Con esa base teórica, se formulan preguntas de investigación específicas que guían la búsqueda de información. Después se evalúa la viabilidad real del estudio frente a los recursos y al tiempo disponibles. Cumplidas estas etapas, se construye el planteamiento del problema con límites definidos, objetivos claros y una justificación coherente.
+
+# Conclusiones
+
+Investigar permite comprender la realidad social mediante un proceso sistemático y respaldado en evidencias verificables, superando las suposiciones o las opiniones sin sustento. A lo largo de la sesión se reconoce que las ideas de investigación brotan de la observación atenta, la curiosidad intelectual, la lectura académica y el contacto directo con las necesidades de la población.
+
+Además, los distintos enfoques de investigación ofrecen rutas complementarias para analizar un mismo fenómeno desde perspectivas cuantitativas, cualitativas o mixtas, según el tipo de pregunta planteada. Cuando una idea se depura con claridad, pertinencia social, novedad, viabilidad y ética hasta convertirse en un problema bien delimitado, el conocimiento generado sirve para tomar mejores decisiones institucionales y aportar a la transformación social que busca el Trabajo Social.
