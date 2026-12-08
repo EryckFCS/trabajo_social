@@ -1,0 +1,27 @@
+---
+title: "Habilidades sociales y pensamiento crítico en contextos humanistas"
+course: "Humanismo Integral"
+semester: 'Segundo “C”'
+period: "PII 2026"
+session: "Tarea Individual – Sesión #4"
+author-label: "Estudiante:"
+author: "Sandra Lorena Seraquive Cuenca"
+professor: "Lcda. Yesenia Palacios, Mg."
+logo: ../../../../../config/assets/logo_unesum.png
+logo-career: ../../../../../config/assets/logo_trabajo_social.png
+lang: es
+fontsize: 11pt
+header-includes:
+  - \usepackage{pdfpages}
+format:
+  pdf:
+    pdf-engine: lualatex
+    template: ../../../../../config/unesum_pii_2026.tex
+    output-file: "H.I.Sandra.Seraquive.S4.pdf"
+    toc: false
+    number-sections: false
+---
+
+```{=latex}
+\includepdf[pages=1, fitpaper=true]{cuadro_sinoptico_lamina.pdf}
+```
