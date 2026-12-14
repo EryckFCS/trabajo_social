@@ -1,0 +1,102 @@
+---
+title: "Mapa de ideas: del interés social a una investigación posible"
+course: "Metodología de la Investigación"
+semester: 'Segundo “C” — En línea'
+period: "PII 2026"
+session: "Actividad de Aprendizaje – Sesión 4"
+author-label: "Integrantes — Grupo 2:"
+author: |
+  \par\vspace{0.15cm}
+  \begin{minipage}{0.9\textwidth}\centering\small
+  Azas Toalombo Bélgica Jeannette · Benavides Suin Hayslyn Jegnaly · Lucas Godoy Vanessa Sarahí\\
+  Rodríguez Agila Miryan Elisa · Seraquive Cuenca Sandra Lorena · Simba Pillajo Andrea Estefanía\\
+  Taipe Franco Tania Yomaira · Yumbo Tunay Delia Silvia · Zambrano Centeno Nelson Eduardo
+  \end{minipage}
+professor: "Ec. Geanella Manrique Merchán, Mg."
+logo: ../../../../../config/assets/logo_unesum.png
+logo-career: ../../../../../config/assets/logo_trabajo_social.png
+lang: es
+fontsize: 10pt
+linestretch: 1.12
+header-includes:
+  - \usepackage{pdfpages}
+  - \usepackage{tabularx}
+  - \usepackage{booktabs}
+  - \setcounter{secnumdepth}{0}
+format:
+  pdf:
+    pdf-engine: lualatex
+    template: ../../../../../config/unesum_pii_2026.tex
+    output-file: "Grupo 2 - Sesion 4 - Mapa de Ideas.pdf"
+    toc: false
+    number-sections: false
+---
+
+```{=latex}
+\includepdf[pages=1, fitpaper=true]{mapa_de_ideas_lamina.pdf}
+```
+
+## Matriz de organización del producto {.unnumbered}
+
+```{=latex}
+\vspace{-0.2cm}
+\begingroup\small
+\renewcommand{\arraystretch}{1.15}
+```
+
+| Apartado | Desarrollo del Grupo 2 |
+| --- | --- |
+| Problema o elemento central | Una organización barrial busca conocer las razones por las cuales algunos jóvenes no participan en actividades comunitarias, frente a opiniones diversas y ausencia de datos empíricos. El reto exige convertir esa inquietud en una idea investigable sin atribuir causas no comprobadas. |
+| Análisis fundamentado | Investigar implica seguir un proceso sistemático, objetivo, racional, empírico y crítico distinto de la opinión cotidiana. Los enfoques cuantitativo, cualitativo y mixto permiten abordar el fenómeno mediante medición numérica, comprensión de significados o triangulación metodológica. |
+| Propuesta o decisión | Elaborar un mapa de ideas con tres ramas articuladas, formulando preguntas e indicadores de evidencia para cada enfoque en el caso barrial y delimitando la propuesta inicial de Proyecto de Aula sobre prevención del embarazo adolescente en la Unidad Educativa Manuel Quiroga, parroquia Cumbaratza, cantón Zamora. |
+| Justificación metodológica y ética | La selección metodológica evita explicaciones apresuradas y exige verificar empíricamente cada supuesto. El análisis incorpora control de prejuicios, confidencialidad, consentimiento informado para adolescentes y respeto a la comunidad sin estigmatización ni datos inventados. |
+| Referencia o evidencia | Guía de Estudio de Metodología de la Investigación Sesión 4, Hernández Sampieri et al. (2014) y manual de publicaciones APA (2020). Cada enfoque detalla la evidencia empírica requerida entre encuestas estructuradas, entrevistas o triangulación. |
+
+```{=latex}
+\endgroup
+\vspace{-0.2cm}
+```
+
+## Integrantes y roles del equipo {.unnumbered}
+
+```{=latex}
+\vspace{-0.2cm}
+\begingroup\small
+\renewcommand{\arraystretch}{1.08}
+```
+
+| N.° | Integrante | Rol asignado |
+| --- | --- | --- |
+| 1 | Azas Toalombo Bélgica Jeannette | Pendiente de confirmación grupal |
+| 2 | Benavides Suin Hayslyn Jegnaly | Pendiente de confirmación grupal |
+| 3 | Lucas Godoy Vanessa Sarahí | Pendiente de confirmación grupal |
+| 4 | Rodríguez Agila Miryan Elisa | Pendiente de confirmación grupal |
+| 5 | Seraquive Cuenca Sandra Lorena | Pendiente de confirmación grupal |
+| 6 | Simba Pillajo Andrea Estefanía | Pendiente de confirmación grupal |
+| 7 | Taipe Franco Tania Yomaira | Pendiente de confirmación grupal |
+| 8 | Yumbo Tunay Delia Silvia | Pendiente de confirmación grupal |
+| 9 | Zambrano Centeno Nelson Eduardo | Pendiente de confirmación grupal |
+
+```{=latex}
+\endgroup
+\newpage
+```
+
+## Conclusión grupal {.unnumbered}
+
+La actividad permitió distinguir la opinión cotidiana del conocimiento científico mediante criterios de objetividad, sistematicidad y verificación empírica. Al analizar la baja participación juvenil barrial desde los enfoques cuantitativo, cualitativo y mixto, el equipo comprendió que cada método exige preguntas específicas y evidencias distintas para evitar explicaciones infundadas. Asimismo, la delimitación progresiva de la inquietud social hacia un fenómeno, población y contexto definidos sustenta nuestra propuesta inicial para el Proyecto de Aula sobre prevención del embarazo adolescente, resguardando siempre la privacidad, el respeto comunitario y una ética libre de prejuicios.
+
+## Integridad académica y uso responsable de IA {.unnumbered}
+
+Declaración pendiente de selección final por el equipo conforme a la intervención definitiva:
+
+- **Opción A:** «No utilicé herramientas de inteligencia artificial para elaborar esta actividad».
+- **Opción B:** «Utilicé herramientas de inteligencia artificial para la organización conceptual, revisión de redacción y maquetación del documento. Verifiqué la información y elaboré personalmente la delimitación del problema, las preguntas metodológicas y el análisis ético».
+
+## Referencias {.unnumbered}
+
+American Psychological Association. (2020). *Publication manual of the American Psychological Association* (7th ed.). https://doi.org/10.1037/0000165-000
+
+Hernández Sampieri, R., Fernández Collado, C., & Baptista Lucio, M. del P. (2014). *Metodología de la investigación* (6.ª ed.). McGraw-Hill Education.
+
+Universidad Estatal del Sur de Manabí. (2026). *Guía de Estudio de Metodología de la Investigación, PII 2026, Sesión 4*. Carrera de Trabajo Social.
