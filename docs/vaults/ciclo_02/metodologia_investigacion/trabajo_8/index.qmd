@@ -1,0 +1,137 @@
+---
+title: "Métodos cuantitativos para describir, relacionar y experimentar"
+course: "Metodología de la Investigación"
+semester: 'Segundo “C” — En línea'
+period: "PII 2026"
+session: "Actividad de Aprendizaje – Sesión 5"
+author-label: "Integrantes — Grupo 2:"
+author: |
+  \par\vspace{0.15cm}
+  \begin{minipage}{0.9\textwidth}\centering\small
+  Azas Toalombo Bélgica Jeannette · Benavides Suin Hayslyn Jegnaly · Lucas Godoy Vanessa Sarahí\\
+  Rodríguez Agila Miryan Elisa · Seraquive Cuenca Sandra Lorena · Simba Pillajo Andrea Estefanía\\
+  Taipe Franco Tania Yomaira · Yumbo Tunay Delia Silvia · Zambrano Centeno Nelson Eduardo
+  \end{minipage}
+professor: "Ec. Geanella Manrique Merchán, Mg."
+logo: ../../../../../config/assets/logo_unesum.png
+logo-career: ../../../../../config/assets/logo_trabajo_social.png
+lang: es
+fontsize: 10pt
+linestretch: 1.12
+header-includes:
+  - \usepackage{pdfpages}
+  - \usepackage{tabularx}
+  - \usepackage{booktabs}
+  - \setcounter{secnumdepth}{0}
+format:
+  pdf:
+    pdf-engine: lualatex
+    template: ../../../../../config/unesum_pii_2026.tex
+    output-file: "Grupo 2 - Sesion 5 - Tres Lentes Cuantitativos.pdf"
+    toc: false
+    number-sections: false
+---
+
+```{=latex}
+\includepdf[pages=1, fitpaper=true]{matriz_tres_lentes_lamina.pdf}
+\begingroup
+\setlength{\parskip}{0.2em}
+\vspace*{-0.45cm}
+```
+
+## Diferenciación entre asociación y causalidad {.unnumbered}
+
+En investigación cuantitativa, confundir asociación estadística con causalidad constituye un error frecuente. Un diseño correlacional mide dos o más variables en una misma muestra para identificar patrones o asociaciones positivas o negativas que sirven de base a estudios posteriores, pero no implica causalidad (Hernández Sampieri et al., 2014; Manrique Merchán, 2026). Así, hallar covariación positiva entre asistencia a tutorías y hábitos de estudio no prueba que la tutoría genere esa mejora.
+
+Tres razones metodológicas impiden inferir causalidad desde un estudio correlacional. Primero, la medición simultánea no asegura precedencia temporal, pues estudiantes con hábitos previos más organizados pueden acudir más a tutorías. Segundo, terceras variables o factores confusores, como horas de empleo remunerado, apoyo familiar o carga doméstica, pueden explicar la variación conjunta. Tercero, sin manipulación deliberada ni control externo resulta imposible aislar el efecto neto de una variable (Hernández Sampieri et al., 2014; UNESUM, 2026). Para concluir causalidad se requiere un diseño explicativo o experimental con hipótesis verificables y grupos equivalentes.
+
+## Análisis ético y viabilidad de la asignación aleatoria en tutorías {.unnumbered}
+
+Un diseño **experimental puro** asigna por azar a los participantes entre grupo experimental y grupo de control (Manrique Merchán, 2026). Sin embargo, negar tutorías a un grupo excluido por azar no es ético en educación ni en Trabajo Social, pues quienes trabajan de forma remunerada enfrentan mayor riesgo académico y privarlos de un apoyo disponible vulneraría la beneficencia, la justicia y la no maleficencia (UNESUM, 2026). En el plano operativo, excluir estudiantes todo un ciclo provocaría deserción selectiva y sesgo de desgaste.
+
+Cuando el experimento puro compromete la equidad estudiantil, se proponen tres alternativas viables y éticas acordes con los diseños cuantitativos vistos en clase:
+
+1. **Diseño cuasi-experimental con cohortes emparejadas:** comparar participantes del horario nocturno frente a paralelos equivalentes no formados al azar (Manrique Merchán, 2026).
+2. **Lista de espera escalonada:** todos acceden a tutorías flexibles por fases, comparando mediciones intermedias entre grupo experimental y grupo en espera.
+3. **Diseño pre-experimental con seguimiento longitudinal:** aplicar mediciones antes y después junto con control estadístico de horas laborales (Manrique Merchán, 2026).
+
+## Vinculación con el Proyecto de Aula — PIS {.unnumbered}
+
+Entre las tres rutas, el enfoque **descriptivo** se articula con la etapa diagnóstica inicial de nuestro Proyecto de Aula sobre el *rol del trabajador social en la prevención de embarazos en adolescentes, en la Unidad Educativa Manuel Quiroga de la parroquia Cumbaratza, cantón Zamora, provincia de Zamora Chinchipe*. Esta ruta permite caracterizar conocimientos sobre salud sexual y reproductiva, acceso a orientación escolar y rasgos sociodemográficos sin emitir juicios previos ni inventar datos.
+
+Esta elección aporta una línea base cuantificable para orientar la intervención socioeducativa, sin obligar al equipo a emplear un enfoque cuantitativo único en el desarrollo integral del PIS. Por la naturaleza del fenómeno, el proyecto admite integrar técnicas cualitativas o un diseño mixto con adolescentes, docentes y familias bajo consentimiento informado y confidencialidad estricta (UNESUM, 2026).
+
+```{=latex}
+\endgroup
+\newpage
+```
+
+## Matriz de organización del producto {.unnumbered}
+
+```{=latex}
+\vspace{-0.2cm}
+\begingroup\small
+\renewcommand{\arraystretch}{1.15}
+```
+
+| Apartado | Desarrollo del Grupo 2 |
+| :---------- | :----------------------- |
+| Problema o elemento central | Una universidad requiere estudiar hábitos de estudio, horas de trabajo remunerado y participación en tutorías con información agregada aún sin diseño definido, exigiendo distinguir alcances descriptivo, correlacional y experimental en el marco de la Sesión 5. |
+| Análisis fundamentado | El método descriptivo detalla perfiles sin manipular variables con estadística básica; el correlacional detecta patrones positivos o negativos sin probar causalidad; el experimental manipula la variable independiente y compara resultados bajo control de condiciones y ética profesional (Hernández Sampieri et al., 2014; Manrique Merchán, 2026). |
+| Propuesta o decisión | Construir una matriz comparativa de tres columnas con preguntas, variables, procedimientos, conclusiones válidas y límites por cada alcance, incorporando alternativas cuasi-experimentales y pre-experimentales éticas junto con el vínculo descriptivo al diagnóstico inicial del PIS. |
+| Justificación metodológica y ética | Diferenciar asociación y causalidad evita atribuir efectos falsos a datos observacionales; sustituir la exclusión aleatoria en el experimento puro por cohortes emparejadas o listas de espera protege la equidad estudiantil; el vínculo descriptivo con el PIS no impone un enfoque cuantitativo exclusivo. |
+| Referencia o evidencia | Presentación Sesión 5 (Manrique Merchán, 2026), Guía de Estudio Sesión 5 (UNESUM, 2026) y Hernández Sampieri et al. (2014). Cada columna formula variables medibles y análisis estadísticos acordes con su nivel de alcance. |
+
+```{=latex}
+\endgroup
+\vspace{-0.15cm}
+```
+
+## Reflexión grupal {.unnumbered}
+
+El desarrollo de esta matriz comparativa permitió comprender que un mismo problema universitario exige diseños cuantitativos distintos según el alcance buscado. Al contrastar las rutas descriptiva, correlacional y experimental sobre hábitos de estudio, empleo remunerado y tutorías, identificamos que medir frecuencias y asociaciones estadísticas aporta evidencia útil, pero nunca autoriza afirmaciones causales sin control de variables confusoras. Asimismo, la revisión ética mostró que asignar tutorías mediante exclusión por azar vulnera la equidad en el acompañamiento estudiantil, por lo cual priorizamos listas de espera escalonadas o cohortes emparejadas. Por último, vincular el diseño descriptivo al Proyecto de Aula sobre prevención del embarazo adolescente en la Unidad Educativa Manuel Quiroga ofrece una línea base ordenada sin restringir al equipo hacia un único enfoque investigativo.
+
+## Hallazgo para socializar {.unnumbered}
+
+En situaciones educativas reales con estudiantes trabajadores, la validez científica de una evaluación de tutorías exige equilibrar el control metodológico con la justicia social: los diseños de lista de espera escalonada permiten estimar cambios atribuibles a la intervención sin negar el apoyo académico a quienes más lo necesitan.
+
+```{=latex}
+\newpage
+```
+
+## Integrantes y roles del equipo {.unnumbered}
+
+```{=latex}
+\vspace{-0.2cm}
+\begingroup\small
+\renewcommand{\arraystretch}{1.08}
+```
+
+| N.° | Integrante | Rol asignado |
+| :- | :---------- | :-------------- |
+| 1 | Azas Toalombo Bélgica Jeannette | Coordinación general y control de cumplimiento |
+| 2 | Benavides Suin Hayslyn Jegnaly | Análisis conceptual del método descriptivo |
+| 3 | Lucas Godoy Vanessa Sarahí | Análisis conceptual del método correlacional |
+| 4 | Rodríguez Agila Miryan Elisa | Análisis conceptual del método experimental |
+| 5 | Seraquive Cuenca Sandra Lorena | Análisis de asociación, causalidad y límites éticos |
+| 6 | Simba Pillajo Andrea Estefanía | Vinculación metodológica con el Proyecto de Aula |
+| 7 | Taipe Franco Tania Yomaira | Diseño digital de la matriz comparativa |
+| 8 | Yumbo Tunay Delia Silvia | Redacción de reflexión grupal y hallazgo socializado |
+| 9 | Zambrano Centeno Nelson Eduardo | Verificación de fuentes, citas APA y revisión final |
+
+```{=latex}
+\endgroup
+\vspace{0.15cm}
+```
+
+## Integridad académica y uso responsable de IA {.unnumbered}
+
+- **Opción B:** «Utilicé herramientas de inteligencia artificial para la organización estructural de la matriz comparativa, revisión de claridad en la redacción y maquetación del documento. Verifiqué las fuentes académicas y elaboré personalmente las preguntas de investigación, la diferenciación entre asociación y causalidad, el análisis ético de las tutorías y la articulación con el Proyecto de Aula».
+
+## Referencias {.unnumbered}
+
+Hernández Sampieri, R., Fernández Collado, C., & Baptista Lucio, M. del P. (2014). *Metodología de la investigación* (6.ª ed.). McGraw-Hill Education.
+
+Manrique Merchán, G. (2026). *Métodos de investigación: enfoque cuantitativo* [Diapositivas de clase, Sesión 5]. Universidad Estatal del Sur de Manabí.
+
+Universidad Estatal del Sur de Manabí. (2026). *Guía de Estudio de Metodología de la Investigación, PII 2026, Sesión 5*. Carrera de Trabajo Social.

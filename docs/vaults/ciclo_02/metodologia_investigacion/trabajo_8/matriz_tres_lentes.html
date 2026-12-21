@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Métodos cuantitativos para describir, relacionar y experimentar</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700;9..144,800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    @page {
+      size: 420mm 297mm;
+      margin: 0;
+    }
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    html, body {
+      width: 1587px;
+      height: 1122px;
+      font-family: 'Plus Jakarta Sans', 'Segoe UI', 'Calibri', sans-serif;
+      background-color: #faf7f2;
+      color: #26292e;
+      overflow: hidden;
+      position: relative;
+      padding: 24px 30px 18px 30px;
+      display: flex;
+      flex-direction: column;
+    }
+
+    /* Organic Canva background shapes & subtle paper dots */
+    .bg-decor {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      z-index: 0;
+    }
+    .dot-pattern {
+      position: absolute;
+      inset: 0;
+      background-image: radial-gradient(rgba(130, 120, 105, 0.14) 1px, transparent 1px);
+      background-size: 24px 24px;
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .content-layer {
+      position: relative;
+      z-index: 2;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      height: 100%;
+    }
+
+    /* Clean Direct Title */
+    .hero-header {
+      padding: 2px 6px 0 6px;
+      flex-shrink: 0;
+      text-align: center;
+    }
+    .hero-title {
+      font-family: 'Fraunces', Georgia, serif;
+      font-size: 34px;
+      font-weight: 800;
+      line-height: 1.1;
+      color: #192b28;
+      letter-spacing: -0.4px;
+    }
+    .hero-highlight {
+      position: relative;
+      display: inline-block;
+      color: #144d5c;
+      z-index: 1;
+    }
+    .hero-highlight::after {
+      content: '';
+      position: absolute;
+      left: -3px;
+      right: -3px;
+      bottom: 2px;
+      height: 10px;
+      background: #f5d89a;
+      border-radius: 6px;
+      z-index: -1;
+      opacity: 0.78;
+    }
+
+    /* Main Matrix with Subgrid for True Vertical Canva Cards + Horizontal Row Sync */
+    .matrix-board {
+      display: grid;
+      grid-template-columns: 122px repeat(3, 1fr);
+      grid-template-rows: auto auto auto auto auto auto auto;
+      gap: 0 15px;
+      flex: 1;
+      min-height: 0;
+    }
+
+    /* Slim Left Criterion Rail */
+    .rail-col {
+      grid-column: 1;
+      grid-row: 1 / span 7;
+      display: grid;
+      grid-template-rows: subgrid;
+      gap: 9px 0;
+    }
+    .rail-spacer {
+      height: 100%;
+    }
+    .rail-pill {
+      background: #f2ece1;
+      border: 1px solid #dfd6c7;
+      border-radius: 13px;
+      padding: 8px 10px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      text-align: center;
+    }
+    .rail-pill strong {
+      font-size: 11.4px;
+      font-weight: 800;
+      color: #2c3437;
+      line-height: 1.25;
+    }
+
+    /* Continuous Vertical Lens Cards */
+    .lens-card {
+      grid-row: 1 / span 7;
+      display: grid;
+      grid-template-rows: subgrid;
+      border-radius: 22px;
+      padding: 13px 16px 14px 16px;
+      box-shadow: 0 8px 24px rgba(34, 42, 48, 0.06);
+      position: relative;
+      overflow: hidden;
+    }
+    .card-desc {
+      grid-column: 2;
+      background: #eff6fb;
+      border: 1.5px solid #c6deee;
+    }
+    .card-corr {
+      grid-column: 3;
+      background: #eff7f1;
+      border: 1.5px solid #c3dfc9;
+    }
+    .card-exp {
+      grid-column: 4;
+      background: #fdf4eb;
+      border: 1.5px solid #eed2b7;
+    }
+
+    /* Card Header */
+    .card-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding-bottom: 10px;
+      border-bottom: 1.5px dashed rgba(45, 55, 65, 0.14);
+      margin-bottom: 8px;
+    }
+    .card-title-wrap {
+      display: flex;
+      align-items: center;
+      gap: 11px;
+    }
+    .icon-badge {
+      width: 42px;
+      height: 42px;
+      border-radius: 13px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .badge-desc { background: #195b7a; }
+    .badge-corr { background: #1c6b47; }
+    .badge-exp  { background: #bd5b1c; }
+
+    .card-top h2 {
+      font-family: 'Fraunces', Georgia, serif;
+      font-size: 18px;
+      font-weight: 700;
+      color: #1b242a;
+      line-height: 1.15;
+    }
+    .verb-chip {
+      font-size: 10px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+      padding: 5px 11px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+    .chip-desc { background: #d8eaf6; color: #134760; }
+    .chip-corr { background: #d5ecdc; color: #135034; }
+    .chip-exp  { background: #fae1c8; color: #8c3f10; }
+
+    /* Inner Sections inside Each Canva Card */
+    .card-block {
+      padding: 8px 9px;
+      font-size: 12px;
+      line-height: 1.42;
+      color: #282c32;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      border-bottom: 1px solid rgba(40, 50, 60, 0.08);
+    }
+    .card-block:last-child {
+      border-bottom: none;
+    }
+
+    .question-box {
+      background: rgba(255, 255, 255, 0.9);
+      border-radius: 13px;
+      padding: 10px 13px;
+      margin: 5px 0;
+      border: none;
+      box-shadow: 0 2px 7px rgba(25, 35, 45, 0.04);
+      font-weight: 600;
+      color: #172026;
+    }
+    .q-desc { border-left: 4px solid #195b7a; }
+    .q-corr { border-left: 4px solid #1c6b47; }
+    .q-exp  { border-left: 4px solid #bd5b1c; }
+
+    .valid-box {
+      background: rgba(255, 255, 255, 0.62);
+      border-radius: 12px;
+      padding: 9px 11px;
+      margin: 4px 0;
+      border-bottom: none;
+    }
+    .valid-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      font-size: 9.6px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      color: #166534;
+      margin-bottom: 3px;
+    }
+
+    .limit-box {
+      background: #fff5f3;
+      border: 1px solid #f4cbc5;
+      border-radius: 13px;
+      padding: 9px 11px;
+      margin-top: 4px;
+    }
+    .limit-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      font-size: 9.6px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      color: #a62929;
+      margin-bottom: 3px;
+    }
+
+    /* Bottom Editorial Pair */
+    .bottom-pair {
+      display: grid;
+      grid-template-columns: 1.04fr 1fr;
+      gap: 15px;
+      flex-shrink: 0;
+    }
+    .editorial-note {
+      background: #ffffff;
+      border: 1.5px solid #e2dacd;
+      border-radius: 16px;
+      padding: 11px 16px;
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      box-shadow: 0 4px 12px rgba(45, 38, 28, 0.04);
+    }
+    .note-assoc { border-left: 5px solid #1c6b47; }
+    .note-ethic { border-left: 5px solid #195b7a; }
+
+    .mini-diagram {
+      background: #f1f7f3;
+      border: 1px solid #cfe3d5;
+      border-radius: 12px;
+      padding: 7px 11px;
+      flex-shrink: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+      font-size: 10.2px;
+      font-weight: 700;
+      color: #193829;
+    }
+    .diag-row {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      white-space: nowrap;
+    }
+    .diag-pill {
+      padding: 2px 8px;
+      border-radius: 999px;
+      font-size: 9.2px;
+      font-weight: 800;
+    }
+    .dp-no  { background: #fde6e2; color: #9c2b23; }
+    .dp-yes { background: #d6eedf; color: #145334; }
+
+    .ethic-badge {
+      width: 46px;
+      height: 46px;
+      border-radius: 13px;
+      background: #eaf3f8;
+      border: 1px solid #cbe0ec;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .note-body h3 {
+      font-family: 'Fraunces', Georgia, serif;
+      font-size: 14px;
+      font-weight: 700;
+      color: #1b272c;
+      margin-bottom: 4px;
+    }
+    .note-body p {
+      font-size: 11.2px;
+      line-height: 1.38;
+      color: #2e3338;
+    }
+
+    /* Warm Deep Teal Footer */
+    .footer-bar {
+      background: #193330;
+      color: #e6ecea;
+      border-radius: 12px;
+      padding: 8px 16px;
+      font-size: 10px;
+      line-height: 1.35;
+      flex-shrink: 0;
+    }
+    .footer-bar strong {
+      color: #f6dc9c;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="dot-pattern"></div>
+
+  <!-- Organic corner watercolor blobs SVG -->
+  <svg class="bg-decor" viewBox="0 0 1587 1122" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <path d="M-60 -40 C120 -60, 220 40, 180 150 C140 250, 10 210, -70 120 Z" fill="#e6efe8" opacity="0.72"/>
+    <path d="M1420 -50 C1560 -60, 1650 60, 1620 190 C1560 280, 1390 210, 1360 90 C1340 10, 1370 -40, 1420 -50 Z" fill="#fae9d7" opacity="0.65"/>
+    <path d="M1380 960 C1520 910, 1640 990, 1610 1150 L1290 1150 C1290 1040, 1320 980, 1380 960 Z" fill="#e6f0f7" opacity="0.75"/>
+    <circle cx="48" cy="1030" r="95" fill="#f7ead8" opacity="0.55"/>
+  </svg>
+
+  <div class="content-layer">
+
+    <!-- Clean Direct Title -->
+    <header class="hero-header">
+      <h1 class="hero-title">
+        Métodos cuantitativos para <span class="hero-highlight">describir, relacionar y experimentar</span>
+      </h1>
+    </header>
+
+    <!-- Three Canva-Style Vertical Cards with Row Alignment -->
+    <main class="matrix-board">
+
+      <!-- Left Slim Criterion Rail -->
+      <div class="rail-col">
+        <div class="rail-spacer"></div>
+        <div class="rail-pill"><strong>Definición y alcance</strong></div>
+        <div class="rail-pill"><strong>Pregunta</strong></div>
+        <div class="rail-pill"><strong>Variables</strong></div>
+        <div class="rail-pill"><strong>Procedimiento</strong></div>
+        <div class="rail-pill"><strong>Conclusión válida</strong></div>
+        <div class="rail-pill"><strong>Límite de evidencia</strong></div>
+      </div>
+
+      <!-- Column 1: Descriptivo -->
+      <article class="lens-card card-desc">
+        <div class="card-top">
+          <div class="card-title-wrap">
+            <div class="icon-badge badge-desc">
+              <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/>
+              </svg>
+            </div>
+            <h2>Método descriptivo</h2>
+          </div>
+          <span class="verb-chip chip-desc">Describir</span>
+        </div>
+
+        <div class="card-block">
+          Detalla propiedades, perfiles y comportamientos mediante instrumentos estructurados y muestras representativas; responde a ¿cómo es?, ¿cuánto hay? y ¿con qué frecuencia? sin manipular variables ni probar causalidad (Hernández Sampieri et al., 2014; Manrique Merchán, 2026).
+        </div>
+
+        <div class="card-block question-box q-desc">
+          ¿Cuál es la frecuencia semanal de hábitos de estudio estructurados, la asistencia a tutorías académicas y la carga horaria laboral en estudiantes de segundo nivel durante el período vigente?
+        </div>
+
+        <div class="card-block">
+          Frecuencia semanal de estudio planificado en horas, porcentaje de asistencia a tutorías académicas y horas semanales dedicadas al empleo remunerado, medidas de forma independiente.
+        </div>
+
+        <div class="card-block">
+          Aplicar cuestionario estructurado y anónimo a una muestra representativa, verificar registros y calcular estadística descriptiva básica con frecuencias, porcentajes y medias (Manrique Merchán, 2026).
+        </div>
+
+        <div class="card-block valid-box">
+          <div class="valid-label">✓ Conclusión respaldada</div>
+          Establecer con precisión cómo se distribuyen las jornadas laborales, la asistencia a tutorías y los hábitos de estudio en la población evaluada en ese corte temporal.
+        </div>
+
+        <div class="card-block limit-box">
+          <div class="limit-label">! Excede la evidencia</div>
+          Asegurar que el empleo remunerado provoca desorganización académica o que asistir a tutorías eleva por sí solo los hábitos de estudio.
+        </div>
+      </article>
+
+      <!-- Column 2: Correlacional -->
+      <article class="lens-card card-corr">
+        <div class="card-top">
+          <div class="card-title-wrap">
+            <div class="icon-badge badge-corr">
+              <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="6" cy="18" r="2.2"/><circle cx="11" cy="12" r="2.2"/><circle cx="17.5" cy="6.5" r="2.2"/>
+                <path d="M7.6 16.2 L16 8"/>
+              </svg>
+            </div>
+            <h2>Método correlacional</h2>
+          </div>
+          <span class="verb-chip chip-corr">Relacionar</span>
+        </div>
+
+        <div class="card-block">
+          Analiza la relación entre dos o más variables sin manipularlas, empleando medición estadística para detectar patrones positivos o negativos útiles como base para estudios posteriores sin implicar causalidad (Hernández Sampieri et al., 2014; Manrique Merchán, 2026).
+        </div>
+
+        <div class="card-block question-box q-corr">
+          ¿Qué grado y dirección de asociación existen entre la participación en tutorías académicas y la organización semanal de hábitos de estudio según las horas de trabajo remunerado del estudiantado?
+        </div>
+
+        <div class="card-block">
+          Asistencia mensual a tutorías en número de sesiones, índice estandarizado de organización de hábitos de estudio y jornada laboral semanal medida como covariable interviniente.
+        </div>
+
+        <div class="card-block">
+          Recopilar puntuaciones simultáneas mediante encuesta validada en una cohorte estudiantil y calcular coeficientes de correlación positiva o negativa de Pearson o Spearman junto con análisis parciales (Hernández Sampieri et al., 2014).
+        </div>
+
+        <div class="card-block valid-box">
+          <div class="valid-label">✓ Conclusión respaldada</div>
+          Determinar si existe covariación positiva, negativa o nula entre asistencia a tutorías y organización del estudio, manteniendo constancia sobre las horas de empleo remunerado.
+        </div>
+
+        <div class="card-block limit-box">
+          <div class="limit-label">! Excede la evidencia</div>
+          Concluir que participar en tutorías causa mejores hábitos de estudio; la asociación estadística no descarta dirección inversa ni terceras variables como motivación o carga familiar.
+        </div>
+      </article>
+
+      <!-- Column 3: Experimental -->
+      <article class="lens-card card-exp">
+        <div class="card-top">
+          <div class="card-title-wrap">
+            <div class="icon-badge badge-exp">
+              <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M9 3h6"/><path d="M10 3v6l-4.5 8.5A2 2 0 0 0 7.2 20h9.6a2 2 0 0 0 1.7-2.5L14 9V3"/><path d="M7.5 15h9"/>
+              </svg>
+            </div>
+            <h2>Método experimental</h2>
+          </div>
+          <span class="verb-chip chip-exp">Experimentar</span>
+        </div>
+
+        <div class="card-block">
+          Controla las condiciones del estudio manipulando la variable independiente para observar efectos sobre la variable dependiente entre grupo experimental y grupo de control, bajo replicabilidad y estadística comparativa (Manrique Merchán, 2026; UNESUM, 2026).
+        </div>
+
+        <div class="card-block question-box q-exp">
+          ¿Qué efecto produce un programa de tutorías flexibles en horario nocturno sobre la mejora de los hábitos de estudio en estudiantes con empleo remunerado frente al esquema habitual?
+        </div>
+
+        <div class="card-block">
+          Variable independiente: tutoría nocturna flexible frente a esquema habitual; variable dependiente: índice de hábitos de estudio pre y postintervención; control: carga horaria laboral.
+        </div>
+
+        <div class="card-block">
+          Aplicar medición previa y posterior comparando grupo experimental en tutorías nocturnas frente a grupo de control equivalente mediante diseño cuasi-experimental o pre-experimental ético, usando estadística comparativa (Manrique Merchán, 2026; UNESUM, 2026).
+        </div>
+
+        <div class="card-block valid-box">
+          <div class="valid-label">✓ Conclusión respaldada</div>
+          Estimar el impacto atribuible a la modalidad flexible sobre los hábitos de estudio cuando se garantiza equivalencia inicial de los grupos, control de condiciones externas y consentimiento informado.
+        </div>
+
+        <div class="card-block limit-box">
+          <div class="limit-label">! Excede la evidencia</div>
+          Atribuir efecto causal sin equivalencia inicial entre grupos, o generalizar resultados a toda la universidad cuando la intervención fue voluntaria en una sola jornada.
+        </div>
+      </article>
+
+    </main>
+
+    <!-- Bottom Editorial Notes -->
+    <section class="bottom-pair">
+      <div class="editorial-note note-assoc">
+        <div class="mini-diagram">
+          <div class="diag-row">
+            <span>X ↔ Y</span>
+            <span class="diag-pill dp-no">Asociación ≠ Causa</span>
+          </div>
+          <div class="diag-row">
+            <span>X → Y</span>
+            <span class="diag-pill dp-yes">Control + Tiempo</span>
+          </div>
+        </div>
+        <div class="note-body">
+          <h3>Asociación frente a causalidad</h3>
+          <p>
+            La correlación muestra que dos variables varían juntas en dirección positiva o negativa, pero no establece precedencia temporal ni descarta factores confusores. Probar causalidad exige manipular la variable independiente y controlar variables externas mediante equivalencia de grupos o diseño cuasi-experimental (Hernández Sampieri et al., 2014; Manrique Merchán, 2026).
+          </p>
+        </div>
+      </div>
+
+      <div class="editorial-note note-ethic">
+        <div class="ethic-badge">
+          <svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="#195b7a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+            <path d="M9 12l2 2 4-4"/>
+          </svg>
+        </div>
+        <div class="note-body">
+          <h3>Ética en tutorías y vínculo con el Proyecto de Aula</h3>
+          <p>
+            Excluir por azar a estudiantes trabajadores vulneraría la equidad; se proponen cohortes cuasi-experimentales emparejadas, lista de espera escalonada y diseño pre-experimental antes y después. Asimismo, el método descriptivo brinda línea base al PIS sobre prevención de embarazos adolescentes en la U. E. Manuel Quiroga de Cumbaratza, Zamora, sin imponer enfoque cuantitativo único (Manrique Merchán, 2026; UNESUM, 2026).
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Clean Footer -->
+    <footer class="footer-bar">
+      <strong>Referencias:</strong> Hernández Sampieri, R., Fernández Collado, C., &amp; Baptista Lucio, M. del P. (2014). <em>Metodología de la investigación</em> (6.ª ed.). McGraw-Hill Education. · Manrique Merchán, G. (2026). <em>Métodos de investigación: enfoque cuantitativo</em> [Diapositivas de clase, Sesión 5]. UNESUM. · Universidad Estatal del Sur de Manabí. (2026). <em>Guía de Estudio de Metodología de la Investigación, PII 2026, Sesión 5</em>. Carrera de Trabajo Social.
+    </footer>
+
+  </div>
+</body>
+</html>
