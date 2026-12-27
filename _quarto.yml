@@ -4,14 +4,10 @@ project:
 format:
   pdf:
     pdf-engine: lualatex
-    template: config/unesum_task.tex
+    template: config/unesum_pii_2026.tex
     keep-tex: true
 
 metadata:
   author: "Sandra Lorena Seraquive Cuenca"
-  course: "Fundamentos del Trabajo Social"
-  semester: 'Primer Semestre "C"'
-  period: "PI 2026"
-  professor: "Lcda. Ligia Geomara Párraga Vélez, Mgs."
-
-
+  semester: 'Segundo Semestre "C"'
+  period: "PII 2026"

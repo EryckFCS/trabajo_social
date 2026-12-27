@@ -2,7 +2,7 @@
 
 > Este repositorio es un Nodo Puro de Nivel 5 bajo la Arquitectura Federada v8.1.5.
 > Opera bajo la Constitución centralizada en:
-> `/home/erick-fcs/Capital_Workstation/capital-workstation-libs/.github/copilot-instructions.md`
+> `D:/01_Quant/Capital_Workstation/capital-workstation-libs/.github/copilot-instructions.md`
 
 ## 1. Identidad y Gobernanza del Nodo
 

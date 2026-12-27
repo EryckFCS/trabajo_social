@@ -28,6 +28,7 @@ from docx.enum.text import WD_ALIGN_PARAGRAPH
 from docx.oxml import OxmlElement
 from docx.oxml.ns import qn
 from docx.shared import Cm, Pt, RGBColor
+from loguru import logger
 
 
 REPO_ROOT = Path(__file__).resolve().parents[1]
@@ -83,7 +84,7 @@ def set_font_size(rPr: OxmlElement, pt_size: float) -> None:
         if old_sz is not None:
             rPr.remove(old_sz)
         sz = OxmlElement(tag)
-        sz.set(qn(f"w:val"), half_pts)
+        sz.set(qn("w:val"), half_pts)
         rPr.append(sz)
 
 
@@ -677,7 +678,6 @@ def enforce_typography_and_black_links(doc: docx.Document, font_pt: float = 11.0
                 style.font.color.rgb = RGBColor(0, 0, 0)
 
     # 2. Párrafos del cuerpo (saltando los de la tabla de portada)
-    cover_tables = set(list(body.findall(qn("w:tbl")))[:2])
     for p in body.findall(qn("w:p")):
         pPr = p.find(qn("w:pPr"))
         style_val = ""
@@ -834,7 +834,7 @@ def process_unesum_docx(docx_path: Path, logo_path: Path = DEFAULT_LOGO) -> None
     configure_page_margins_and_numbers(doc)
     disable_hyphenation(doc)
     doc.save(str(docx_path))
-    print(f"Word UNESUM APA 7 formateado correctamente: {docx_path}")
+    logger.info("Word UNESUM APA 7 formateado correctamente: {}", docx_path)
 
 
 if __name__ == "__main__":

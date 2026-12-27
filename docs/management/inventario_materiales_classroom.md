@@ -4,7 +4,7 @@ Catálogo verificado de los materiales publicados en Google Classroom para las c
 
 ## Nota técnica sobre descargas
 
-El servidor MCP `classroom-unesum` expone actualmente la descarga directa para adjuntos de tareas mediante `classroom_descargar_adjuntos_tarea`, cuyos archivos ya fueron descargados en `docs/vaults/ciclo_02/`. Los materiales de curso publicados en el tablón residen en Google Drive bajo la cuenta institucional UNESUM. El plugin `gdrive` conectado en este entorno usa la cuenta personal `erickcondoy2005@gmail.com`, por lo que no accede a esos archivos institucionales. Cada entrada conserva el enlace directo para su descarga o sincronización cuando se habilite acceso a la cuenta institucional.
+El servidor MCP `classroom-unesum` fue actualizado a la versión `0.2.0` con soporte de descarga recursiva de carpetas, accesos directos y materiales de curso mediante `classroom_descargar_materiales_curso` y `classroom_descargar_archivo_drive`. Se descargaron 121 archivos de Segundo Ciclo PII 2026, equivalentes a 416,20 MB, distribuidos en `docs/syllabus/`, `docs/readings/ciclo_02/` y `docs/vaults/ciclo_02/`.
 
 ## Adjuntos de tareas descargados localmente
 
@@ -19,7 +19,7 @@ El servidor MCP `classroom-unesum` expone actualmente la descarga directa para a
 | Metodología de la Investigación | Actividad de aprendizaje Sesión 3 | `docs/vaults/ciclo_02/metodologia_investigacion/materiales/adjuntos_tareas/Actividad Completa Sesión 3.docx` |
 | Metodología de la Investigación | Actividad de aprendizaje Sesión 4 | `docs/vaults/ciclo_02/metodologia_investigacion/materiales/adjuntos_tareas/Actividad Completa Sesion 4.docx` |
 | Metodología de la Investigación | Actividad de aprendizaje Sesión 5 | `docs/vaults/ciclo_02/metodologia_investigacion/materiales/adjuntos_tareas/Actividad Completa Sesion 5.docx` |
-| Metodología de la Investigación | Actividad de aprendizaje Sesión 6 | `docs/vaults/ciclo_02/metodologia_investigacion/trabajo_9/directrices/Actividad Completa Sesion 6.docx` |
+| Metodología de la Investigación | Actividad de aprendizaje Sesión 6 | `docs/vaults/ciclo_02/metodologia_investigacion/tareas/s06-grp-mision-investigativa/directrices/Actividad Completa Sesion 6.docx` |
 
 ## Tecnología de la información y comunicación
 
