@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Mapa conceptual — Método analítico</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700;9..144,800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    @page {
+      size: 420mm 297mm;
+      margin: 0;
+    }
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    html, body {
+      width: 1587px;
+      height: 1122px;
+      font-family: 'Plus Jakarta Sans', 'Segoe UI', 'Calibri', sans-serif;
+      background-color: #faf7f2;
+      color: #24292d;
+      overflow: hidden;
+      position: relative;
+      padding: 28px 38px 22px 38px;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .dot-pattern {
+      position: absolute;
+      inset: 0;
+      background-image: radial-gradient(rgba(130, 120, 105, 0.14) 1px, transparent 1px);
+      background-size: 24px 24px;
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .bg-decor {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .content-layer {
+      position: relative;
+      z-index: 2;
+      display: flex;
+      flex-direction: column;
+      height: 100%;
+      justify-content: space-between;
+    }
+
+    /* Header */
+    .header {
+      text-align: center;
+      margin-bottom: 10px;
+      flex-shrink: 0;
+    }
+    .kicker {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 1.6px;
+      text-transform: uppercase;
+      color: #144d5c;
+      background: #e6f0f2;
+      border: 1px solid #c4dce2;
+      padding: 4px 14px;
+      border-radius: 999px;
+      margin-bottom: 8px;
+    }
+    .title {
+      font-family: 'Fraunces', Georgia, serif;
+      font-size: 36px;
+      font-weight: 800;
+      color: #192b28;
+      line-height: 1.1;
+      letter-spacing: -0.4px;
+    }
+    .title-highlight {
+      position: relative;
+      display: inline-block;
+      color: #144d5c;
+      z-index: 1;
+    }
+    .title-highlight::after {
+      content: '';
+      position: absolute;
+      left: -4px;
+      right: -4px;
+      bottom: 2px;
+      height: 10px;
+      background: #f5d89a;
+      border-radius: 6px;
+      z-index: -1;
+      opacity: 0.78;
+    }
+    .subtitle {
+      font-size: 15px;
+      font-weight: 500;
+      color: #4f585e;
+      margin-top: 8px;
+      max-width: 1120px;
+      margin-left: auto;
+      margin-right: auto;
+      line-height: 1.38;
+    }
+
+    /* Concept Map Stage */
+    .map-stage {
+      position: relative;
+      flex: 1;
+      min-height: 0;
+      width: 100%;
+    }
+
+    .connectors-svg {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      z-index: 1;
+      pointer-events: none;
+    }
+
+    /* Central Node */
+    .central-node {
+      position: absolute;
+      left: 50%;
+      top: 50%;
+      transform: translate(-50%, -50%);
+      width: 390px;
+      background: linear-gradient(145deg, #163e4a 0%, #1d5563 100%);
+      color: #ffffff;
+      border-radius: 22px;
+      padding: 24px 28px;
+      text-align: center;
+      box-shadow: 0 14px 32px rgba(20, 62, 74, 0.22);
+      border: 3px solid #f5d89a;
+      z-index: 4;
+    }
+    .central-badge {
+      font-size: 11px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 1.4px;
+      color: #f5d89a;
+      margin-bottom: 8px;
+    }
+    .central-question {
+      font-family: 'Fraunces', Georgia, serif;
+      font-size: 24px;
+      font-weight: 700;
+      line-height: 1.22;
+      margin-bottom: 10px;
+    }
+    .central-desc {
+      font-size: 13px;
+      line-height: 1.45;
+      color: #e4eff2;
+      font-weight: 500;
+    }
+
+    /* Category Cards */
+    .cat-card {
+      position: absolute;
+      width: 470px;
+      background: #ffffff;
+      border-radius: 18px;
+      padding: 20px 22px 18px 22px;
+      box-shadow: 0 8px 24px rgba(30, 41, 48, 0.08);
+      border: 1.5px solid #e4dfd5;
+      z-index: 3;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .cat-tl {
+      left: 16px;
+      top: 18px;
+      border-top: 6px solid #2b6f7a;
+    }
+    .cat-tr {
+      right: 16px;
+      top: 18px;
+      border-top: 6px solid #c2782e;
+    }
+    .cat-bl {
+      left: 16px;
+      bottom: 18px;
+      border-top: 6px solid #4c7c59;
+    }
+    .cat-br {
+      right: 16px;
+      bottom: 18px;
+      border-top: 6px solid #7c4d6e;
+    }
+
+    .cat-header {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .cat-num {
+      flex-shrink: 0;
+      width: 30px;
+      height: 30px;
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 14px;
+      font-weight: 800;
+      color: #ffffff;
+    }
+    .cat-tl .cat-num { background: #2b6f7a; }
+    .cat-tr .cat-num { background: #c2782e; }
+    .cat-bl .cat-num { background: #4c7c59; }
+    .cat-br .cat-num { background: #7c4d6e; }
+
+    .cat-title {
+      font-family: 'Fraunces', Georgia, serif;
+      font-size: 18px;
+      font-weight: 700;
+      line-height: 1.2;
+      color: #192b28;
+    }
+
+    .cat-label {
+      font-size: 10.5px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      margin-bottom: 2px;
+    }
+    .cat-tl .cat-label { color: #2b6f7a; }
+    .cat-tr .cat-label { color: #a6621e; }
+    .cat-bl .cat-label { color: #3a6445; }
+    .cat-br .cat-label { color: #673d5a; }
+
+    .cat-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+    }
+    .cat-list li {
+      position: relative;
+      padding-left: 16px;
+      font-size: 13px;
+      line-height: 1.4;
+      color: #2f373d;
+    }
+    .cat-list li::before {
+      content: '';
+      position: absolute;
+      left: 0;
+      top: 7px;
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+    }
+    .cat-tl .cat-list li::before { background: #2b6f7a; }
+    .cat-tr .cat-list li::before { background: #c2782e; }
+    .cat-bl .cat-list li::before { background: #4c7c59; }
+    .cat-br .cat-list li::before { background: #7c4d6e; }
+
+    .cat-note {
+      font-size: 12px;
+      line-height: 1.35;
+      padding: 8px 11px;
+      border-radius: 10px;
+      font-weight: 600;
+    }
+    .cat-tl .cat-note { background: #edf5f6; color: #1f535b; }
+    .cat-tr .cat-note { background: #fbf2e7; color: #8c5015; }
+    .cat-bl .cat-note { background: #edf4ef; color: #2f5438; }
+    .cat-br .cat-note { background: #f5eef3; color: #5b344f; }
+
+    /* Relation Pill Badges */
+    .rel-pill {
+      position: absolute;
+      background: #fffdf9;
+      border: 1.5px solid #d5cfc2;
+      border-radius: 999px;
+      padding: 6px 14px;
+      font-size: 11.5px;
+      font-weight: 700;
+      color: #364147;
+      box-shadow: 0 3px 10px rgba(0, 0, 0, 0.06);
+      z-index: 5;
+      text-align: center;
+      line-height: 1.25;
+      white-space: nowrap;
+    }
+    .rel-top {
+      left: 50%;
+      top: 96px;
+      transform: translateX(-50%);
+      border-color: #c7b08a;
+      color: #5e441c;
+    }
+    .rel-bottom {
+      left: 50%;
+      bottom: 96px;
+      transform: translateX(-50%);
+      border-color: #a9b8ad;
+      color: #2f4f38;
+    }
+    .rel-left {
+      left: 96px;
+      top: 50%;
+      transform: translateY(-50%);
+      border-color: #9ab5ba;
+      color: #1f4f58;
+    }
+    .rel-right {
+      right: 96px;
+      top: 50%;
+      transform: translateY(-50%);
+      border-color: #c5a8bc;
+      color: #5a324e;
+    }
+
+    /* Footer */
+    .footer {
+      margin-top: 10px;
+      padding: 12px 18px;
+      background: #f1ece2;
+      border: 1px solid #dfd7c8;
+      border-radius: 12px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+      font-size: 12.2px;
+      color: #3f464b;
+      flex-shrink: 0;
+    }
+    .footer strong {
+      color: #192b28;
+    }
+  </style>
+</head>
+<body>
+  <div class="dot-pattern"></div>
+  <svg class="bg-decor" viewBox="0 0 1587 1122" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <circle cx="1480" cy="110" r="170" fill="#f2e6d0" opacity="0.45"/>
+    <circle cx="95" cy="1020" r="200" fill="#ddeae6" opacity="0.45"/>
+    <ellipse cx="793" cy="560" rx="340" ry="230" fill="#f0ece3" opacity="0.55"/>
+  </svg>
+
+  <div class="content-layer">
+    <header class="header">
+      <div class="kicker">Fase 3 · Método analítico · Descomposición de la realidad social</div>
+      <h1 class="title">Mapa conceptual: <span class="title-highlight">participación comunitaria</span></h1>
+      <p class="subtitle">Desagregación inicial en cuatro dimensiones interrelacionadas para comprender los sectores ficticios Nueva Esperanza y Unidos por el Futuro en Manabí</p>
+    </header>
+
+    <main class="map-stage">
+      <!-- SVG Connectors -->
+      <svg class="connectors-svg" viewBox="0 0 1511 860" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <marker id="arrow-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+            <path d="M 0 1 L 10 5 L 0 9 z" fill="#2b6f7a"/>
+          </marker>
+          <marker id="arrow-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+            <path d="M 0 1 L 10 5 L 0 9 z" fill="#c2782e"/>
+          </marker>
+          <marker id="arrow-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+            <path d="M 0 1 L 10 5 L 0 9 z" fill="#4c7c59"/>
+          </marker>
+          <marker id="arrow-plum" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+            <path d="M 0 1 L 10 5 L 0 9 z" fill="#7c4d6e"/>
+          </marker>
+          <marker id="arrow-muted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+            <path d="M 0 1 L 10 5 L 0 9 z" fill="#8b8375"/>
+          </marker>
+        </defs>
+
+        <!-- Radial lines from central node to 4 categories -->
+        <path d="M 595 365 C 540 315, 515 265, 486 225" stroke="#2b6f7a" stroke-width="3" fill="none" marker-end="url(#arrow-teal)" marker-start="url(#arrow-teal)"/>
+        <path d="M 916 365 C 971 315, 996 265, 1025 225" stroke="#c2782e" stroke-width="3" fill="none" marker-end="url(#arrow-amber)" marker-start="url(#arrow-amber)"/>
+        <path d="M 595 495 C 540 545, 515 595, 486 635" stroke="#4c7c59" stroke-width="3" fill="none" marker-end="url(#arrow-green)" marker-start="url(#arrow-green)"/>
+        <path d="M 916 495 C 971 545, 996 595, 1025 635" stroke="#7c4d6e" stroke-width="3" fill="none" marker-end="url(#arrow-plum)" marker-start="url(#arrow-plum)"/>
+
+        <!-- Outer inter-category relationship arrows -->
+        <line x1="494" y1="112" x2="1017" y2="112" stroke="#b39264" stroke-width="2.2" stroke-dasharray="7 6" marker-start="url(#arrow-muted)" marker-end="url(#arrow-muted)"/>
+        <line x1="494" y1="748" x2="1017" y2="748" stroke="#7fa187" stroke-width="2.2" stroke-dasharray="7 6" marker-start="url(#arrow-muted)" marker-end="url(#arrow-muted)"/>
+        <line x1="250" y1="292" x2="250" y2="568" stroke="#6f9aa2" stroke-width="2.2" stroke-dasharray="7 6" marker-start="url(#arrow-muted)" marker-end="url(#arrow-muted)"/>
+        <line x1="1261" y1="292" x2="1261" y2="568" stroke="#aa849e" stroke-width="2.2" stroke-dasharray="7 6" marker-start="url(#arrow-muted)" marker-end="url(#arrow-muted)"/>
+      </svg>
+
+      <!-- Relation labels -->
+      <div class="rel-pill rel-top">Espacio y horarios condicionan la efectividad de la convocatoria</div>
+      <div class="rel-pill rel-bottom">La inclusión juvenil fortalece la legitimidad de las decisiones</div>
+      <div class="rel-pill rel-left">Barreras de horario limitan la presencia juvenil</div>
+      <div class="rel-pill rel-right">Difusión tardía reduce confianza y utilidad percibida</div>
+
+      <!-- Central Problem Node -->
+      <section class="central-node">
+        <div class="central-badge">Problemática central</div>
+        <div class="central-question">¿Participar significa realmente ser escuchado?</div>
+        <div class="central-desc">Dificultades en la participación comunitaria, la convocatoria, la inclusión generacional y la influencia de las opiniones vecinales en decisiones colectivas.</div>
+      </section>
+
+      <!-- Category 1 -->
+      <article class="cat-card cat-tl">
+        <div class="cat-header">
+          <div class="cat-num">1</div>
+          <div>
+            <div class="cat-label">Categoría analítica</div>
+            <h2 class="cat-title">Condiciones espacio-temporales y acceso cotidiano</h2>
+          </div>
+        </div>
+        <ul class="cat-list">
+          <li>Disponibilidad de infraestructura física estable o carácter itinerante de los lugares de reunión.</li>
+          <li>Horarios vespertinos definidos para convocar y su accesibilidad real.</li>
+          <li>Compatibilidad entre las reuniones y las responsabilidades laborales y familiares de los hogares.</li>
+        </ul>
+        <div class="cat-note">Permite contrastar la casa comunal de Nueva Esperanza frente a las sedes cambiantes de Unidos por el Futuro.</div>
+      </article>
+
+      <!-- Category 2 -->
+      <article class="cat-card cat-tr">
+        <div class="cat-header">
+          <div class="cat-num">2</div>
+          <div>
+            <div class="cat-label">Categoría analítica</div>
+            <h2 class="cat-title">Comunicación comunitaria y transparencia de convocatoria</h2>
+          </div>
+        </div>
+        <ul class="cat-list">
+          <li>Canales formales e informales utilizados para difundir fechas, horarios y sedes.</li>
+          <li>Oportunidad y antelación con que los habitantes conocen las actividades programadas.</li>
+          <li>Claridad sobre la agenda, los temas a decidir y la devolución de acuerdos.</li>
+        </ul>
+        <div class="cat-note">Indaga por qué parte de la población desconoce las actividades aun existiendo una sede fija.</div>
+      </article>
+
+      <!-- Category 3 -->
+      <article class="cat-card cat-bl">
+        <div class="cat-header">
+          <div class="cat-num">3</div>
+          <div>
+            <div class="cat-label">Categoría analítica</div>
+            <h2 class="cat-title">Participación juvenil y brechas generacionales</h2>
+          </div>
+        </div>
+        <ul class="cat-list">
+          <li>Interés y motivaciones concretas de jóvenes por involucrarse en asuntos locales.</li>
+          <li>Representaciones de los dirigentes sobre el compromiso o desinterés juvenil.</li>
+          <li>Formas de apertura e integración intergeneracional en la conducción comunitaria.</li>
+        </ul>
+        <div class="cat-note">Contrasta la percepción dirigente en el sector A con el interés juvenil expresado en el sector B.</div>
+      </article>
+
+      <!-- Category 4 -->
+      <article class="cat-card cat-br">
+        <div class="cat-header">
+          <div class="cat-num">4</div>
+          <div>
+            <div class="cat-label">Categoría analítica</div>
+            <h2 class="cat-title">Incidencia decisoria y percepción de legitimidad</h2>
+          </div>
+        </div>
+        <ul class="cat-list">
+          <li>Grado en que las opiniones vecinales inciden de forma verificable en los acuerdos finales.</li>
+          <li>Valoraciones diferenciadas sobre la utilidad práctica de asistir a las reuniones.</li>
+          <li>Confianza comunitaria en los mecanismos de toma de decisiones y liderazgo local.</li>
+        </ul>
+        <div class="cat-note">Diferencia la asistencia física de la escucha efectiva y la participación con capacidad de incidencia.</div>
+      </article>
+    </main>
+
+    <footer class="footer">
+      <div><strong>Nota metodológica:</strong> Las cuatro categorías constituyen dimensiones iniciales de análisis y no causas comprobadas ni resultados definitivos.</div>
+      <div><strong>Grupo 2</strong> · Metodología de la Investigación · Sesión 6 · UNESUM PII 2026</div>
+    </footer>
+  </div>
+</body>
+</html>
