@@ -47,3 +47,15 @@ Este nodo está diseñado para la gestión del conocimiento y soporte en Trabajo
 1. **Aislamiento**: Ningún script de análisis (`.py`) debe flotar en la raíz; la lógica operativa se mantiene en `src/` o en los scripts estructurados.
 2. **Soberanía de Rutas**: Todas las rutas de archivos deben ser dinámicas usando `pathlib`, no hardcodeadas.
 3. **Control del Exocórtex**: Toda literatura en PDF en `readings/` debe ser indexada formalmente en la base de datos central antes de considerarse lista.
+
+## 5. Convención de Organización de Tareas
+
+A partir del Segundo Ciclo PII 2026, cada asignatura bajo `docs/vaults/ciclo_02/<materia>/` se divide en dos carpetas:
+
+- `materiales/`: diapositivas, carpetas de sesión y adjuntos de referencia publicados por el docente.
+- `tareas/`: entregables ordenados con el formato `<prefijo>-<modalidad>-<tema-corto>`, en minúsculas, sin tildes ni espacios.
+
+Prefijos cronológicos válidos: `s01` a `s14` para sesiones de clase, `p01` y `p02` para exámenes o informes de parcial, `pa` para hitos de proyecto en aula y `adm` para formularios o trámites institucionales. Modalidades válidas: `ind`, `grp`, `foro`, `eval` y `proy`.
+
+El estado de cada tarea no se codifica en el nombre de la carpeta; se declara en el encabezado YAML de `indicaciones.md` con los campos `course_id`, `coursework_id`, `asignatura`, `sesion`, `modalidad`, `estado` y `fecha_limite`. Valores válidos para `estado`: `pendiente`, `en_progreso`, `listo_para_subir`, `entregado`, `calificado` y `vencido`.
+

@@ -1,0 +1,73 @@
+---
+title: "De la opinión cotidiana a una pregunta de investigación científica"
+course: "Metodología de la Investigación"
+semester: 'Segundo Semestre "C"'
+period: "PII 2026"
+session: "Sesión 2"
+task-date: "25 de noviembre de 2026"
+author: "Sandra Lorena Seraquive Cuenca"
+professor: "Ec. Geanella Manrique Merchán, Mgtr."
+logo: ../../../../../../config/assets/logo_unesum.png
+lang: es
+fontsize: 11pt
+linestretch: 1.5
+bibliography: references.bib
+csl: ../../../../../../config/apa.csl
+link-citations: true
+format:
+  pdf:
+    pdf-engine: lualatex
+    template: ../../../../../../config/unesum_task.tex
+    output-file: Seraquive_Sandra_Sesion2.pdf
+    toc: false
+    number-sections: false
+    colorlinks: true
+    linkcolor: black
+    citecolor: black
+    urlcolor: black
+    keep-tex: true
+  docx:
+    reference-doc: ../../../../../../config/reference-apa7.docx
+    output-file: Seraquive_Sandra_Sesion2.docx
+    toc: false
+    number-sections: true
+---
+
+# Problemática seleccionada y afirmación cotidiana
+
+La problemática elegida es la poca asistencia a los controles médicos preventivos en las familias rurales y adultos mayores de la parroquia El Cisne, cantón Loja, provincia de Loja. Este tema es importante para el Trabajo Social porque la salud es un derecho garantizado por el Estado ecuatoriano y depende de las condiciones reales en las que vive la comunidad [@constitucion2008ecuador].
+
+Sobre esta situación suele escucharse la siguiente afirmación cotidiana, que es una opinión no comprobada y no un hecho demostrado: «La gente de El Cisne no va al centro de salud porque no le interesa cuidarse y prefiere quedarse con remedios caseros».
+
+# Análisis crítico de la afirmación
+
+Esta frase da por hecho que las personas faltan al centro de salud solo por descuido propio y menosprecia sus costumbres de cuidado. Es incompleta porque deja de lado factores cotidianos como la distancia desde los barrios rurales, el costo del pasaje, los horarios del trabajo agrícola y la falta de turnos o medicinas [@oms2009determinantes]. Aceptar esta idea sin investigar implica el riesgo de culpar a las familias, reforzar prejuicios hacia el sector rural y proponer ayudas que no resuelven el problema real [@hernandez2014metodologia].
+
+# Evidencias y fuentes necesarias
+
+Para ir más allá de la opinión común y respaldar el análisis sin inventar datos, se necesitarían al menos tres fuentes de información [@naupas2023metodologia]:
+
+1. **Registros del centro de salud de El Cisne del Ministerio de Salud Pública.** Servirían para conocer, de forma anónima y general, cuántas personas asisten a controles preventivos, en qué horarios acuden más y si existen demoras en citas o falta de medicamentos.
+2. **Datos oficiales del Instituto Nacional de Estadística y Censos y del Plan de Desarrollo y Ordenamiento Territorial de El Cisne.** Ayudarían a entender cómo se distribuye la población en los barrios, cuántos adultos mayores viven en la parroquia y qué dificultades existen en vías, transporte e ingresos familiares.
+3. **Estudios previos sobre acceso a la salud en zonas rurales del Ecuador.** Permitirían comparar esta situación con otras comunidades rurales y revisar qué factores económicos, de atención médica o culturales influyen más en la asistencia a controles preventivos [@oms2009determinantes].
+
+# Pregunta preliminar de investigación
+
+¿Qué factores económicos, de transporte, de atención en el servicio y culturales influyen en la asistencia a los controles médicos preventivos de las familias rurales y los adultos mayores de la parroquia El Cisne, cantón Loja?
+
+# Reflexión ética y compromiso académico
+
+Si esta investigación llegara a realizarse, se debería tratar a los habitantes de El Cisne con pleno respeto, sin culparlos ni juzgarlos por sus dificultades. Para proteger sus derechos, se pediría consentimiento informado con palabras claras, se mantendría la confidencialidad sin usar nombres ni datos personales y se respetaría su decisión de participar o no sin afectar su atención médica, valorando también sus prácticas tradicionales de cuidado.
+
+Al transformar la opinión inicial en una pregunta de investigación aprendí a dejar de lado los prejuicios y a buscar explicaciones basadas en hechos verificables [@hernandez2014metodologia]. Como compromiso académico, me propongo revisar siempre fuentes confiables, citar correctamente en normas APA 7, no inventar información y cuestionar mis propias ideas antes de sacar conclusiones.
+
+# Declaración de uso de inteligencia artificial
+
+Utilicé herramientas de inteligencia artificial para organizar las secciones del trabajo, aclarar dudas sobre cómo redactar una pregunta de investigación y revisar la ortografía y el formato APA 7. Revisé cada sugerencia y elaboré personalmente la elección del problema en la parroquia El Cisne, el enfoque ético y la reflexión final con mis propias palabras.
+
+\newpage
+
+# Referencias {.unnumbered}
+
+::: {#refs}
+:::

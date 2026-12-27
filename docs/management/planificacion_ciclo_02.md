@@ -18,11 +18,11 @@ Se registran 5 tareas en estado pendiente en el Segundo Ciclo PII 2026, ordenada
 
 | Prioridad | Fecha límite | Asignatura | Tarea | ID | Puntaje | Carpeta local | Acción inmediata |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | 2026-12-16 18:59 | Humanismo Integral | Diagnóstico de necesidades de Capacitación para Estudiante - Educación Continua - PII2026 | `883971305076` | 10 | `docs/vaults/ciclo_02/humanismo_integral/diagnostico_educacion_continua/` | Vencida. Llenar formulario con correo institucional y subir captura si continúa abierto. |
-| 2 | 2026-12-28 23:59 | Metodología de la Investigación | Actividad de aprendizaje Sesión 6 | `898541858189` | 2 | `docs/vaults/ciclo_02/metodologia_investigacion/trabajo_9/` | Entregable avanzado en `trabajo_9`. Revisar y subir antes del cierre. |
-| 3 | 2027-01-04 12:59 | Tecnología de la información y comunicación | Creación de un sitio Web con Google Suit - Grupal | `883987475279` | 10 | `docs/vaults/ciclo_02/tecnologia_informacion_comunicacion/sitio_web_google_sites/` | Sin descripción en Classroom. Revisar Sesión 6 y Sesión 7 o consultar al docente. |
-| 4 | 2027-01-04 23:59 | Tecnología de la información y comunicación | Presentación gamma | `883987562948` | 10 | `docs/vaults/ciclo_02/tecnologia_informacion_comunicacion/presentacion_gamma/` | Crear presentación en Gamma sobre problemática social y compartir enlace. |
-| 5 | Sin fecha límite | Humanismo Integral | FICHA FINAL DE PROYECTO EN AULA | `884001642241` | 10 | `docs/vaults/ciclo_02/humanismo_integral/ficha_final_proyecto_aula/` | Sin fecha límite. Confirmar con el grupo que el líder suba la ficha final. |
+| 1 | 2026-12-16 18:59 | Humanismo Integral | Diagnóstico de necesidades de Capacitación para Estudiante - Educación Continua - PII2026 | `883971305076` | 10 | `docs/vaults/ciclo_02/humanismo_integral/tareas/adm-ind-diagnostico-educacion-continua/` | Vencida. Llenar formulario con correo institucional y subir captura si continúa abierto. |
+| 2 | 2026-12-28 23:59 | Metodología de la Investigación | Actividad de aprendizaje Sesión 6 | `898541858189` | 2 | `docs/vaults/ciclo_02/metodologia_investigacion/tareas/s06-grp-mision-investigativa/` | Entregable listo para subir en `s06-grp-mision-investigativa`. Revisar y subir antes del cierre. |
+| 3 | 2027-01-04 12:59 | Tecnología de la información y comunicación | Creación de un sitio Web con Google Suit - Grupal | `883987475279` | 10 | `docs/vaults/ciclo_02/tecnologia_informacion_comunicacion/tareas/s07-grp-sitio-web-google-sites/` | Sin descripción en Classroom. Revisar Sesión 6 y Sesión 7 o consultar al docente. |
+| 4 | 2027-01-04 23:59 | Tecnología de la información y comunicación | Presentación gamma | `883987562948` | 10 | `docs/vaults/ciclo_02/tecnologia_informacion_comunicacion/tareas/s07-ind-presentacion-gamma/` | Crear presentación en Gamma sobre problemática social y compartir enlace. |
+| 5 | Sin fecha límite | Humanismo Integral | FICHA FINAL DE PROYECTO EN AULA | `884001642241` | 10 | `docs/vaults/ciclo_02/humanismo_integral/tareas/pa-grp-ficha-final-proyecto-aula/` | Sin fecha límite. Confirmar con el grupo que el líder suba la ficha final. |
 
 ## Historial de actividades entregadas y devueltas
 
@@ -36,20 +36,20 @@ Se registran 22 actividades entregadas o devueltas en Segundo Ciclo PII 2026.
 | 2026-11-24 23:59 | Entregada | Humanismo Integral | ACTIVIDAD EN CLASES DE LA SESIÓN #3 | `883659347470` | Sin carpeta local dedicada |
 | 2026-11-25 23:30 | Entregada | Tecnología de la información y comunicación | Sesión #2 Trabajo autónomo - Sincrónico | `883502644643` | `docs/vaults/ciclo_02/tecnologia_informacion_comunicacion/materiales/sesion_2_autonomo/` |
 | 2026-11-25 23:59 | Entregada | Tecnología de la información y comunicación | ¿Qué ventajas ven en trabajar en la nube frente al trabajo presencial? ¿Qué desafíos o miedos creen que pueden surgir? | `883670845051` | Sin carpeta local dedicada |
-| 2026-11-25 23:59 | Entregada | Metodología de la Investigación | Actividad de aprendizaje Sesión 2 | `898541858181` | `docs/vaults/ciclo_02/metodologia_investigacion/s02-opinion-a-pregunta-investigacion/` |
-| 2026-11-26 23:59 | Entregada | Tecnología de la información y comunicación | Trabajo Colaborativo - Sesion #2 | `883502639816` | `docs/vaults/ciclo_02/tecnologia_informacion_comunicacion/trabajo_2/` |
+| 2026-11-25 23:59 | Entregada | Metodología de la Investigación | Actividad de aprendizaje Sesión 2 | `898541858181` | `docs/vaults/ciclo_02/metodologia_investigacion/tareas/s02-ind-opinion-a-pregunta/` |
+| 2026-11-26 23:59 | Entregada | Tecnología de la información y comunicación | Trabajo Colaborativo - Sesion #2 | `883502639816` | `docs/vaults/ciclo_02/tecnologia_informacion_comunicacion/tareas/s02-grp-taller-1-evolucion-tic/` |
 | 2026-11-27 12:59 | Entregada | Derechos Humanos y Ciudadanos | ACTIVIDAD DE GAMIFICACIÓN: CADA OVEJA CON SU PAREJA – SUJETOS DE ATENCIÓN PRIORITARIA SEGÚN LA CONSTITUCIÓN DEL ECUADOR DE 2008 | `883684930929` | Sin carpeta local dedicada |
 | 2026-11-27 20:30 | Entregada | Derechos Humanos y Ciudadanos | FORO REFLEXIVO | `883321106755` | Sin carpeta local dedicada |
 | 2026-11-30 23:59 | Entregada | Antropología | Caso de Estudio Tarea Grupal | `883677861359` | Sin carpeta local dedicada |
-| 2026-12-01 22:59 | Entregada | Derechos Humanos y Ciudadanos | TAREA 1: Actividad de aprendizaje autónomo: Se trabajará con la herramienta online canva para la creación de una infografía. | `883321106758` | `docs/vaults/ciclo_02/derechos_humanos_ciudadanos/trabajo_4/` |
-| 2026-12-02 23:59 | Entregada | Metodología de la Investigación | Actividad de aprendizaje Sesión 3 | `898541858182` | `docs/vaults/ciclo_02/metodologia_investigacion/trabajo_3/` |
-| 2026-12-04 23:30 | Entregada | Metodología de la Investigación | Actividad asincrónica Sesión 4 | `883764689963` | `docs/vaults/ciclo_02/metodologia_investigacion/trabajo_5/` |
+| 2026-12-01 22:59 | Entregada | Derechos Humanos y Ciudadanos | TAREA 1: Actividad de aprendizaje autónomo: Se trabajará con la herramienta online canva para la creación de una infografía. | `883321106758` | `docs/vaults/ciclo_02/derechos_humanos_ciudadanos/tareas/s03-ind-infografia-atencion-prioritaria/` |
+| 2026-12-02 23:59 | Entregada | Metodología de la Investigación | Actividad de aprendizaje Sesión 3 | `898541858182` | `docs/vaults/ciclo_02/metodologia_investigacion/tareas/s03-grp-infografia-historia-ciencia/` |
+| 2026-12-04 23:30 | Entregada | Metodología de la Investigación | Actividad asincrónica Sesión 4 | `883764689963` | `docs/vaults/ciclo_02/metodologia_investigacion/tareas/s04-ind-resumen-ideas-investigacion/` |
 | 2026-12-08 20:59 | Entregada | Humanismo Integral | Actividad de habilidades blanda | `902799295934` | Sin carpeta local dedicada |
-| 2026-12-08 21:59 | Entregada | Humanismo Integral | TAREA DE LA SESION #4 | `898518710466` | `docs/vaults/ciclo_02/humanismo_integral/trabajo_6/` |
-| 2026-12-09 23:59 | Entregada | Metodología de la Investigación | Actividad de aprendizaje Sesión 4 | `898541858185` | `docs/vaults/ciclo_02/metodologia_investigacion/trabajo_7/` |
+| 2026-12-08 21:59 | Entregada | Humanismo Integral | TAREA DE LA SESION #4 | `898518710466` | `docs/vaults/ciclo_02/humanismo_integral/tareas/s04-ind-cuadro-sinoptico-sesion-4/` |
+| 2026-12-09 23:59 | Entregada | Metodología de la Investigación | Actividad de aprendizaje Sesión 4 | `898541858185` | `docs/vaults/ciclo_02/metodologia_investigacion/tareas/s04-grp-mapa-de-ideas/` |
 | 2026-12-10 23:15 | Entregada | Derechos Humanos y Ciudadanos | FORO REFLEXIVO | `883321106760` | Sin carpeta local dedicada |
 | 2026-12-17 22:59 | Devuelta o calificada | Derechos Humanos y Ciudadanos | SESION # 4 Evaluación Unidad I | `883321106765` | Sin carpeta local dedicada |
-| 2026-12-17 23:59 | Entregada | Metodología de la Investigación | Actividad de aprendizaje Sesión 5 | `898541858187` | `docs/vaults/ciclo_02/metodologia_investigacion/trabajo_8/` |
+| 2026-12-17 23:59 | Entregada | Metodología de la Investigación | Actividad de aprendizaje Sesión 5 | `898541858187` | `docs/vaults/ciclo_02/metodologia_investigacion/tareas/s05-grp-tres-lentes-cuantitativos/` |
 | 2026-12-18 23:59 | Entregada | Tecnología de la información y comunicación | PREGUNTAS DE DISCUSIÓN | `883988030169` | Sin carpeta local dedicada |
 | 2026-12-20 23:59 | Entregada | Antropología | INFORMES DEL PRIMER PARCIAL | `883585515858` | `docs/vaults/ciclo_02/antropologia/materiales/informes_primer_parcial/` |
 
