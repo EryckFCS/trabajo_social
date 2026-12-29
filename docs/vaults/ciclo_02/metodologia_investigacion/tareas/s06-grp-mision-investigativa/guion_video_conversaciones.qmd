@@ -1,0 +1,130 @@
+---
+title: "Guion de mesa de diálogo: Conversaciones entre investigadores"
+course: "Metodología de la Investigación"
+semester: 'Segundo “C” — En línea'
+period: "PII 2026"
+session: "Actividad de Aprendizaje – Sesión 6"
+author-label: "Integrantes — Grupo 2:"
+author: |
+  \par\vspace{0.15cm}
+  \begin{minipage}{0.9\textwidth}\centering\small
+  Azas Toalombo Bélgica Jeannette · Benavides Suin Hayslyn Jegnaly · Lucas Godoy Vanessa Sarahí\\
+  Rodríguez Agila Miryan Elisa · Seraquive Cuenca Sandra Lorena · Simba Pillajo Andrea Estefanía\\
+  Taipe Franco Tania Yomaira · Yumbo Tunay Delia Silvia · Zambrano Centeno Nelson Eduardo
+  \end{minipage}
+professor: "Ec. Geanella Leonor Manrique Merchán, Mg."
+logo: ../../../../../../config/assets/logo_unesum.png
+logo-career: ../../../../../../config/assets/logo_trabajo_social.png
+lang: es
+fontsize: 10pt
+linestretch: 1.15
+header-includes:
+  - \usepackage{tabularx}
+  - \usepackage{booktabs}
+  - \usepackage{longtable}
+  - \setcounter{secnumdepth}{0}
+format:
+  pdf:
+    pdf-engine: lualatex
+    template: ../../../../../../config/unesum_pii_2026.tex
+    output-file: "Grupo 2 - Sesion 6 - Guion Video Conversaciones.pdf"
+    toc: false
+    number-sections: false
+---
+
+## Ficha técnica y reglas de grabación {.unnumbered}
+
+Este guion organiza la participación de los nueve integrantes del Grupo 2 en el video *Conversaciones entre investigadores*, alineado al documento de consenso del equipo y a la rúbrica de la Sesión 6 de Metodología de la Investigación.
+
+- **Duración objetivo:** 7 minutos exactos, dentro del rango permitido de 6 a 8 minutos.
+- **Formato:** mesa de diálogo virtual en una sola llamada de Zoom o Meet, sin lectura literal de diapositivas y sin unir grabaciones individuales aisladas.
+- **Participación:** los nueve integrantes intervienen de forma natural, con preguntas cruzadas y respuestas breves.
+- **Audio y cámara:** micrófonos claros, ambiente silencioso y cámara encendida en lo posible.
+- **Entrega:** enlace público de solo lectura en Google Drive o YouTube junto con el PDF del portafolio antes del 28 de diciembre de 2026 a las 23:59, hora de Ecuador.
+
+## Distribución de bloques y roles {.unnumbered}
+
+```{=latex}
+\vspace{-0.15cm}
+\begingroup\small
+\renewcommand{\arraystretch}{1.15}
+```
+
+| Bloque | Tiempo | Eje de evaluación | Participantes | Enfoque de la conversación |
+| :--- | :--- | :--- | :--- | :--- |
+| 1. Encuadre del caso | 0:00 – 0:40 | Problema social | Nelson Zambrano y Bélgica Azas | Presentación de los sectores ficticios y pregunta guía del caso. |
+| 2. Aportes por método | 0:40 – 2:30 | Cinco métodos cualitativos | Hayslyn Benavides, Vanessa Lucas, Sandra Seraquive, Bélgica Azas y Nelson Zambrano | Ronda ágil con preguntas cruzadas sobre aporte y límite de cada método. |
+| 3. Acuerdo metodológico | 2:30 – 3:50 | Consenso del equipo | Bélgica Azas, Hayslyn Benavides, Sandra Seraquive y Vanessa Lucas | Elección del estudio de caso comparado con enfoque fenomenológico y descarte razonado. |
+| 4. Análisis y comparación | 3:50 – 5:20 | Métodos analítico y comparativo | Miryan Rodríguez, Andrea Simba y Sandra Seraquive | Cinco preguntas analíticas, seis criterios comparativos y vacíos de información. |
+| 5. Ruta, ética y cierre | 5:20 – 7:00 | Propuesta y Proyecto de Aula | Tania Taipe, Delia Yumbo y Nelson Zambrano | Entrevista semiestructurada, consideraciones éticas, transferencia al Proyecto de Aula y cierre. |
+
+```{=latex}
+\endgroup
+\vspace{0.2cm}
+```
+
+```{=latex}
+\newpage
+```
+
+## Guion dialogado para la grabación {.unnumbered}
+
+### Bloque 1. Encuadre del caso — 0:00 a 0:40
+
+**Nelson Zambrano:** Buenas tardes, profesora y compañeros. Somos el Grupo 2 de Trabajo Social, Segundo C, PII 2026. Hoy abrimos nuestro espacio *Conversaciones entre investigadores* para dialogar sobre una problemática ficticia de participación comunitaria en dos sectores de Manabí: Nueva Esperanza y Unidos por el Futuro.
+
+**Bélgica Azas:** Así es. El caso plantea una duda central antes de pensar en cualquier intervención: ¿participar significa realmente ser escuchado? En el Sector A hay casa comunal, pero los dirigentes dicen que los jóvenes tienen poco interés y varias familias no logran asistir por trabajo o falta de aviso. En el Sector B no hay espacio fijo, algunos jóvenes sí quieren participar y varios vecinos sienten que su opinión no influye.
+
+### Bloque 2. Aportes de especialistas — 0:40 a 2:30
+
+**Nelson Zambrano:** Para no sacar conclusiones apresuradas, cada uno revisó un método cualitativo distinto. Hayslyn, desde el enfoque fenomenológico, ¿qué nos permite ver este caso?
+
+**Hayslyn Benavides:** El método fenomenológico nos ayuda a entender qué siente y qué significa participar para los propios habitantes, más allá de si asisten o no a las reuniones. Se aplicaría con entrevistas semiestructuradas y observación, aunque debemos cuidar que los prejuicios del investigador no contaminen la interpretación y tener presente que las muestras suelen ser pequeñas.
+
+**Vanessa Lucas:** ¿Y cómo se diferencia eso de lo etnográfico? En mi revisión vi que la etnografía observa cómo se vive la participación en el día a día: costumbres, dinámicas y organización real de dirigentes y jóvenes. Pero requiere convivencia prolongada, entre seis meses y un año, y conlleva el riesgo ético de extraer información sin aportar nada a la comunidad.
+
+**Sandra Seraquive:** Ahí entra también el método hermenéutico. Este enfoque interpreta los significados de los discursos de dirigentes y vecinos sobre si las reuniones sirven o no, usando registros, relatos y el círculo hermenéutico. Su límite es que depende mucho de la interpretación del investigador y de sus ideas previas.
+
+**Bélgica Azas:** Con el estudio de caso, en cambio, analizamos a Nueva Esperanza y a Unidos por el Futuro como dos realidades concretas y delimitadas, integrando documentos, entrevistas y observaciones. Su limitación es que no permite generalizar resultados hacia otras comunidades cuando el caso es muy singular.
+
+**Nelson Zambrano:** Y desde la investigación-acción participativa, o IAP, buscamos que la propia comunidad diagnostique, proponga soluciones, actúe y vuelva a evaluar en ciclos continuos. El reto es que exige compromiso a largo plazo y existe el riesgo de quedarse solo en el diagnóstico sin llegar a la acción.
+
+### Bloque 3. Acuerdo metodológico — 2:30 a 3:50
+
+**Vanessa Lucas:** Después de escuchar los cinco enfoques, me pregunto: si lo que queremos es mejorar la participación, ¿por qué no elegir directamente la investigación-acción participativa o la etnografía?
+
+**Bélgica Azas:** Buena pregunta. La etnografía nos exigiría demasiado tiempo de convivencia y se enfoca más en describir cultura y costumbres. Y la IAP apunta a transformar la realidad de inmediato, algo prematuro porque el caso pide primero comprender el problema antes de intervenir.
+
+**Hayslyn Benavides:** Por eso en el grupo llegamos al consenso de elegir el **estudio de caso comparado con apoyo fenomenológico**, tal como respaldan Quispe, Montejo y Rubio en nuestra revisión bibliográfica. El estudio de caso comparado nos permite analizar y contrastar los dos sectores delimitados con múltiples fuentes.
+
+**Sandra Seraquive:** Exacto. Y el apoyo fenomenológico complementa ese diseño porque nos obliga a escuchar qué significa participar para cada actor. Si nos quedáramos solo con los discursos o con una encuesta rápida, podríamos asumir que los jóvenes no quieren participar; al combinar ambos enfoques, primero escuchamos las experiencias reales y los obstáculos de horarios y avisos en cada sector.
+
+### Bloque 4. Análisis y comparación — 3:50 a 5:20
+
+**Miryan Rodríguez:** Para aplicar el método analítico descompusimos el problema *¿por qué la gente no participa en las reuniones?* en cinco preguntas iniciales: si los jóvenes quieren participar, cómo se avisa a tiempo, si existe un lugar fijo, si la gente siente que su opinión sirve y si tiene tiempo disponible por trabajo y familia. Estas categorías no son causas comprobadas ni resultados finales, sino piezas iniciales para relacionar y superar la idea simplista del poco interés juvenil.
+
+**Andrea Simba:** Y cuando pasamos al método comparativo, contrastamos ambos sectores con seis criterios comunes: espacio comunitario, horario de reuniones, percepción juvenil, percepción de influencia, comunicación de actividades y responsabilidades laborales o familiares. Vemos que ambos sectores tienen dificultades, pero por razones distintas: el Sector A cuenta con casa comunal pero falla en horarios y avisos, mientras el Sector B tiene interés juvenil pero carece de espacio fijo y siente que su opinión no influye.
+
+**Sandra Seraquive:** ¿Y qué afirmaciones todavía no podemos hacer sin evidencia de campo antes de cerrar la comparación?
+
+**Andrea Simba:** No podemos afirmar que los jóvenes no quieren participar en Nueva Esperanza, ni que la falta de espacio sea la causa principal en Unidos por el Futuro, ni que la comunicación sea el único problema del Sector A. Faltan datos concretos sobre horarios reales del Sector B, percepción de influencia en el Sector A y canales de comunicación en ambos.
+
+### Bloque 5. Ruta investigativa, ética y transferencia al Proyecto de Aula — 5:20 a 7:00
+
+**Tania Taipe:** Con base en todo eso construimos una ruta investigativa preliminar con entrevista semiestructurada y observación. Definimos cinco preguntas abiertas, sin aplicarlas todavía a personas reales: qué significa participar, cómo se enteran de las reuniones, qué facilita o dificulta asistir, si consideran que su opinión influye y qué cambiarían para que más personas, sobre todo jóvenes, participen.
+
+**Delia Yumbo:** En una investigación real debemos garantizar tres consideraciones éticas: consentimiento informado y participación voluntaria, confidencialidad y anonimato de los datos, y trato respetuoso con devolución responsable de resultados a la comunidad. Además, esto aporta directamente a nuestro Proyecto de Aula: el método analítico nos ayudará a desagregar conceptos para organizar el marco teórico, y el comparativo nos permitirá contrastar autores y antecedentes identificando semejanzas, diferencias y vacíos.
+
+**Nelson Zambrano:** En resumen, aprendimos que investigar en Trabajo Social exige escuchar antes de clasificar y comparar contextos antes de juzgar. Gracias por su atención; este ha sido el diálogo del Grupo 2.
+
+```{=latex}
+\vspace{0.2cm}
+```
+
+## Lista de verificación antes de grabar y subir {.unnumbered}
+
+- **Tiempo verificado:** la grabación dura entre 6 y 8 minutos, idealmente entre 6:45 y 7:30.
+- **Participación completa:** intervienen los nueve integrantes con lenguaje natural y sin leer texto literal.
+- **Consistencia con el PDF:** se menciona el estudio de caso comparado con enfoque fenomenológico, las cinco preguntas analíticas y los seis criterios comparativos.
+- **Enlace probado:** el video se sube con acceso *cualquiera con el enlace puede ver* y se comprueba en ventana de incógnito.
+- **Entrega conjunta:** subir el enlace del video y el PDF del portafolio en Google Classroom antes del 28 de diciembre de 2026 a las 23:59.
